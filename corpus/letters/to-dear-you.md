@@ -23,9 +23,9 @@ note: 中文原文的维古登语（常规体）译文；正文按「维古登�
 
 **语序与格**严格 SOV，谓语居句末；六格 × 单复数。名词主语一律带主格 -ma/-mé（vespergloma、somerkluma、broskima、tarunima、tokinma…），人称代词取原形不加 -ma。形容词随所修饰名词变格（rozatam tarunigàlo、barnaim parologòle、orkolorat nufbálnugàlo）。处所用方位格 -æt 并可叠后置词（çandoæt、tabloæt、krifæt en、lonkplanæt en、lokæt），方向用与格 -on（lonkplanon、erdon）。
 
-**动词**词缀链「词根 + 体态 + 时态 + 语态 + 极性 + 人称 + 语气 + 情态」，如 povçenaiom（pov+çe+nai+om）、kambijiçeomalai（kambiji+çe+oma+lai）、vidçerwnai（vid+çe+rw+nai）、làngtutçe（曾喜欢过）、scijige（sci+ji+ge）。依第七轮裁定，借词变位保留不定式尾（apogarçe、plikarçe、opiniarçe、resonarçe、aperarçe），原生词根直附词缀（florçe、vençe、falage、flugçe、tŭçe、ridçenai）。
+**动词**词缀链「词根 + 体态 + 时态 + 语态 + 极性 + 人称 + 语气 + 情态」，如 povçenaiom（pov+çe+nai+om）、kambijiçeomalai（kambiji+çe+oma+lai）、vidçerwnai（vid+çe+rw+nai）、làngtutçe（曾喜欢过）、scijige（sci+ji+ge）。依第七轮裁定，借词变位保留不定式尾（apogarçe、plikarçe、opiniarçe、resonarçe、aperarçe、ignoserta），原生词根直附词缀（florçe、vençe、falage、flugçe、tŭçe、ridaçenai）。**词干尾一律不省略**：`-a` 结尾动词接缀时保留词干元音（falaçe、gantageom、ridaçenai），借词保留 `-ar/-ir/-er`（ignoserta）。
 
-**虚词**条件从句用独立连词 se ＋动词 -se（se … proksimise）；无条件从句一律用 -se 收束。比较基准依第七轮统一为 ol（本稿用 pli fruli「更早」不加基准，故不出现 ol）。否定一律为动词词缀 -nai（ridçenai、vençenai、estçenai、povçenai），不用独立否定词。并列追加用助词 -ga（disigogàloga、memorimaga）。
+**虚词**条件从句用独立连词 se ＋动词 -se（se … proksimise）；无条件从句一律用 -se 收束。比较基准依第七轮统一为 ol（本稿用 pli fruli「更早」不加基准，故不出现 ol）。否定一律为动词词缀 -nai（ridaçenai、vençenai、estçenai、povçenai），不用独立否定词。并列追加用助词 -ga（disigogàloga、memorimaga）。
 
 **用字**除下表 10 条新造词与 6 条派生词外，其余词形均取自词典第七版（4366 条）。「月季」沿用《孤山枯柳》成例，以既有词 taruni（玫瑰）代指；「鹊桥」「黄粱梦」沿用该译本的 piga ponto / prosonyón，不另造新词。
 
@@ -43,7 +43,7 @@ Kiam ya ixgàlo gantageom, iter toka rozatam tarunigàlo rememorom. Vay elafrit 
 
 〔2〕
 
-Tiam lot çandoæt apogarçe æ senpensli vidçe; ya lotgàlo vidante, ya mem senpensli estçe. Ya barnaim parologòle tŭçe; sóli lot ridçenai. Sed ya fyarçe, ke lot, puel, tre kara estçe; æ ya scienaiom, kiel fari. Ya opiniarçe, ke se yaph iom pli proksimise, yaph gãædiĝitéló orkolorat nufbálnugàlo kambijiçeomalai. Æ ya opiniarçe, ke wara yaph mantégòle tenante for ambular povçeoma.
+Tiam lot çandoæt apogarçe æ senpensli vidçe; ya lotgàlo vidante, ya mem senpensli estçe. Ya barnaim parologòle tŭçe; sóli lot ridaçenai. Sed ya fyarçe, ke lot, puel, tre kara estçe; æ ya scienaiom, kiel fari. Ya opiniarçe, ke se yaph iom pli proksimise, yaph gãædiĝitéló orkolorat nufbálnugàlo kambijiçeomalai. Æ ya opiniarçe, ke wara yaph mantégòle tenante for ambular povçeoma.
 
 那时你倚着窗发呆，我看你发呆而发呆；我讲幼稚的笑话，只有你没笑。我却觉得，女孩，你太可爱，我不知如何是好。我以为再靠近一点点，就能交换无名指上的金色约定，以为牵着手，真能走很远。
 
@@ -67,7 +67,7 @@ Fine rozat tarunima falage æ erdon blirçe. Piga pontoma vidçerwnai; frostma a
 
 〔6〕
 
-Sed ankorau ya loton dank volomsai. Græses — kár toka beleko, ke freskli yaló kordigàlo tomençe, yaló memorimaga dolĉelat blirçe. Ignos-ta yaló iom malkomakat kordigàlo, ke rúnagàlo krifæt en kashçe, æ nostalgogàlo lonkplanæt en plikarçe.
+Sed ankorau ya loton dank volomsai. Græses — kár toka beleko, ke freskli yaló kordigàlo tomençe, yaló memorimaga dolĉelat blirçe. Ignoserta yaló iom malkomakat kordigàlo, ke rúnagàlo krifæt en kashçe, æ nostalgogàlo lonkplanæt en plikarçe.
 
 可我还是想谢谢你。谢谢你那样沁人心脾的美丽，让我的回忆也变得甜蜜。原谅我有点笨拙的心，把秘密藏进信里，把思念折进纸飞机。
 
