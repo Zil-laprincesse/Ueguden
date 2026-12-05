@@ -94,7 +94,7 @@ note: 清除世界语残留、恢复 SOV 语序的重写规范
 （主语明确时人称词缀可省略，时态词缀必须保留）
 
 ### 语气
-零形式陈述 / -kŭ 疑问（是非问）/ -ta 祈使 / -se 条件 / -re 虚拟
+零形式陈述 / -nya 疑问（是非问）/ -ta 祈使 / -se 条件 / -re 虚拟
 
 ### 情态（词缀，不是独立助动词！）
 -lai 能 / -vai 应该 / -sai 想
@@ -119,7 +119,7 @@ ya 我 / lot 你 / mon 他 / el 她 / vay 它 / yaph 我们 / loph 你们 / monp
 | 世界语残留 | 维古登语 |
 |---|---|
 | kaj | æ（和）或 kray |
-| ĉu | 动词加 -kŭ |
+| ĉu | 动词加 -nya |
 | de（的） | 属格 -ló/-nó |
 | de（从） | de（词典有：从）|
 | ĝis | gis（直到）|
@@ -136,7 +136,7 @@ ya 我 / lot 你 / mon 他 / el 她 / vay 它 / yaph 我们 / loph 你们 / monp
 Guanfeng、Zhouyiling、Donghao、Zhangxuming、Chenwei、Linsu、Wangbaijun、Hantongdi、Dingmin、Linglan、Chennainai、Sorensen、Hawkes、Pseudogopus、SPIC、WSS、Mondkonsosiatio、Juĝanto、Édēn、Linglan Urbeto
 
 ## 十、标点
-- 疑问句：动词带 -kŭ，句末可加 ? 或不加（统一加 ?）
+- 疑问句：动词带 -nya，句末可加 ? 或不加（统一加 ?）
 - 引号用 « » 或 「」，全书统一用 « »
 - 破折号、分号按汉语习惯
 
@@ -199,7 +199,7 @@ Guanfeng、Zhouyiling、Donghao、Zhangxuming、Chenwei、Linsu、Wangbaijun、H
 ## 十三、重写时的时态基准
 小说叙述为过去时（-çe），对话按语境（现在 -ge / 将来 -te）。
 - 叙述："他走进会场" → `mon halo-æt paŝçe`
-- 对话一般现在："你想要什么" → `kion lot volgekŭ?`（特殊疑问不加 -kŭ：`kion lot volge?`）
+- 对话一般现在："你想要什么" → `kion lot volgenya?`（特殊疑问不加 -nya：`kion lot volge?`）
 
 ## 十四、禁止清单（出现即错）
 - la（冠词）、kaj（和）、ĉu（吗）、ĉar（因为）、tamen（然而）、ĝis（直到，用 gis）、de 作"的"（用 -ló/-nó）
@@ -215,7 +215,7 @@ Guanfeng、Zhouyiling、Donghao、Zhangxuming、Chenwei、Linsu、Wangbaijun、H
 4. 方位用 -æt/-åt 或 en
 5. 属格用 -ló/-nó
 6. 形容词带格后缀与名词一致
-7. 情态/否定/疑问都用词缀（-nai/-kŭ/-lai/-vai/-sai）
+7. 情态/否定/疑问都用词缀（-nai/-nya/-lai/-vai/-sai）
 8. 无独立助动词
 9. 专名大写、不变格（宾语加 -gàlo）
 10. 缺词按第十一条造词，新造词记入附录表

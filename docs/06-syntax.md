@@ -1,7 +1,7 @@
 ---
 title: 维古登语句法规范
 source: 句法规范.docx
-converted: 2026-11-08
+converted: 2026-12-05
 ---
 
 # 维古登语句法规范（常规体）
@@ -106,19 +106,19 @@ Ya poemagàlo daphtutçenaiom.（我没有读完那首诗。）
 
 两种方式：
 
-**方式一（正式书面）：**>动词加疑问语气词缀-kŭ，置于情态之前（若有），句末可加问号。
+**方式一（正式书面）：**>动词加疑问语气词缀-nya，置于情态之前（若有），句末可加问号。
 
->Ya poemagàlo daphgekŭ?（我读诗吗？）
+>Ya poemagàlo daphgenya?（我读诗吗？）
 
-**方式二（口语）：**>省略-kŭ，仅靠句末升调表达疑问。该方式在书面语中不推荐。
+**方式二（口语）：**>省略-nya，仅靠句末升调表达疑问。该方式在书面语中不推荐。
 
 **带情态的疑问句**：
 
->Ya poemagàlo daphgeomkŭvai?（我应该读诗吗？）
+>Ya poemagàlo daphgeomnyavai?（我应该读诗吗？）
 
 ### 4.2 特殊疑问句
 
->使用疑问代词（如kiu谁、kiom多少）或疑问副词（如kial为什么），动词不加-kŭ（因疑问词已承担疑问功能）。疑问词通常置于句首。
+>使用疑问代词（如kiu谁、kiom多少）或疑问副词（如kial为什么），动词不加-nya（因疑问词已承担疑问功能）。疑问词通常置于句首。
 
 Kiu poemagàlo daphge?（谁读诗？）Kiom mlnk lot daphçe?（你读了多少本书？）
 
@@ -166,7 +166,7 @@ Lotgàlo vidgeom.（我看见你。）—— 主语ya省略，动词vidgeom的�
 
 主谓均已明确时，可仅保留动词（带人称词缀）。常见于简短回答。
 
->——Lot poemagàlo daphgekŭ?（你读诗吗？）
+>——Lot poemagàlo daphgenya?（你读诗吗？）
 
 ——Daphgeom.（读。）
 
@@ -258,7 +258,7 @@ Ya toki mlnk daphge, enta ya lernar.（我读那本书，以便学习。）
 
 所有句子的否定均使用动词极性词缀-nai。
 
-**陈述**：Ya limnai.（我不吃。）**疑问：**Ya limgenaiomkŭ?（我不吃吗？）**祈使**：Limnata.（不要吃。）
+**陈述**：Ya limnai.（我不吃。）**疑问：**Ya limgenaiomnya?（我不吃吗？）**祈使**：Limnata.（不要吃。）
 
 ### 12.2 存在否定
 

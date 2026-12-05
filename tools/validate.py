@@ -154,7 +154,7 @@ CORPUS_TOKEN = "[" + re.escape("".join(sorted(WORD_CHARS))) + "ˈ]{2,}"
 AFFIXES = sorted(
     """gàlo gòle ona anto bela itá ment ize mis tut pha shŭ nai dai lai vai sai
     çe ge te rw de mŭ ma mé on un øt ŭt æt åt ló nó om oma der das gel gal os omo
-    dem dap tís tæph kŭ ta se re an er es ion il lok li if en i ti rad sén tús ión
+    dem dap tís tæph nya ta se re an er es ion il lok li if en i ti rad sén tús ión
     té t m f c s""".split(),
     key=len, reverse=True,
 )

@@ -374,7 +374,7 @@ const STORE_KEY = 'ueguden_dict_v6';
 const DRAFT_KEY = 'ueguden_dict_v6_draft';
 // 词典内容修订号：内置词条（RAW）的实质内容变更（词源/音标/释义/新增/删除/重拼）时递增 +1，
 // 使 load() 检测到旧缓存修订号不匹配后用新种子重建，同时保留用户自加词条。
-const DICT_REV= 30;
+const DICT_REV= 31;
 const REV_KEY = STORE_KEY + '_rev';
 
 const RAW = `a|/a/|叹词|啊。|原生叹词。
@@ -4347,8 +4347,6 @@ zuf|/ˈzuf/|名词|坟冢。|原生词根。
 zurek|/ˈzuʁəkʰ/|名词|酸汤。|源自波兰语「zurek」。
 zvon|/ˈzvon/|名词|教堂钟。|源自俄语「звон」(zvon)。
 -ga|/ɡa/|助词|也（接续）。|源自日语助词 "も"。
--ina|/ˈi.na/|后缀|亲昵小称（名）：爱称，小名。|与 -ino 成对，亲昵语域。
--ino|/ˈi.no/|后缀|亲昵小称（男/中性）：昵称。|与 -ina 成对，亲昵语域。
 -la|/la/|后缀|形容词化（外来词专用）。|第二版新增。示例：tinyénla（理所当然的）。
 -lai|/lai/|后缀|能够。|第二版新增情态词缀。
 -ma|/ma/|后缀|主格单数。|第二版新增语法词缀。
@@ -4742,6 +4740,7 @@ gardo|/ˈɡaɹ.do/|名词|守卫，护卫。|源自日耳曼语「wardon」。
 super|/ˈsu.pəɹ/|介词|在……上面。|源自拉丁语「super」。
 sub|/sub/|介词|在……下面。|源自拉丁语「sub」。
 dum|/dum/|连词|当……期间。|源自拉丁语「dum」。
+-nya|/nja/|后缀|亲昵小称：爱称，昵称（男女通用）。|新造；替换原 -ina/-ino；亦作疑问语气词缀（见《词法规范》3.8）。
 subite|/suˈbi.tʰe/|副词|突然地。|源自拉丁语「subito」。`;
 
 function parseSeed(){
@@ -5589,7 +5588,7 @@ const AFFIXES = [
   ]},
   { group:'动词 · 语气', note:'', rows:[
     { affix:'（零）', ipa:'', role:'陈述语气', note:'陈述事实（默认）', ex:'daph' },
-    { affix:'-kŭ', ipa:'/kʌ/', role:'疑问语气', note:'吗、呢', ex:'daphkŭ' },
+    { affix:'-nya', ipa:'/kʌ/', role:'疑问语气', note:'吗、呢', ex:'daphnya' },
     { affix:'-ta', ipa:'/tʰa/', role:'祈使语气', note:'吧、请（命令/请求）', ex:'daphta' },
     { affix:'-se', ipa:'/se/', role:'条件语气', note:'如果……就', ex:'daphse' },
     { affix:'-re', ipa:'/rə/', role:'虚拟语气', note:'要是……就好了（反事实）', ex:'daphre' }
@@ -5699,7 +5698,7 @@ const CHAIN = {
   voice:  { rw:{a:'rw',r:'被动语态',t:'被…'}, de:{a:'de',r:'中动语态',t:'自行'}, mŭ:{a:'mŭ',r:'反身语态',t:'对自己'} },
   polarity:{ dai:{a:'dai',r:'肯定强调',t:'确实'}, nai:{a:'nai',r:'否定',t:'不'} },
   person: { om:{a:'om',r:'我一单',t:'我'}, oma:{a:'oma',r:'我一复',t:'我们'}, der:{a:'der',r:'你二单',t:'你'}, das:{a:'das',r:'你们二复',t:'你们'}, gel:{a:'gel',r:'他三单',t:'他/她'}, gal:{a:'gal',r:'他们三复',t:'他们'}, os:{a:'os',r:'我一单(敬)',t:'我(敬)'}, omo:{a:'omo',r:'我一复(敬)',t:'我们(敬)'}, dem:{a:'dem',r:'您二单(敬)',t:'您'}, dap:{a:'dap',r:'您们二复(敬)',t:'您们'}, 'tís':{a:'tís',r:'他三单(敬)',t:'他(敬)'}, tæph:{a:'tæph',r:'他们三复(敬)',t:'他们(敬)'} },
-  mood:   { kŭ:{a:'kŭ',r:'疑问语气',t:'吗?'}, ta:{a:'ta',r:'祈使语气',t:'（请…吧）'}, se:{a:'se',r:'条件语气',t:'如果…就'}, re:{a:'re',r:'虚拟语气',t:'要是…就好了'} },
+  mood:   { nya:{a:'nya',r:'疑问语气',t:'吗?'}, ta:{a:'ta',r:'祈使语气',t:'（请…吧）'}, se:{a:'se',r:'条件语气',t:'如果…就'}, re:{a:'re',r:'虚拟语气',t:'要是…就好了'} },
   modal:  { lai:{a:'lai',r:'能够',t:'能'}, vai:{a:'vai',r:'应该',t:'应该'}, sai:{a:'sai',r:'想要',t:'想'} }
 };
 // 词缀连接音变（依高级语法 1.1）
@@ -5965,7 +5964,7 @@ personDD.setOptions([
   {value:'',label:'（不标）'},{value:'om',label:'我一单 -om'},{value:'oma',label:'我们一复 -oma'},{value:'der',label:'你二单 -der'},{value:'das',label:'你们二复 -das'},{value:'gel',label:'他/她/它三单 -gel'},{value:'gal',label:'他们三复 -gal'},
   {value:'os',label:'我一单(敬) -os'},{value:'omo',label:'我们一复(敬) -omo'},{value:'dem',label:'您二单(敬) -dem'},{value:'dap',label:'您们二复(敬) -dap'},{value:'tís',label:'他/她三单(敬) -tís'},{value:'tæph',label:'他们三复(敬) -tæph'}
 ]);
-moodDD.setOptions([{value:'',label:'陈述（零）'},{value:'kŭ',label:'疑问 -kŭ'},{value:'ta',label:'祈使 -ta'},{value:'se',label:'条件 -se'},{value:'re',label:'虚拟 -re'}]);
+moodDD.setOptions([{value:'',label:'陈述（零）'},{value:'nya',label:'疑问 -nya'},{value:'ta',label:'祈使 -ta'},{value:'se',label:'条件 -se'},{value:'re',label:'虚拟 -re'}]);
 modaDD.setOptions([{value:'',label:'（无）'},{value:'lai',label:'能够 -lai'},{value:'vai',label:'应该 -vai'},{value:'sai',label:'想要 -sai'}]);
 document.getElementById('genGo').addEventListener('click', () => {
   const cfg = {

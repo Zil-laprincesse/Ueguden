@@ -1,7 +1,7 @@
 ---
 title: 维古登语（Ueguden）自学教程
 source: 维古登语自学教程.docx
-converted: 2026-11-08
+converted: 2026-12-05
 ---
 
 # 维古登语（Ueguden）自学教程
@@ -20,7 +20,7 @@ converted: 2026-11-08
 
 **符号约定**：音标用斜杠 / / 括起；尖音符（á é í ó ú ǽ）标记长元音；"词根-词缀"中的连字符表示构词边界；中文释义用引号"…"。
 
-◆ 快速上手三句话：① 语序 SOV，主语＋宾语＋谓语；② 名词加格后缀、动词按"词根+体态+时态+语态+极性+人称+语气+情态"叠加；③ 否定用 -nai，疑问用 -kŭ，祈使用 -ta。
+◆ 快速上手三句话：① 语序 SOV，主语＋宾语＋谓语；② 名词加格后缀、动词按"词根+体态+时态+语态+极性+人称+语气+情态"叠加；③ 否定用 -nai，疑问用 -nya，祈使用 -ta。
 
 ### 第一章 语音与拼写
 
@@ -303,10 +303,10 @@ converted: 2026-11-08
 | 3 | 语态 | -ona（零）/ -rw / -de / -mŭ |
 | 4 | 极性 | （零）/ -dai / -nai |
 | 5 | 人称 | -om / -der / -gel …（常体）；-os / -dem / -tís …（敬体） |
-| 6 | 语气 | （零）/ -kŭ / -ta / -se / -re |
+| 6 | 语气 | （零）/ -nya / -ta / -se / -re |
 | 7 | 情态 | -lai / -vai / -sai |
 
-完整示例：**daph**（读）＋ **-tut**（终止体）＋ **-çe**（过去时）＋ **-rw**（被动）＋ **-nai**（否定）＋ **-om**（1sg）＋ **-kŭ**（疑问）＋ **-vai**（应该）→ **daphtutçerwnaiomkŭvai?**（我难道不应该被读完吗？）
+完整示例：**daph**（读）＋ **-tut**（终止体）＋ **-çe**（过去时）＋ **-rw**（被动）＋ **-nai**（否定）＋ **-om**（1sg）＋ **-nya**（疑问）＋ **-vai**（应该）→ **daphtutçerwnaiomnyavai?**（我难道不应该被读完吗？）
 
 #### 3.2 体态（简单体）
 
@@ -372,14 +372,14 @@ converted: 2026-11-08
 | 第三人称单数 | -gel | -tís |
 | 第三人称复数 | -gal | -tæph |
 
-◆ 敬体用于对长辈、上级或正式场合。例：**Lot mlnkgàlo daphgedemkŭ?**（您读书吗？）
+◆ 敬体用于对长辈、上级或正式场合。例：**Lot mlnkgàlo daphgedemnya?**（您读书吗？）
 
 #### 3.8 语气
 
 | 语气 | 词缀 | 用法 |
 | --- | --- | --- |
 | 陈述语气 | （零形式） | 陈述事实（默认） |
-| 疑问语气 | -kŭ | 构成一般疑问句（吗／呢） |
+| 疑问语气 | -nya | 构成一般疑问句（吗／呢） |
 | 祈使语气 | -ta | 命令、请求（吧／请） |
 | 条件语气 | -se | 如果……就 |
 | 虚拟语气 | -re | 要是……就好了（反事实） |
@@ -424,7 +424,7 @@ converted: 2026-11-08
 
 ### 4. "您读书吗？"（敬体）
 
-▸ 答案：Lot mlnkgàlo daphgedemkŭ?（daph＋ge＋dem＋kŭ）
+▸ 答案：Lot mlnkgàlo daphgedemnya?（daph＋ge＋dem＋nya）
 
 5. 把"应该"加进"我读"（现在时）。
 
@@ -547,7 +547,7 @@ converted: 2026-11-08
 
 **省略主语**：上下文明确时主语可省略（第一人称单数尤常见），但**人称词缀必须保留**：**Lotgàlo vidgeom.**（我看见你——主语 ya 省略）。
 
-主谓均明确时，可仅保留动词（简短回答）：——Lot poemagàlo daphgekŭ?（你读诗吗？）——Daphgeom.（读。）。
+主谓均明确时，可仅保留动词（简短回答）：——Lot poemagàlo daphgenya?（你读诗吗？）——Daphgeom.（读。）。
 
 #### 5.2 名词短语
 
@@ -565,9 +565,9 @@ converted: 2026-11-08
 
 #### 5.4 疑问句
 
-是非问：动词加 **-kŭ**（置于情态之前）：**Ya poemagàlo daphgekŭ?**（我读诗吗？）。口语可仅靠句末升调（书面不推荐）。
+是非问：动词加 **-nya**（置于情态之前）：**Ya poemagàlo daphgenya?**（我读诗吗？）。口语可仅靠句末升调（书面不推荐）。
 
-特殊问：疑问词置于句首，动词**不加** -kŭ：**Kiu poemagàlo daphge?**（谁读诗？）、**Kiom mlnk lot daphçe?**（你读了多少本书？）。
+特殊问：疑问词置于句首，动词**不加** -nya：**Kiu poemagàlo daphge?**（谁读诗？）、**Kiom mlnk lot daphçe?**（你读了多少本书？）。
 
 #### 5.5 祈使句与感叹句
 
@@ -645,7 +645,7 @@ converted: 2026-11-08
 | 2sg / 2pl | -der / -das | -dem / -dap |
 | 3sg / 3pl | -gel / -gal | -tís / -tæph |
 
-例：**Lot mlnkgàlo daphgedemkŭ?**（您读书吗？——敬体）；**Lot mlnkgàlo daphgederkŭ?**（你读书吗？——常体）。
+例：**Lot mlnkgàlo daphgedemnya?**（您读书吗？——敬体）；**Lot mlnkgàlo daphgedernya?**（你读书吗？——常体）。
 
 #### 6.2 功能助词
 
@@ -752,7 +752,7 @@ converted: 2026-11-08
 | 极性 | （零）肯定 / -dai 肯定强调 / -nai 否定 |
 | 人称（常体） | -om / -oma / -der / -das / -gel / -gal |
 | 人称（敬体） | -os / -omo / -dem / -dap / -tís / -tæph |
-| 语气 | （零）陈述 / -kŭ 疑问 / -ta 祈使 / -se 条件 / -re 虚拟 |
+| 语气 | （零）陈述 / -nya 疑问 / -ta 祈使 / -se 条件 / -re 虚拟 |
 | 情态 | -lai 能够 / -vai 应该 / -sai 想要 |
 
 ### 附录 B 数词速查
@@ -875,7 +875,7 @@ converted: 2026-11-08
 | Ya toki tokingàlo vidge. | 我看见这个人。 |
 | Yaphnó mlnk bela est. | 我们的书是美丽的。 |
 | Ya poemagàlo daphgenaiom. | 我不读诗。 |
-| Ya poemagàlo daphgekŭ? | 我读诗吗？ |
+| Ya poemagàlo daphgenya? | 我读诗吗？ |
 | Kiu poemagàlo daphge? | 谁读诗？ |
 | Poemagàlo daphta. | 读诗吧！ |
 | Ya poemagàlo dæs daphtutçeom. | 我读完了那首诗。 |
@@ -886,7 +886,7 @@ converted: 2026-11-08
 | Kár nokt est, yaph dormir. | 因为夜已深，我们睡觉。 |
 | Lot limse, ya vidge. | 如果你吃，我就看。 |
 | Kvankam ya vol, ya povnai. | 尽管我想要，但是我不能。 |
-| Lot mlnkgàlo daphgedemkŭ? | 您读书吗？（敬体） |
+| Lot mlnkgàlo daphgedemnya? | 您读书吗？（敬体） |
 | Lotgàlo ya vidge. | 你，我看见。（OSV 强调） |
 
 ### 附录 E 综合对话
