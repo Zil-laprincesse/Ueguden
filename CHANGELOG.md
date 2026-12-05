@@ -14,6 +14,24 @@
 
 ---
 
+## [语言 · 勘误轮] 2026-12-05 — 全面勘误：音标 / 拼写 / 词类 / 逻辑
+
+> 版次不变：词典第七版（`dict_rev = 7`）；词条 **4365 → 4364**（删除与 `pagina` 重复的 `página`）。
+
+- **音标**：`ĉini` `/ˈsi.ni/` → `/ˈtʃi.ni/`（ĉ = /tʃ/）；`swisuphas` `/swiˈsuphas/` → `/swiˈsufas/`（ph = /f/）；
+  `matĉa`、`svitĉo` 补全 `ĉ` 的 /tʃ/（`/ˈmatʰtʃa/`、`/ˈsvitʰtʃo/`）。
+- **拼写 / 词条**：`doktorina`（教义）→ **`doktrino`**（拉丁 `doctrina`，原词形误含 doktor）；删除重复条目 **`página`**；
+  `w`、`x` 两条坏释义改为「半元音 /w/：浊圆唇软腭近音」「固定组合：读 /ks/」。
+- **词类**：`çi`/`kio`/`ta`/`kelka` → 代词，`kial`/`kie`/`kiel` → 副词，`devai` → 动词，`prunt-`/`ven` → 词根，
+  `hasta-avanc` → 动词，统一到《词法规范》十类；词类分布表重算。
+- **词源**：`journalistino`、`tokinin` 的 `-ino/-in` 改注为「世界语借入的阴性标记」，不再与已废亲昵小称 `-ina/-ino` 混淆。
+- **逻辑统一**：谓语形容词补主格 `-t`（`belat`/`grandat`/`félat`/`hárat`），落实《词法规范》§4.1「形容词必须与名词同格」；
+  改 06 / 08 / 12 三份 docx 共 11 处，总纲与 8 份 md 同步；小说语料另修 1 处。
+- **工具链**：`dictionary.html` 内嵌词库重建（`DICT_REV` 33）、`dictation.html`、默写卷、教程 docx/pdf；全仓词条数 4365 → 4364。
+- **自检**：`python tools/validate.py` 错误 0 ｜ 提示 0；全仓 `/kʌ/`、`kŭ`（除 trekŭ）、`4365/4366` 残留均为 0。
+
+---
+
 ## [语言 · 第十轮] 2026-12-05 — 词缀 -nya（疑问语气与亲昵小称并轨）
 
 > 版次不变：词典第七版（`dict_rev = 7`）；词条 **4366 → 4365**（删 -ina/-ino 两条，增 -nya 一条）。

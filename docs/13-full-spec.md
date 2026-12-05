@@ -1939,7 +1939,7 @@ Tokin ke ya vidge, dormirge.（我看见的那个人在睡觉。）
 
 含指示词：
 
-Toka mlnk ke lot daph, bela est.（你读的那本书是美丽的。）
+Toka mlnk ke lot daph, belat est.（你读的那本书是美丽的。）
 
 ## 十、名词性从句（宾语从句/主语从句）
 
@@ -2352,7 +2352,7 @@ est 表"是/存在"（零时态常见）；kra 表判断强调（"正是"）：T
 
 #### 5.4 反事实与虚拟【规范建议】
 
-条件 -se 表假设；虚拟 -re 表反事实。组合表达"如果（过去）……就会……"：Lot venirse, ya féla estomre.（如果你来了，我就会高兴——但你没来。）。
+条件 -se 表假设；虚拟 -re 表反事实。组合表达"如果（过去）……就会……"：Lot venirse, ya félat estomre.（如果你来了，我就会高兴——但你没来。）。
 
 #### 5.5 语篇连接词
 
@@ -2601,7 +2601,7 @@ r 颤音强调：重读动词词根音节 r 可延长为双颤音 rr，增强气
 | 间接疑问 | ke ＋ 动词条件语气 -se | Ya demand ke lot venirse. |
 | 比较级 | pli ＋ 形容词 ＋ ol | Lot pli hára ol ya. |
 | 最高级 | pleymulta ＋ 形容词 | Toki makont pleymulta hára est. |
-| 反事实 | 条件 -se ＋ 虚拟 -re | Lot venirse, ya féla estomre. |
+| 反事实 | 条件 -se ＋ 虚拟 -re | Lot venirse, ya félat estomre. |
 | 从句主语省略 | 承前可省略，人称词缀保留 | Kiam venge, lot vidgeom. |
 | 间接请求 | 条件/虚拟软化祈使 | Ke lot volse, ya informom. |
 | 委婉否定 | -nai ＋ 敬体 | Ya scienaios. |

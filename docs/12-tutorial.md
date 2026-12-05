@@ -262,7 +262,7 @@ converted: 2026-12-05
 
 **A**：Ya tokin. Toki kiemæt tré tokin est. （我是人。这个教室里有三个人。）
 
-**B**：Wa. Yaph mlnkgàlo daphge. Yaló mlnk bela est. （是的。我们在读书。我的书是美丽的。）
+**B**：Wa. Yaph mlnkgàlo daphge. Yaló mlnk belat est. （是的。我们在读书。我的书是美丽的。）
 
 **A**：Éno, tvá, tré mlnk tabloæt en est. （一、二、三本书在桌上。）
 
@@ -511,7 +511,7 @@ converted: 2026-12-05
 
 **Yaphnó sov makontæt en est.** （我们的房子在山里。）
 
-**Toki sov bela æ granda est.** （这房子是美丽的和大大的。）
+**Toki sov belat æ grandat est.** （这房子是美丽的和大大的。）
 
 **Belas sovæt yaph æ kamaradi kune parlaroma.** （在这座美丽的房子里，我和朋友一起说话。——方位格一致）
 
@@ -519,7 +519,7 @@ converted: 2026-12-05
 
 **Toki kænsov yaphnó kæn est.** （这座家庭住宅是我们的家。）
 
-**Yaph kune féla estoma.** （我们在一起很开心。）
+**Yaph kune félat estoma.** （我们在一起很开心。）
 
 ## 第四章练习
 
@@ -607,7 +607,7 @@ converted: 2026-12-05
 
 **A**：Ya sci ke lot toki mlnk daphçeder. （我知道你读过这本书。——名词性从句）
 
-**B**：Wa. Toki mlnk bela est, kár ya toki mlnk dæs daphphageom. （是的。这本书很美，因为我在读它。——原因从句）
+**B**：Wa. Toki mlnk belat est, kár ya toki mlnk dæs daphphageom. （是的。这本书很美，因为我在读它。——原因从句）
 
 **A**：Ke lot volse, ya toki mlnk loton donar. （如果你想要的话，我把这本书给你。——条件从句）
 
@@ -627,7 +627,7 @@ converted: 2026-12-05
 
 ### 3. 翻译："如果你来，我就高兴。"（高兴 féla）
 
-▸ 答案：Lot venirse, ya féla estom.
+▸ 答案：Lot venirse, ya félat estom.
 
 ### 4. 用 OSV 强调宾语："你，我看见。"
 
@@ -873,7 +873,7 @@ converted: 2026-12-05
 | Làngom. | 我喜欢你。（省略主语与宾语） |
 | Tokinma poemagàlo daphge. | 人读诗。 |
 | Ya toki tokingàlo vidge. | 我看见这个人。 |
-| Yaphnó mlnk bela est. | 我们的书是美丽的。 |
+| Yaphnó mlnk belat est. | 我们的书是美丽的。 |
 | Ya poemagàlo daphgenaiom. | 我不读诗。 |
 | Ya poemagàlo daphgenya? | 我读诗吗？ |
 | Kiu poemagàlo daphge? | 谁读诗？ |
@@ -895,7 +895,7 @@ converted: 2026-12-05
 
 **A**：Salút, kamaradi! Kiam lot venge, yaph kune parlaroma. （你好，朋友！当你回来时，我们一起说话。）
 
-**B**：Salút! Ya yester andarçeom makonton. Toki makont hára æ bela est. （你好！我昨天向山里去了。那座山又高又美。——与格表方向）
+**B**：Salút! Ya yester andarçeom makonton. Toki makont hárat æ belat est. （你好！我昨天向山里去了。那座山又高又美。——与格表方向）
 
 **A**：Kiam lot andarçe, lot kio vidçe? （你去的时候，看见了什么？）
 
@@ -903,7 +903,7 @@ converted: 2026-12-05
 
 **A**：Bela! Sed nun nokt est, yaph kænæt revenoma. （真美！但现在天黑了，我们回家吧。）
 
-**B**：Wa. Yaph kænæt revenoma, ke yaph kune féla estoma. （好的。我们回家——我们在一起很开心。）
+**B**：Wa. Yaph kænæt revenoma, ke yaph kune félat estoma. （好的。我们回家——我们在一起很开心。）
 
 **A**：Tial ya esperom! （所以我期待！）
 

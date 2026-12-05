@@ -978,7 +978,7 @@ El longe leterogàlo ricevçenai. Kiam el vidçe ke sendinto mon estçe, Zhouyil
 
 “亲爱的周逸灵：
 
-Salút. Kiel lot nun fartge? Serto tre bone. De kiam lot urbetogàlo forlasçe, ya sempre pensçe kiam lot revenitelai. Kelkafoy, kiam ya solus en tritikkampo penterçe, ya pri lot pensge; ankau kiam ya solus en restauranto limçe. Omnifoy kiam ya pri toki pensçe, ya kalkulge kiam lot revenjelai. Hivér pasçe, printem pasçe; kiam somer ankau preskau pasçe, dank’ al Dio, lot fine revençe. Kiam ya toka novangàlo sciçe, toki sento malfaçilali esprimerabela estçe; do, en vialó revenoló vespero, ya leterogàlo loton panónçe. Ya toka sovhavantinogàlo — Chennainai, ne-nya? — memorge. Ya elgàlo peteĝçe vaygàlo loton alport. Kár ya ne povçe lotgàlo énom momentogàlo renkont, ya bedaurçe; yaph konsiderta ke kribogàlo vidi kiel vizaĝogàlo vidi est.
+Salút. Kiel lot nun fartge? Serto tre bone. De kiam lot urbetogàlo forlasçe, ya sempre pensçe kiam lot revenitelai. Kelkafoy, kiam ya solus en tritikkampo penterçe, ya pri lot pensge; ankau kiam ya solus en restauranto limçe. Omnifoy kiam ya pri toki pensçe, ya kalkulge kiam lot revenjelai. Hivér pasçe, printem pasçe; kiam somer ankau preskau pasçe, dank’ al Dio, lot fine revençe. Kiam ya toka novangàlo sciçe, toki sento malfaçilali esprimerabelat estçe; do, en vialó revenoló vespero, ya leterogàlo loton panónçe. Ya toka sovhavantinogàlo — Chennainai, ne-nya? — memorge. Ya elgàlo peteĝçe vaygàlo loton alport. Kár ya ne povçe lotgàlo énom momentogàlo renkont, ya bedaurçe; yaph konsiderta ke kribogàlo vidi kiel vizaĝogàlo vidi est.
 
 你好。你近来如何？一定很不错吧。我自打你离开小镇后就想着你什么时候能再回来。有时在麦田一个人画画时我会想到你，在饭店一个人吃饭时也会。每每想到这些时，我就计算着你何时可以回来。冬天过去了，春天过去了，到了夏天也快过去时，谢天谢地，你终于回来了。我知道这个消息后，那种心情是难以言表的，于是，你回来当晚，我就写了信给你。我记得那个房东，陈奶奶吧？我托她带给你的，第一时间无法相见我很遗憾，就权当见字如面吧。
 

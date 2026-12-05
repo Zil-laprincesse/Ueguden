@@ -200,7 +200,7 @@ Tokin ke ya vidge, dormirge.（我看见的那个人在睡觉。）
 
 **含指示词**：
 
-Toka mlnk ke lot daph, bela est.（你读的那本书是美丽的。）
+Toka mlnk ke lot daph, belat est.（你读的那本书是美丽的。）
 
 ## 十、名词性从句（宾语从句/主语从句）
 
