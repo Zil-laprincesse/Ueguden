@@ -580,7 +580,7 @@ Omni iam tokalia ante estçe. SPICzimeræt, Zhangxuming membroøt projektotégò
 
 一切都已如初，SPIC活动室里，章绪明正在与成员们研讨项目，天花板上的投影仪投射出的光映在幕布上，桌子上零散而又不紊乱地摆着几沓文件，周逸灵正在整理它们。窗帘被拉上了，整个活动室内部有些幽暗。关沨的到来并没有打断成员们的研讨会，他们对此已经习以为常了。
 
-Mon singarde malanten andarçe, valaute éno shaisetogàlo tirçe æ malrapide sidiçe. Mon sela næ plenli de toka «fugo» nuper ante reagçe; monló fruntoæt kelkat tenuat sudorogutotémé pençe. Mon shaisetoæt fulcirçede, malanten klinçede æ lau forto malfortençe. Mitinko, ve kelkam dientégòle daurçe, iam monló korpusgàlo æ animogàlo lacjçe; post mitinko, mon sela hastli «fuga» eksterençevai; internat aferåt, mon eltenlainya gála næ — iam sóli ekstera premo mongàlo tormentar sufiĉçe. Konsosiatioló fondo, «Judiçiastró»okazio, ekstera publika opinio… omni toki, ve mon frentjevai, estçe. Guanfeng shaisæt malforta falçe; toki momentoæt, mon sóli éno ĉesam knopfogàlo ganta volçe, omni énoli halti, sin sina énoli hresta las.
+Mon singarde malanten andarçe, valaute éno shaisetogàlo tirçe æ malrapide sidiçe. Mon sela næ plenli de toka «fugo» nuper ante reagçe; monló fruntoæt kelkat tenuat sudorogutotémé pençe. Mon shaisetoæt fulcirçede, malanten klinçede æ lau forto malfortençe. Mitinko, ve kelkam dientégòle daurçe, iam monló korpusgàlo æ animogàlo lacjçe; post mitinko, mon sela hastli «fuga» eksterençevai; internat aferåt, mon eltenlaiia gála næ — iam sóli ekstera premo mongàlo tormentar sufiĉçe. Konsosiatioló fondo, «Judiçiastró»okazio, ekstera publika opinio… omni toki, ve mon frentjevai, estçe. Guanfeng shaisæt malforta falçe; toki momentoæt, mon sóli éno ĉesam knopfogàlo ganta volçe, omni énoli halti, sin sina énoli hresta las.
 
 他小心地走到后面，轻轻拉来一个板凳，缓缓地坐下。刚才的那场“逃亡”他还没有完全反应过来，前额挂着几滴细密的汗珠。他倚着凳子，向后一靠，顺势瘫软了下去。连续几天的会议本已让他身心俱疲，会后还要匆匆忙忙地“逃”出去，内部的事务能不能接住不说，光是外界的压力就已经够他受的了。学会的成立，“审判者”事件，外界的舆论……这一切都是他需要去面对的。关沨瘫倒在椅子上，此刻的他只想拿一个暂停键，让一切都先停一停，让自己缓一缓。
 
@@ -846,7 +846,7 @@ Daia el hejmen tagmezli revençe, vojoæt trans via el konatam figuragàlo renko
 
 “上次的‘审判者’事件后，有几件事还没有完全办妥，有几件事，只能我去……”
 
-«Vay Pseudogopus, næ-nya — toka mondoló lot.» — Donghao rektali vaygàlo elmonterçe.
+«Vay Pseudogopus, næ-ia — toka mondoló lot.» — Donghao rektali vaygàlo elmonterçe.
 
 “是普赛多格普斯吧，那个世界的你。” 冬灏直截了当地点了出来。
 
@@ -894,7 +894,7 @@ Post daia el omnim afertégòle sarkinçe, iam sirka noktomezo; Chennainai, ekst
 
 “好的，知道啦陈奶奶！” 周逸灵回应道。说着，她拉灭了灯，躺在床上，身是在这儿，心思早已飘向远方。
 
-«Serto iter tokion vençe — serto subite. yester ya sela maljuna Guan pontoøt parlarçe, hodie ya iam alvençe. Yalógàloó paroltémé ífagàlo falsim, ve vay mongàlo kolerjçe, havçeia, dali mon yagàlo komercvojaji lasçe? Pseudogopusló afero shajnge møli grandam relatiogàlo yaøt havi, næ-ia? Wa, sær ya el est, el ya est. Finfine, ya sina vençesai. vøiaæt maljuna Guan æ Guanfeng toka posttagmezogàlo parlarçe? Shajne ífa respondekoæt? Ífa persistoæt? Næ, næ exakte; næ mæt pensta; toki afero mon nenium relatioøt havge; ya sina vençesai, Wa. Kiyalon tokion venjesai? Vøia ibie est? Ya yaló intuicioøt tokion vençe; toki fidindaia? Se ya elgàlo renkonttenai, vøia fari? Sæia ya andarta? gála iterven æ iterporto? Møli bone næ iterven; toki publika financa voyajo-ia? Ŭna nifa malica sentgede… Se ya elgàlo renkontte, vøia fari? Elgàlo subijia? gála sekrete observar? Subji — næ vershajne; observar — toki eblge… El serto tokion vente, sær el elva ya; yaló énot intuitio æ elló sama estevai, estevai, Wa. Kiyalon senkonsiosli tokion vençe? çi ibie sempre ífa hejma odoro; abo næ vata grada, ve daia el pensçe, yaló kapo plenge de toki loko-ia? Lito ibie bona; abo vay malmola lito, abo exakte tokali ya mola litoæt dorm kutimgenai. De pueritia ya toka malmola litoæt dormge; sær toki-ia? Æ klikvúp ibie bona; ya serto klikvúpgàlo lim shatge; ya klikvúpamanto; morga matene ya klikvúpgàlo ibie aĉet andarte. Ho, ya æ nifa rén portjesai; møli bone æ teknikagàlo rén port; abo teknikagàlo lerni ibie labori bezonge, næ-ia? Ya scigenai héra someram laboroservitiogàlo ricevgenya…»
+«Serto iter tokion vençe — serto subite. yester ya sela maljuna Guan pontoøt parlarçe, hodie ya iam alvençe. Yalógàloó paroltémé ífagàlo falsim, ve vay mongàlo kolerjçe, havçeia, dali mon yagàlo komercvojaji lasçe? Pseudogopusló afero shajnge møli grandam relatiogàlo yaøt havi, næ-ia? Wa, sær ya el est, el ya est. Finfine, ya sina vençesai. vøiaæt maljuna Guan æ Guanfeng toka posttagmezogàlo parlarçe? Shajne ífa respondekoæt? Ífa persistoæt? Næ, næ exakte; næ mæt pensta; toki afero mon nenium relatioøt havge; ya sina vençesai, Wa. Kiyalon tokion venjesai? Vøia ibie est? Ya yaló intuicioøt tokion vençe; toki fidindaia? Se ya elgàlo renkonttenai, vøia fari? Sæia ya andarta? gála iterven æ iterporto? Møli bone næ iterven; toki publika financa voyajo-ia? Ŭna nifa malica sentgede… Se ya elgàlo renkontte, vøia fari? Elgàlo subijia? gála sekrete observar? Subji — næ vershajne; observar — toki eblge… El serto tokion vente, sær el elva ya; yaló énot intuitio æ elló sama estevai, estevai, Wa. Kiyalon senkonsiosli tokion vençe? çi ibie sempre ífa hejma odoro; abo næ vata grada, ve daia el pensçe, yaló kapo plenge de toki loko-ia? Lito ibie bona; abo vay malmola lito, abo exakte tokali ya mola litoæt dorm kutimgenai. De pueritia ya toka malmola litoæt dormge; sær toki-ia? Æ klikvúp ibie bona; ya serto klikvúpgàlo lim shatge; ya klikvúpamanto; morga matene ya klikvúpgàlo ibie aĉet andarte. Ho, ya æ nifa rén portjesai; møli bone æ teknikagàlo rén port; abo teknikagàlo lerni ibie labori bezonge, næ-ia? Ya scigenai héra someram laboroservitiogàlo ricevgeia…»
 
 “真的又来到这了啊，可真突然，昨天还与老关在桥上说事，今天就到地方了。是我的措辞有什么不对让他生气了所以让我出差？普赛多格普斯的事好像与我的关系最大吧，嗯，毕竟我就是她，她就是我。说到底还是我自己想来。那天下午老关和关沨聊了些什么？好像是什么责任？什么坚持？不，不对，不要想他了，这事与他就没关系，是我自己想来的，嗯。我为什么想来这里？这里有什么？我是凭自己的直觉来到了这里，这靠谱吗？如果没遇见她怎么办？我该去哪里？还是回去交差？还是不回去好，这算公费旅游吗？我突然感觉有点邪恶……如果遇到她了怎么办？要把她制服？还是暗中观察？制服的话不太可能，观察倒是可以……她一定会来这儿的吧，毕竟是另一个我，我和她的第一直觉应该是一样的，理应一样，嗯。我为什么会下意识来到这里？这里总有一种老家的气息，但不至于一想脑子里全是这个地方吧？这里的床不错，虽然是硬板床，但也正好睡不习惯软床。从小就是睡这种硬板床，难道是因为这个？这儿的面包也不错，我就爱吃面包了，我是个面包爱好者，明天早上去买这的面包。哦，我还要带回去些，最好把技术也带回去，可学技术要在那儿工作吧，不知道老板收不收暑假工……”
 
@@ -930,7 +930,7 @@ Chennainai ridetçe æ tŭçe: «Venontsemajne somera urbetoló drúpran, samali
 
 陈奶奶笑了笑，说：“下一礼拜是小镇的夏季庆典，就和去年的秋季庆典一样。我们对一切都还没来得及策划，所以……”
 
-«Lot volgesainya ve ya helpta?» — Zhouyiling rektali demandçe.
+«Lot volgesaiia ve ya helpta?» — Zhouyiling rektali demandçe.
 
 “是想让我帮忙吗？” 周逸灵直截了当地问。
 

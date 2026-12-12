@@ -15,11 +15,49 @@
 
 ---
 
+## [未发布] 2026-12-12 — 语法功能词换代（与 g/ĝ 拼写统一同日）
+
+> GPT 工作区并入的**功能词重整**；上一则日志只记了拼写，这里补齐。版次不变：`dict_rev = 7`；词条 4344。
+
+- **疑问语气**：`-nya` → **`-ia`**（/i.ja/）；`-nya` 只保留「亲昵小称」义，不再兼作疑问。
+- **从句引导**：`ke` → **`ve`**（关系/名词性从句）；`kiam` → **`daia`**；`kár` → **`sær`**；
+  `kvankam` → **`abo`**；`sed` 并入 `abo`；`do` / `ol` / `gis` / `tial` 删除。
+- **代词**：`kiu` / `kio` → **`tokinia` / `vøia`**；`mem` → **`sina`**；`çi` / `kelka` 删除。
+- **否定与构词**：`mal-` / `ne-` → **`va-` / `næ-`**，新增独立否定助词 **`næ`**；`re-` → **`iter-`**。
+- **分词**：`-ant-` / `-int-` / `-ont-` → **`-get` / `-çet` / `-tet`**（后缀式形容词标记）。
+- **介词**：`en` / `kun` / `pri` 删除（由格后缀承担）；`apud / de / inter / lau / post / sub / super / trans` 等保留。
+
+**旧 → 新 迁移对照**
+
+| 功能 | 旧 | 新 |
+| --- | --- | --- |
+| 疑问语气 | `-nya` | `-ia` |
+| 关系/名词性从句 | `ke` | `ve` |
+| 时间从句 | `kiam` | `daia` |
+| 原因从句 | `kár` | `sær` |
+| 让步从句 | `kvankam` | `abo` |
+| 转折 | `sed` | `abo` |
+| 疑问代词 | `kiu` / `kio` | `tokinia` / `vøia` |
+| 「自己」 | `mem` | `sina` |
+| 否定前缀 | `mal-` / `ne-` | `va-` / `næ-`（＋助词 `næ`） |
+| 「再次、回」 | `re-` | `iter-` |
+| 现在/过去/将来分词 | `-ant-` / `-int-` / `-ont-` | `-get` / `-çet` / `-tet` |
+| 介词 | `en` / `kun` / `pri` | 删除（改由格后缀） |
+| 其他删除 | `do` / `ol` / `gis` / `tial` / `çi` / `kelka` | — |
+
+- **落地**：词典、规范、语料（小说已有 213 处 `-ia`）、`dictionary.html` / `dictation.html`、`validate.py` 同步。
+- **本轮补漏**：`validate.py` 增加功能词白名单（`daia`/`tokinia`/`vøia`… 防与 `-ia` 同尾误判）、移除已删词缀 `en`；
+  清理小说 3 处旧 `-nya` 疑问形（`eltenlaiia` / `ricevgeia` / `volgesaiia`）；
+  修正《句法规范》§8.3「用 abo 或 abo」为「用 abo」。
+- **自检**：`python tools/validate.py` 错误 0；`--corpus` 提示 1（存量未收录词形）。
+
+---
+
 ## [未发布] — 下一轮
 
 - [ ] 清理语料中的世界语残留（`tools/validate.py --corpus` 报 68 处，集中在小说篇）
 - [ ] 语料层的前置介词改写：规范与教程已统一为后置词（`sovæt en`），小说与书信正文尚未逐句过
-- [ ] `tools/validate.py --corpus` 报 1260 个未收录词形（多为屈折形、专名音译与待收新词），逐个判定是否入典
+- [ ] `tools/validate.py --corpus` 报 1321 个未收录词形（多为屈折形、专名音译与待收新词），逐个判定是否入典
 - [ ] 语料其他篇目仍用省形词干（小说 `falçe`、`ridçe`），按本轮裁定统一为 `falaçe`、`ridaçe` 一类
 
 ---

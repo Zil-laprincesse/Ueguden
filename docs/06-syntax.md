@@ -188,7 +188,7 @@ Ya poemagàlo daphge æ fíexgàlo kantar.（我读诗并且唱歌。）
 
 ### 8.3 转折
 
-用abo或abo（但是），置于转折部分开头。
+用abo（但是），置于转折部分开头。
 
 Ya poemagàlo daphsaiom, abo mlnk estnai.（我想读诗，但是书不在。）
 

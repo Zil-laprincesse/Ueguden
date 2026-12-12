@@ -154,7 +154,7 @@ CORPUS_TOKEN = "[" + re.escape("".join(sorted(WORD_CHARS))) + "ˈ]{2,}"
 AFFIXES = sorted(
     """gàlo gòle ona anto bela itá ment ize mis tut pha shŭ nai dai lai vai sai
     çe ge te rw de mŭ ma mé on un øt ŭt æt åt ló nó om oma der das gel gal os omo
-    dem dap tís tæph ia nya get çet tet ta se re an er es ion il lok li if en i ti rad sén tús ión
+    dem dap tís tæph ia nya get çet tet ta se re an er es ion il lok li if i ti rad sén tús ión
     té t m f c s""".split(),
     key=len, reverse=True,
 )
@@ -163,6 +163,14 @@ AFFIXES = sorted(
 ESPERANTO = {
     "la", "kaj", "ĉu", "povas", "devus", "estas", "estis", "kion", "ĉar",
     "mi", "vi", "li", "ŝi", "ĝi", "ili", "ni", "jes", "ĉio", "ĉiu",
+}
+
+# 语法功能词白名单（2026-12 功能词重整）：与 -ia 同尾的连词/代词/助词，
+# 避免词缀剥离把它们误判为「词干 + 疑问后缀」。
+WHITELIST = {
+    "daia", "dali", "ve", "sær", "abo", "enta", "dum", "gála", "inta", "óta",
+    "úna", "neke", "kray", "tokia", "tokalia", "tokio", "tokinia", "vøia",
+    "sina", "næ", "æ", "se",
 }
 
 
@@ -189,7 +197,7 @@ def strip_affixes(token: str, known: set[str]) -> bool:
 def check_corpus(data: dict) -> None:
     if not data:
         return
-    known = {e["word"].lower() for e in data["entries"]}
+    known = {e["word"].lower() for e in data["entries"]} | WHITELIST
     base = os.path.join(ROOT, "corpus")
     unknown: Counter[str] = Counter()
     esperanto: Counter[str] = Counter()
