@@ -183,7 +183,7 @@ const NOVEL = [
  "—2025.10.25"],
 
 // ===== 序章（二） =====
-["序章（二）  The Édēn", "Antauĉapitro Tvat · Édēn"],
+["序章（二）  The édēn", "Antauĉapitro Tvat · Édēn"],
 ["秋风萧瑟，万物始寂。",
  "Autumnusló vent fremçe; omnifer shiléntenmisçe."],
 ["天气逐渐转凉，白昼逐渐变短，夜的宁静占据了一天中的大部分时间。夜晚，人们大都睡着了，整个世界在沉睡之中，星光漫天，月光皎洁，秋风拂面。树叶大都变得金黄，而下端渐绿，风一吹，漫漫悠悠，飘飘荡荡。",
@@ -246,7 +246,7 @@ const NOVEL = [
  "«Kiogàlo monph volgesai? Kio monphnó venoló goal tokion?» Guanfeng haltçe æ helpantogàlo demandçe."],
 ["“听他们的口号和外界消息，他们对SPIC有关‘审判者’事件的行动持有怀疑态度，并在您上任主席团首席行政官后发表出‘审判者’事件是SPIC为提升政治地位而自导自演的这样类似的言论。现在他们正要求您对外界做出一个合理的解释。”敬业的助手这样说。",
  "«Monphló sloganatégòle æ eksteram novantégòle audinte — monph pri SPICló shchŭ, pri «Judiçiastró»okazion, dubam sintenogàlo havçe; æ post kiam lot kiel prezidantaroló ĉefadministranto inaugurçe, monph similam paroltégòle publikjçe, ke «Judiçiastró»okazio de SPIC, vayló politikam lokusgàlo lev, memaranjarwçe. Nun monph postulge ke lot eksteron lógaim klarigogàlo donarta.» — diliĝensi helpanto tokali tŭçe."],
-["又是一阵沉默。关沤这样总是让我们敬业的助手难堪。",
+["又是一阵沉默。关沨这样总是让我们敬业的助手难堪。",
  "Iter momento shanti. Guanfeng sempre tokali yaphnó diliĝensim helpantogàlo embarasçe."],
 ["“我……我知道了，谢谢你的回复。”不知过了多久，关沨终于回了他一句话。他无可奈何地摇了摇头，像是在对一个时代结束而感到惋惜，又像是对这个仍在襁褓中的婴儿似的学会的未来感到些许担忧，亦或，是对SPIC命运的叹惜与无奈。但更多的是无可奈何，束手无策，他把手中的钢笔盖上，又整了整桌子上大大小小的文件。",
  "«Ya… ya scige. Dankon kár lotló respondo.» Post nekonata tempus, Guanfeng fine monon éno frazoøt respondçe. Mon senforte kapogàlo skuçe — shajne éno ætasló fino bedaurante, shajne iom pri toki konsosiatioló futuro, ankorau infano en vindotémé, zorgante, au — pri SPICló sorto suspirante æ senpovante. Sed plej multli senpoves, sen metodus estçe. Mon monló ĉefam kovrilogàlo fermçe, æ tabloæt dokumentomé, granda æ malgranda, órdajçe."],
@@ -455,7 +455,7 @@ const NOVEL = [
  "Omnigòle afertégòle pakinte, iam preskau noktomezo; Chennainai, ekster pordo, zorgli tŭçe: «Lingzi, iam malfruli; fruli dormta!» Zhouyiling tokigàlo audinte, komprenli ridetçe; elló koroló sento toki lokon ankau multli levçede."],
 ["“好的，知道啦陈奶奶！” 周逸灵回应道。说着，她拉灭了灯，躺在床上，身是在这儿，心思早已飘向远方。",
  "«Bone, komprençe, Chennainai!» Zhouyiling respondçe. Tokali tŭçe, el lampogàlo estingçe, litoæt kushçe; korpo ibie estçe, sed penso iam longe malproksimen flugçe."],
-["“真的又来到这了啊，可真突然，昨天还与老关在桥上说事，今天就到地方了。是我的措辞有什么不对让他生气了所以让我出差？普赛多格普斯的事好像与我的关系最大吧，嗯，毕竟我就是她，她就是我。说到底还是我自己想来。那天下午老关和关沨聊了些什么？好像是什么责任？什么坚持？不，不对，不要想他了，这事与他就没关系，是我自己想来的，嗯。我为什么想来这里？这里有什么？我是凭自己的直觉来到了这里，这靠谱吗？如果没遇见她怎么办？我该去哪里？还是回去交差？还是不回去好，这算公费旅游吗？突然感觉有点邪恶……如果遇到她了怎么办？要把她制服？还是暗中观察？制服的话不太可能，观察倒是可以……她一定会来这儿的吧，毕竟是另一个我，我和她的第一直觉应该是一样的，理应一样，嗯。我为什么会下意识来到这里？这里总有一种老家的气息，但不至于一想脑子里全是这个地方吧？这里的床不错，虽然是硬板床，但也正好睡不习惯软床。从小就是睡这种硬板床，难道是因为这个？这儿的面包也不错，我就爱吃面包了，我是个面包爱好者，明天早上去买这的面包。哦，我还要带回去些，最好把技术也带回去，可学技术要在那儿工作吧，不知道老板收不收暑假工……”",
+["“真的又来到这了啊，可真突然，昨天还与老关在桥上说事，今天就到地方了。是我的措辞有什么不对让他生气了所以让我出差？普赛多格普斯的事好像与我的关系最大吧，嗯，毕竟我就是她，她就是我。说到底还是我自己想来。那天下午老关和关沨聊了些什么？好像是什么责任？什么坚持？不，不对，不要想他了，这事与他就没关系，是我自己想来的，嗯。我为什么想来这里？这里有什么？我是凭自己的直觉来到了这里，这靠谱吗？如果没遇见她怎么办？我该去哪里？还是回去交差？还是不回去好，这算公费旅游吗？我突然感觉有点邪恶……如果遇到她了怎么办？要把她制服？还是暗中观察？制服的话不太可能，观察倒是可以……她一定会来这儿的吧，毕竟是另一个我，我和她的第一直觉应该是一样的，理应一样，嗯。我为什么会下意识来到这里？这里总有一种老家的气息，但不至于一想脑子里全是这个地方吧？这里的床不错，虽然是硬板床，但也正好睡不习惯软床。从小就是睡这种硬板床，难道是因为这个？这儿的面包也不错，我就爱吃面包了，我是个面包爱好者，明天早上去买这的面包。哦，我还要带回去些，最好把技术也带回去，可学技术要在那儿工作吧，不知道老板收不收暑假工……”",
  "«Serto iter tokion vençe — serto subite. Hierau ya ankorau kun maljuna Guan pontoæt parlarçe, hodiau ya iam alvençe. Yalógàloó paroltémé ífagàlo falsim, ke vay mongàlo kolerigçe, havçenya, do mon yagàlo komercvojaĝi lasçe? Pseudogopusló afero shajnge plej grandam relatiogàlo kun ya havi, ne-nya? Wa, kár ya el est, el ya est. Finfine, ya mem vençesai. Pri kio maljuna Guan æ Guanfeng toka posttagmezogàlo parlarçe? Shajne ífa pri respondeko? Ífa pri persisto? Ne, ne exakte; ne pri mon pensta; toki afero kun mon nenium relatiogàlo havge; ya mem vençesai, Wa. Kiyalon tokion venigesai? Kio ibie est? Ya yaló intuicioøt tokion vençe; toki fidindanya? Se ya elgàlo renkonttenai, kio fari? Kie ya andarta? Au reven æ reporto? Pli bone ne reven; toki publika financa vojaĝo-nya? Ŭna iom malica sentgede… Se ya elgàlo renkontte, kio fari? Elgàlo subiginya? Au sekrete observar? Subji — ne vershajne; observar — toki eblge… El serto tokion vente, kár el elva ya; yaló énot intuitio æ elló sama estevai, estevai, Wa. Kiyalon senkonsiosli tokion vençe? Ĉi ibie sempre ífa hejma odoro; sed ne gis grada, ke pensante, yaló kapo plenge de toki loko-nya? Lito ibie bona; kvankam vay malmola lito, sed exakte tokali ya mola litoæt dorm kutimgenai. De pueritia ya toka malmola litoæt dormge; kár toki-nya? Ankau klikvúp ibie bona; ya serto klikvúpgàlo lim shatge; ya klikvúpamanto; morgau matene ya klikvúpgàlo ibie aĉet andarte. Ho, ya ankau iom reen portigesai; plej bone ankau teknikagàlo reen port; sed teknikagàlo lerni ibie labori bezonge, ne-nya? Ya scigenai héra someram laboroservitiogàlo ricevgenya…»"],
 ["第二天清晨，周逸灵顶着两个大黑眼圈和一头乱蓬蓬的头发，从一个乱七八糟但又很快忘了的梦中醒了过来。",
  "Sekvam matenogàlo, Zhouyiling, kun tvá grandat nigrat subokulat rondotémé æ oli harté, el kaotiki sonyón, ke el vaygàlo sed quasli forgesçe, vekiĝçede."],
@@ -509,7 +509,7 @@ const NOVEL = [
  "Ankorata éno, eĉ pli jokosa: onklino Wangló familio kelkam ĉikenotégòle alerçe; éno tagogàlo éno el elló ĉikenotémé mankçe; sekvam tagogàlo tokinmé vaygàlo plej altaf fontanaló kraunaæt en urbetoló centro staranta malkovrçe! Serto sufiĉe føhna."],
 ["前些天不知怎么的，我发了高烧，不过现在已经好得差不多了。我怕现在贸然过去会传染给你，这也是我迟迟没有主动去找你的缘由。等我的病彻底痊愈，我就立刻去找你。对了，下个礼拜的夏庆你会参加吗？我满心期待你的到来，就像去年秋天那场庆典一样，我总觉得，没有你的庆典，总归像是少了些什么。总之，我等着你一起来。",
  "Antata kelkat dientémé, nekonatli kiel, ya altam febrisgàlo havçe; sed nun vay iam preskau resanençe. Ya timge ke se ya nun subite andarse, ya lotgàlo kontagise; toki ankau kialo, ke ya kár vay aktivali lotgàlo serĉ prokrastçe. Kiam yaló malsano tute resanente, ya statim lotgàlo serĉ andarte. Præterea — lot venontsemajnam someram drúprangàlo partoprentenya? Ya plenkore vian alvenogàlo atendge, kiel lastjara autuna drúpran; ya sempre sentge ke sen lot, drúpran ífa defikar shajnge. Sumatim, ya lotgàlo kune ven atendge."],
-["你的        ", "Lotló        "],
+["你的", "Lotló        "],
 ["林傃。”", "Linsta.»"],
 ["周逸灵读完信后，激动与兴奋交织在一起。林傃的想法是一方面，更使其激动的是信的内容。“一个和我很像的人，” 她放下信纸，望着窗外，想着，“那可不就是普赛多格普斯吗！也就是说我没有来错地方，太好了！” 她好像下定决心一样，对着镜子稍微整理了一下仪容就出了门，有目的地似地，径直向某处走去。“这对我的工作无疑至关重要，我必须抓住这个机会，必须！” 她想着，朝林傃的住处走去。",
  "Post kiam Zhouyiling leterogàlo daphçe, eksito æ gojo tekserençe. Linsuló penso éno lato estçe; kio pli elgàlo excitarçe, leteroló enhavo estçe. «Éno persono, tre simila yalon,» — el kriflonkogàlo demetçe, tra fenestero eksteren vidçe, pensçe — «toki ne exakte Pseudogopus-nya! Toki signifikge ke ya falsi lokon vençenai; tre bone!» El decidogàlo fari shajnçe; miroiræt iom eló vultogàlo órdajçe æ elirçe; kun goal, shajne, rektali ífa lokon andarçe. «Toki yaló laboron sendube tre importa; ya toka okazogàlo kaptigevai, kaptigevai!» — el pensçe, æ Linsuló loĝejon andarçe."],];

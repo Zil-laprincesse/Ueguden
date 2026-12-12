@@ -348,7 +348,7 @@ Tamen pli bone pri toka pensnaita. Lernion, kariero, sano — ǽralogàlo tokion
 
 **Anteĉapitro Tvat · Édēn**
 
-**序章（二） The Édēn**
+**序章（二） The édēn**
 
 Autumnusló vent fremçe; omnifer shiléntenmisçe.
 
@@ -478,7 +478,7 @@ Post momento shanti, en Guanfengló okultémé ífa skoteinençe shajnçe. Mon m
 
 Iter momento shanti. Guanfeng sempre tokali yaphnó diliĝensim helpantogàlo embarasçe.
 
-又是一阵沉默。关沤这样总是让我们敬业的助手难堪。
+又是一阵沉默。关沨这样总是让我们敬业的助手难堪。
 
 «Ya… ya scige. Dankon kár lotló respondo.» Post nekonata tempus, Guanfeng fine monon éno frazoøt respondçe. Mon senforte kapogàlo skuçe — shayne éno ætasló fino bedaurçe, shayne iom pri toki konsosiatioló futuro, ankorau infano en vindotémé, zorgçe, gála — pri SPICló sorto suspirçe æ senpovçe. Sed plej multli senpoves, sen metodus estçe. Mon monló ĉefam kovrilogàlo fermçe, æ tabloæt dokumentomé, granda æ malgranda, órdajçe.
 
@@ -896,7 +896,7 @@ Post kiam el omnim afertégòle sarkinçe, iam preskau noktomezo; Chennainai, ek
 
 «Serto iter tokion vençe — serto subite. yester ya ankorau kun maljuna Guan pontoæt parlarçe, hodie ya iam alvençe. Yalógàloó paroltémé ífagàlo falsim, ke vay mongàlo kolerjçe, havçenya, do mon yagàlo komercvojaĝi lasçe? Pseudogopusló afero shajnge plej grandam relatiogàlo kun ya havi, ne-nya? Wa, kár ya el est, el ya est. Finfine, ya mem vençesai. Pri kio maljuna Guan æ Guanfeng toka posttagmezogàlo parlarçe? Shajne ífa pri respondeko? Ífa pri persisto? Ne, ne exakte; ne pri mon pensta; toki afero kun mon nenium relatiogàlo havge; ya mem vençesai, Wa. Kiyalon tokion venjesai? Kio ibie est? Ya yaló intuicioøt tokion vençe; toki fidindanya? Se ya elgàlo renkonttenai, kio fari? Kie ya andarta? gála reven æ reporto? Pli bone ne reven; toki publika financa voyaĝo-nya? Ŭna iom malica sentgede… Se ya elgàlo renkontte, kio fari? Elgàlo subijnya? gála sekrete observar? Subji — ne vershajne; observar — toki eblge… El serto tokion vente, kár el elva ya; yaló énot intuitio æ elló sama estevai, estevai, Wa. Kiyalon senkonsiosli tokion vençe? çi ibie sempre ífa hejma odoro; sed ne gis grada, ke kiam el pensçe, yaló kapo plenge de toki loko-nya? Lito ibie bona; kvankam vay malmola lito, sed exakte tokali ya mola litoæt dorm kutimgenai. De pueritia ya toka malmola litoæt dormge; kár toki-nya? Ankau klikvúp ibie bona; ya serto klikvúpgàlo lim shatge; ya klikvúpamanto; morga matene ya klikvúpgàlo ibie aĉet andarte. Ho, ya ankau iom rén portjesai; plej bone ankau teknikagàlo rén port; sed teknikagàlo lerni ibie labori bezonge, ne-nya? Ya scigenai héra someram laboroservitiogàlo ricevgenya…»
 
-“真的又来到这了啊，可真突然，昨天还与老关在桥上说事，今天就到地方了。是我的措辞有什么不对让他生气了所以让我出差？普赛多格普斯的事好像与我的关系最大吧，嗯，毕竟我就是她，她就是我。说到底还是我自己想来。那天下午老关和关沨聊了些什么？好像是什么责任？什么坚持？不，不对，不要想他了，这事与他就没关系，是我自己想来的，嗯。我为什么想来这里？这里有什么？我是凭自己的直觉来到了这里，这靠谱吗？如果没遇见她怎么办？我该去哪里？还是回去交差？还是不回去好，这算公费旅游吗？突然感觉有点邪恶……如果遇到她了怎么办？要把她制服？还是暗中观察？制服的话不太可能，观察倒是可以……她一定会来这儿的吧，毕竟是另一个我，我和她的第一直觉应该是一样的，理应一样，嗯。我为什么会下意识来到这里？这里总有一种老家的气息，但不至于一想脑子里全是这个地方吧？这里的床不错，虽然是硬板床，但也正好睡不习惯软床。从小就是睡这种硬板床，难道是因为这个？这儿的面包也不错，我就爱吃面包了，我是个面包爱好者，明天早上去买这的面包。哦，我还要带回去些，最好把技术也带回去，可学技术要在那儿工作吧，不知道老板收不收暑假工……”
+“真的又来到这了啊，可真突然，昨天还与老关在桥上说事，今天就到地方了。是我的措辞有什么不对让他生气了所以让我出差？普赛多格普斯的事好像与我的关系最大吧，嗯，毕竟我就是她，她就是我。说到底还是我自己想来。那天下午老关和关沨聊了些什么？好像是什么责任？什么坚持？不，不对，不要想他了，这事与他就没关系，是我自己想来的，嗯。我为什么想来这里？这里有什么？我是凭自己的直觉来到了这里，这靠谱吗？如果没遇见她怎么办？我该去哪里？还是回去交差？还是不回去好，这算公费旅游吗？我突然感觉有点邪恶……如果遇到她了怎么办？要把她制服？还是暗中观察？制服的话不太可能，观察倒是可以……她一定会来这儿的吧，毕竟是另一个我，我和她的第一直觉应该是一样的，理应一样，嗯。我为什么会下意识来到这里？这里总有一种老家的气息，但不至于一想脑子里全是这个地方吧？这里的床不错，虽然是硬板床，但也正好睡不习惯软床。从小就是睡这种硬板床，难道是因为这个？这儿的面包也不错，我就爱吃面包了，我是个面包爱好者，明天早上去买这的面包。哦，我还要带回去些，最好把技术也带回去，可学技术要在那儿工作吧，不知道老板收不收暑假工……”
 
 Sekvam matenogàlo, Zhouyiling, kun tvá grandat nigrat subokulat rondotémé æ olitá harotémé, el kaotiki sonyón, ke el vaygàlo sed quasli forgesçe, vekiĝçede.
 
