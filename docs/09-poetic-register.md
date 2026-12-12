@@ -1,7 +1,7 @@
 ---
 title: 维古登语诗歌体规范
 source: 诗歌体.docx
-converted: 2026-11-08
+converted: 2026-12-12
 ---
 
 # 古 Ueguden 语 诗歌体规范

@@ -1,49 +1,49 @@
 ---
 title: 《在信里写给你》— 维古登语（常规体）应用实例
 source: 《在信里写给你》- 维古登语（常规体）应用实例.docx
-converted: 2026-11-08
+converted: 2026-12-12
 ---
 
 # Loton ya mlnk
 
 Ya mlnkæt panónom.
 
-Kiam lot toki mlnk daphçeder, lot yaló rid vidçeder.
+Daia lot toki mlnk daphçeder, lot yaló rid vidçeder.
 
 Toka ridgàlo, ya glemçenaiom.
 
-Toka rid meslum en nokt similagel.
+Toka rid meslum noktæt similagel.
 
-Lot kune estder.
+Lot estder.
 
 Ya toki memori teniom.
 
-Toki memori est dien, kiam yaph kune parlaroma.
+Toki memori est dien, daia yaphøt parlaroma.
 
-Toki memori est nokt, kiam yaph kune shiléntat estoma.
+Toki memori est nokt, daia yaphøt shiléntat estoma.
 
 Toki shiléntat estnaigel omber; toki shiléntat estgel plenat de toki liræn.
 
-Yaph kune estnaioma nun.
+Yaphøt estnaioma nun.
 
-Sed ya toki liræn en kordiæt teniom.
+Abo ya toki liræn kordiæt teniom.
 
 Lot toki lumiére estder.
 
-Lot toki relum en yaló nokt estder.
+Lot toki iterlum yaló noktæt estder.
 
 Ya volom parlar: græses.
 
-Græses, kár lot kune estçeder.
+Græses, sær lot estçeder.
 
-Græses, kár lot toki rid donçeder.
+Græses, sær lot toki rid donçeder.
 
-Græses, kár lot yagàlo glemçenaider.
+Græses, sær lot yagàlo glemçenaider.
 
 Nun, ya toki mlnk finirom.
 
-Sed ya lotgàlo sempre memorom.
+Abo ya lotgàlo sempre memorom.
 
-Kæn, ke ya vol reven, est toki kæn ke lot estder.
+Kæn, ve ya vol iterven, est toki kæn ve lot estder.
 
-Tial ya esperom.
+Sær ya esperom.

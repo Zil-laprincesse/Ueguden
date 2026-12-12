@@ -1,7 +1,7 @@
 ---
 title: 维古登语句法规范
 source: 句法规范.docx
-converted: 2026-12-05
+converted: 2026-12-12
 ---
 
 # 维古登语句法规范（常规体）
@@ -49,17 +49,17 @@ Tokinma poemagàlo daphge.（人读诗。）
 | 3 | 属格 | tokinló（人的） |
 | 4 | 形容词 | bela（美丽的） |
 | 5 | 核心名词 | sov（房子） |
-| 6 | 关系从句 | ke ... |
+| 6 | 关系从句 | ve ... |
 
 **示例**：
 
-toki tré tokinló bela sov ke makontæt en est（这三个人的美丽房子，它在那座山里的）
+toki tré tokinló bela sov ve makontæt est（这三个人的美丽房子，它在那座山里的）
 
-### 2.2 形容词变格
+### 2.2 形容词格一致
 
-形容词必须与其修饰的名词在格上完全一致（数由名词的复数标记 -té 体现，形容词不另加复数后缀）。
+形容词与中心名词保持相同的格类别，但使用下表的形容词一致后缀；名词本身仍使用 2.1 节的名词格后缀。例如 tokingàlo belam 中，名词用宾格 -gàlo，形容词用宾格一致后缀 -m。数由名词的 -té 标记，形容词不另加复数标记。
 
-| 格 | 后缀 | 示例 |
+| 格类别 | 形容词一致后缀 | 示例 |
 | --- | --- | --- |
 | 主格 | -t | bela→belat（美丽的，主格单数） |
 | 宾格 | -m | bela→belam（美丽的，宾格单数） |
@@ -106,21 +106,21 @@ Ya poemagàlo daphtutçenaiom.（我没有读完那首诗。）
 
 两种方式：
 
-**方式一（正式书面）：**>动词加疑问语气词缀-nya，置于情态之前（若有），句末可加问号。
+方式一（正式书面）：>动词加疑问语气词缀 -ia，置于情态之前（若有），句末可加问号。
 
->Ya poemagàlo daphgenya?（我读诗吗？）
+>Ya poemagàlo daphgeia?（我读诗吗？）
 
-**方式二（口语）：**>省略-nya，仅靠句末升调表达疑问。该方式在书面语中不推荐。
+**方式二（口语）：>省略 -ia，仅靠句末升调表达疑问。该方式在书面语中不推荐。**
 
 **带情态的疑问句**：
 
->Ya poemagàlo daphgeomnyavai?（我应该读诗吗？）
+>Ya poemagàlo daphgeomiavai?（我应该读诗吗？）
 
 ### 4.2 特殊疑问句
 
->使用疑问代词（如kiu谁、kiom多少）或疑问副词（如kial为什么），动词不加-nya（因疑问词已承担疑问功能）。疑问词通常置于句首。
+>使用疑问代词（如tokinia谁、møia多少）或疑问副词（如særia为什么），动词不加 -ia（因疑问词已承担疑问功能）。疑问词通常置于句首。
 
-Kiu poemagàlo daphge?（谁读诗？）Kiom mlnk lot daphçe?（你读了多少本书？）
+Tokinia poemagàlo daphge?（谁读诗？）Møia mlnk lot daphçe?（你读了多少本书？）
 
 ## 五、祈使句
 
@@ -166,7 +166,7 @@ Lotgàlo vidgeom.（我看见你。）—— 主语ya省略，动词vidgeom的�
 
 主谓均已明确时，可仅保留动词（带人称词缀）。常见于简短回答。
 
->——Lot poemagàlo daphgenya?（你读诗吗？）
+>——Lot poemagàlo daphgeia?（你读诗吗？）
 
 ——Daphgeom.（读。）
 
@@ -188,45 +188,45 @@ Ya poemagàlo daphge æ fíexgàlo kantar.（我读诗并且唱歌。）
 
 ### 8.3 转折
 
-用abo或sed（但是），置于转折部分开头。
+用abo或abo（但是），置于转折部分开头。
 
-Ya poemagàlo daphsaiom, sed mlnk estnai.（我想读诗，但是书不在。）
+Ya poemagàlo daphsaiom, abo mlnk estnai.（我想读诗，但是书不在。）
 
 ## 九、关系从句（定语从句）
 
-关系从句由引导词 ke 引导，后置于被修饰名词之后。从句内部保持 SOV 语序，且从句必须拥有完整的主谓宾结构。ke 本身不充当从句成分，先行词在从句中的角色通过语序和格后缀体现。（本语言为“从句右置”类型：主句保持 SOV，关系从句与宾语从句一律后置——这是 OV 语言中的少数模式，属本语言的类型学选择。）
+关系从句由引导词 ve 引导，后置于被修饰名词之后。从句内部保持 SOV 语序，且从句必须拥有完整的主谓宾结构。ve 本身不充当从句成分，先行词在从句中的角色通过语序和格后缀体现。（本语言为“从句右置”类型：主句保持 SOV，关系从句与宾语从句一律后置——这是 OV 语言中的少数模式，属本语言的类型学选择。）
 
-Tokin ke ya vidge, dormirge.（我看见的那个人在睡觉。）
+Tokin ve ya vidge, dormirge.（我看见的那个人在睡觉。）
 
 **含指示词**：
 
-Toka mlnk ke lot daph, belat est.（你读的那本书是美丽的。）
+Toka mlnk ve lot daph, belat est.（你读的那本书是美丽的。）
 
 ## 十、名词性从句（宾语从句/主语从句）
 
-同样由 ke 引导：宾语从句后置于主句谓语之后（本语言的从句整体右置，与关系从句后置一致；主句内部仍为 SOV），主语从句置于句首。
+同样由 ve 引导：宾语从句后置于主句谓语之后（本语言的从句整体右置，与关系从句后置一致；主句内部仍为 SOV），主语从句置于句首。
 
 **宾语从句**：
 
-Ya sci ke lot venge.（我知道你来了。）
+Ya sci ve lot venge.（我知道你来了。）
 
 **主语从句**：
 
-Ke lot venge bonitá est.（你来是件好事。）
+Ve lot venge bonitá est.（你来是件好事。）
 
 ## 十一、状语从句
 
 ### 11.1 时间状语从句
 
-用kiam（当……时候）引导，置于从句开头，从句语序为 SOV。
+用daia（当……时候）引导，置于从句开头，从句语序为 SOV。
 
-Kiam ya venge, lot vidgeom.（当我回来时，我看见你。）
+Daia ya venge, lot vidgeom.（当我回来时，我看见你。）
 
 ### 11.2 原因状语从句
 
-用kár（因为）引导，置于从句开头。
+用sær（因为）引导，置于从句开头。
 
-Kár nokt est, yaph dormir.（因为夜已深，我们睡觉。）
+Sær nokt est, yaph dormir.（因为夜已深，我们睡觉。）
 
 ### 11.3 条件状语从句
 
@@ -242,9 +242,9 @@ Se lot limse, ya vidge.（如果你吃的话，我就看。）
 
 ### 11.4 让步状语从句
 
-用kvankam（尽管）引导。
+用abo（尽管）引导。
 
-Kvankam ya vol, ya povnai.（尽管我想要，但是我不能。）
+Abo ya vol, ya povnai.（尽管我想要，但是我不能。）
 
 ### 11.5 目的状语从句
 
@@ -258,7 +258,7 @@ Ya toki mlnk daphge, enta ya lernar.（我读那本书，以便学习。）
 
 所有句子的否定均使用动词极性词缀-nai。
 
-**陈述**：Ya limnai.（我不吃。）**疑问：**Ya limgenaiomnya?（我不吃吗？）**祈使**：Limnata.（不要吃。）
+陈述：Ya limnai.（我不吃。）疑问：Ya limgenaiomia?（我不吃吗？）祈使：Limnata.（不要吃。）
 
 ### 12.2 存在否定
 
@@ -268,12 +268,12 @@ Mlnk estnai.（没有书。）
 
 ### 12.3 否定词前缀（派生）
 
-前缀ne-、sen-、mal-仅用于派生构词，不可用于句法否定。具体参照《词法规范》。
+前缀næ-、sen-、va-仅用于派生构词，不可用于句法否定。具体参照《词法规范》。
 
 nefinitá（未完成的）—— 派生词
 
 senhalte（不停歇地）—— 派生词
 
-malfrui（迟的）—— 派生词
+vafrui（迟的）—— 派生词
 
 本规范适用于所有常规体文本，包括书面通信、日常对话记录、散文和一般叙事。诗歌体请参照《古Ueguden诗歌体规范》。

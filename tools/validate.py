@@ -34,7 +34,7 @@ ROOT = os.path.dirname(HERE)
 WORD_CHARS = set(
     "abcdefghijklmnopqrstuvwxyz"
     "ABCDEFGHIJKLMNOPQRSTUVWXYZ"
-    "æøåãŭáéíóúǽàòäëïöüçĉĝ-"
+    "æøåãŭáéíóúǽàòäëïöüçĉ-"
 )
 # 音标（IPA）允许出现的字符
 IPA_CHARS = set(
@@ -154,17 +154,15 @@ CORPUS_TOKEN = "[" + re.escape("".join(sorted(WORD_CHARS))) + "ˈ]{2,}"
 AFFIXES = sorted(
     """gàlo gòle ona anto bela itá ment ize mis tut pha shŭ nai dai lai vai sai
     çe ge te rw de mŭ ma mé on un øt ŭt æt åt ló nó om oma der das gel gal os omo
-    dem dap tís tæph nya ta se re an er es ion il lok li if en i ti rad sén tús ión
+    dem dap tís tæph ia nya get çet tet ta se re an er es ion il lok li if en i ti rad sén tús ión
     té t m f c s""".split(),
     key=len, reverse=True,
 )
 
 # 世界语残留（《小说重写规范 v2.0》要求清除的形式）
 ESPERANTO = {
-    "la", "kaj", "ĉu", "pri", "povas", "devus", "estas", "estis", "kiel", "kiam",
-    "kion", "kio", "kiu", "por", "kun", "sed", "nur", "tre", "pli", "plej", "oni",
-    "mi", "vi", "li", "ŝi", "ĝi", "ili", "ni", "jes", "ne", "ĉar", "ke", "se",
-    "ankaŭ", "jam", "nun", "tiam", "ĉi", "ĉio", "ĉiu", "unu", "du", "tri",
+    "la", "kaj", "ĉu", "povas", "devus", "estas", "estis", "kion", "ĉar",
+    "mi", "vi", "li", "ŝi", "ĝi", "ili", "ni", "jes", "ĉio", "ĉiu",
 }
 
 

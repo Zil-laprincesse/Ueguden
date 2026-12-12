@@ -3,7 +3,7 @@ const path = 'C:/Users/Administrator/Desktop/UEGUDEN/novel_ueguden_data.js';
 let text = fs.readFileSync(path, 'utf8');
 const fixes = [
   // P0 残留
-  ['homeco yaphgòle juĝte', 'homeco yaphun juĝte'],
+  ['homeco yaphgòle jujte', 'homeco yaphun jujte'],
   ['Iuj opinige', 'Ífa opinige'],
   ['enir æ ĉeest lasgenai', 'enandar æ atendar lasgenai'],
   ['ĉeest sendigevai', 'atendar sendjevai'],
@@ -12,7 +12,7 @@ const fixes = [
   ['movde startçe', 'movçe startçe'],
   ['ĉiudirekte', 'omnidirekte'],
   // 不定式
-  ['ne reĝimi', 'ne reĝim'],
+  ['ne rejimi', 'ne rejim'],
   ['wara ferium est', 'wara fer est'],
   // 拼写
   ['tian situaciogàlo', 'tokan situaciogàlo'],

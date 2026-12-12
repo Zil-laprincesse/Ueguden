@@ -10,7 +10,7 @@
 | [`manifest.json`](manifest.json) | JSON | `docx2md.py` 的转换清单：哪份 docx 转成哪个 md |
 | [`assemble.py`](assemble.py) | Python | 归置既有 Markdown、源 docx 与笔记到仓库目录 |
 | [`validate.py`](validate.py) | Python | **仓库自检**：词典字段、重复词、音标与词形合法性、表格列数、README 声明一致性 |
-| [`gen_ipa.js`](gen_ipa.js) | Node | 由词形批量生成音标（`x→ks`、重音落在音节起音前） |
+| [`gen_ipa.js`](gen_ipa.js) | Node | 由词形批量生成音标（`g /ɡ/`、`j /d͡ʒ/`；含无元音词中的成音节 `l /l̩/`；默认更新本地 `dictionary.html`，可传入目标文件） |
 | [`build_novel_docx.js`](build_novel_docx.js) | Node | 由 `novel_ueguden_data.js` 生成小说双语对照 docx |
 | [`novel_ueguden_data.js`](novel_ueguden_data.js) | JS | 《阈界·永夜之狂澜》第二卷的逐段双语数据源 |
 | [`fix_novel_r3.js`](fix_novel_r3.js) | Node | 小说译文的第三轮批量订正脚本 |

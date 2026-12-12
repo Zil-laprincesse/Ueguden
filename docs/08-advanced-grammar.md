@@ -1,7 +1,7 @@
 ---
 title: 维古登语高级语法
 source: 维古登语高级语法.docx
-converted: 2026-12-05
+converted: 2026-12-12
 ---
 
 # 维古登语高级语法
@@ -35,7 +35,7 @@ converted: 2026-12-05
 | 辅音＋辅音 | 三辅音相连 | 插入 /ə/ | kapit-sl → /ka.pi.təsəl/ |
 | 辅音＋辅音 | 鼻音＋软腭音 | 同化为 /ŋ/ | tokin-ge → /to.kʲiŋ.ge/ |
 
-◆ 发音规则速记：t、k 一律送气（/tʰ/ /kʰ/）；p 不送气（/p/）；c = /k/ 不送气（与 k /kʰ/ 成送气对立，可出现在任何位置）；塞擦音 ĉ /tʃ/、j/ĝ /d͡ʒ/ 整体发音，不拆解；r 按位置三值（音节首 /ʁ/、音节尾 /ɹ/、辅音丛 /r/）。
+◆ 发音规则速记：t、k 一律送气（/tʰ/ /kʰ/）；p 不送气（/p/）；c = /k/ 不送气（与 k /kʰ/ 成送气对立，可出现在任何位置）；塞擦音 ĉ /tʃ/、j /d͡ʒ/ 整体发音，不拆解；r 按位置三值（音节首 /ʁ/、音节尾 /ɹ/、辅音丛 /r/）。
 
 #### 1.2 重音与形态的交互
 
@@ -47,9 +47,9 @@ converted: 2026-12-05
 
 #### 1.3 长元音与拼写规则
 
-尖音符（á é í ó ú ǽ）＝长元音：/aː/ /eː/ /iː/ /oː/ /uː/ /æː/。**例外**：er 组合读 /ɜ/、ér 读 /ɜː/（érla /ˈɜː.la/）；å 读 /ɔː/（åmí）。
+尖音符（á é í ó ú ǽ）＝长元音：/aː/ /eː/ /iː/ /oː/ /uː/ /æː/。例外：er 组合读 /ɜ/、ér 读 /ɜː/（érla /ˈɜː./）；å 读 /ɔː/（åmí）。
 
-**双写元音亦表长音**（【规范建议】按 toki-i 合并规则推广）：kár /kʰaːɹ/（aa）、stejí /ˈstʰə.d͡ʒiː/（ii）。
+双写元音亦表长音（【规范建议】按 toki-i 合并规则推广）：sær /kʰaːɹ/（aa）、stejí /ˈstʰə.d͡ʒiː/（ii）。
 
 长元音在词内的位置不影响重音规则（见 1.2）。
 
@@ -57,7 +57,7 @@ converted: 2026-12-05
 
 最长的动词形式：**前缀 ＋ 词根 ＋ 中缀（-ont-）＋ 体态 ＋ 时态 ＋ 语态 ＋ 极性 ＋ 人称 ＋ 语气 ＋ 情态**。解码时从外层向内：人称 → 时态 → 极性 → 情态 → 语态 → 体态 → 词根 → 语气。
 
-例：**daphtutçerwnaiomnyavai?**＝daph（读）＋tut（终止体）＋çe（过去时）＋rw（被动）＋nai（否定）＋om（1sg）＋nya（疑问）＋vai（应该）——"我难道不应该被读完吗？"
+例：daphtutçerwnaiomiavai?＝daph（读）＋tut（终止体）＋çe（过去时）＋rw（被动）＋nai（否定）＋om（1sg）＋ia（疑问）＋vai（应该）——"我难道不应该被读完吗？"
 
 ### 第二章 名词短语与格的深层用法
 
@@ -78,20 +78,19 @@ converted: 2026-12-05
 | 原因 | ridøt plor | 因笑而哭 |
 | 材料 | oraøt çorton | 用金制作 |
 
-◆ 方式状语倾向用工具格；程度、频率等用独立副词（tre 很、sempre 总是、kelkafoy 有时）。
+◆ 方式状语倾向用工具格；程度、频率等用独立副词（tre 很、sempre 总是、nifada 有时）。
 
 #### 2.3 方位格与介词
 
-| 介词 | 含义 | 搭配 |
+| 格/关系标记 | 含义 | 搭配 |
 | --- | --- | --- |
-| en | 在……里 | sovæt en（在房子里） |
+| -æt | 在……里、上或旁；关于（话题格） | sovæt（在房子里）、aferæt（关于这件事） |
 | apud | 在……旁 | makontæt apud（在山旁） |
 | post | 在……后 | sovæt post（在房子后） |
-| de | 从 | sovæt de（从房子里） |
-| pri | 关于 | toki afer pri（关于这件事） |
+| -sa | 来源、离开 | kænsa（从家里） |
 | déra | 到、向 | kæn déra（向家） |
 
-后置词与方位格可双重标记（sovæt en）；**方向**用与格（andar makonton 向山里走），与静态方位格区分。
+方位格 -æt 表示静态位置，也可标记话题；方向用与格 -on（andar makonton，向山里走），来源或离开用夺格 -sa（kænsa，从家里）。
 
 #### 2.4 复数标记 -té 的语用
 
@@ -99,7 +98,7 @@ converted: 2026-12-05
 
 #### 2.5 名词化结构的句法功能
 
--an（结果名词）、-ion（抽象名词）可作句子的主语或宾语：**Liman tabloæt en est.**（食物在桌上。）；**Informion alva est.**（信息是有价值的。）。
+-an（结果名词）、-ion（抽象名词）可作句子的主语或宾语：Liman tabloæt est.（食物在桌上。）；Informion alva est.（信息是有价值的。）。
 
 施动者名词（-er、-anto）充当主语时，其"宾语"可用属格或宾格表达（【规范建议】）：kantarer fíexló / fíexgàlo（歌曲的歌者）。
 
@@ -112,7 +111,7 @@ converted: 2026-12-05
 | 起始体 | -mis | starte（开始） | 同义，二选一 |
 | 终止体 | -tut | finir（结束） | 结构不同，可共存 |
 | 持续体 | -pha | sempre（总是） | 不同维度，不重叠 |
-| 反复体 | -shŭ | iter、kelkafoy | 可共存 |
+| 反复体 | -shŭ | iter、nifada | 可共存 |
 
 有时间词出现时，对应时态词缀可省略（有时间词可省略 -çe/-te）；体态词缀仍保留。
 
@@ -145,20 +144,20 @@ converted: 2026-12-05
 
 **est** 表"是/存在"（零时态常见）；**kra** 表判断强调（"正是"）：Toki sov yaphnó kæn est.（这房子是我们的家。）；Toki sov kra yaphnó kæn.（这房子正是我们的家。）。
 
-存在句：**X ＋ 方位格 ＋ est**：Mlnk tabloæt en est.（书在桌上。）；否定：Mlnk estnai.（没有书。）。
+存在句：X ＋ 方位格 ＋ est：Mlnk tabloæt est.（书在桌上。）；否定：Mlnk estnai.（没有书。）。
 
 #### 3.5 非限定形式
 
 | 形式 | 功能 | 示例 |
 | --- | --- | --- |
-| -ont-（中缀） | 将来分词，作定语 | retrovenonta 将回的 |
+| -tet（中缀） | 将来分词，作定语 | iterroventet 将回的 |
 | -anto（后缀） | 持续／习惯施动者 | amanto 爱人 |
 | -er（后缀） | 职业／施动者 | kantarer 歌手 |
 | -an（后缀） | 结果名词 | liman 食物 |
 | -ion（后缀） | 抽象名词 | informion 信息 |
 | -ar / -ir / -er（不定式） | 作补足语；也是借词的词典形 | kantar 唱歌、dormir 睡觉 |
-| -ant-（中缀） | 现在分词，作定语或状语 | pentanta 正在画的、pentante 一边画着 |
-| -int-（中缀） | 过去分词，作定语或状语 | pentinta 画完的、pentinte 画完之后 |
+| -get（中缀） | 现在分词，作定语或状语 | penterget 正在画的、pentergeli 一边画着 |
+| -çet（中缀） | 过去分词，作定语或状语 | penterçet 画完的、penterçeli 画完之后 |
 
 ### 第四章 信息结构与语序
 
@@ -180,27 +179,27 @@ converted: 2026-12-05
 
 #### 4.3 省略的条件
 
-① 主语省略：上下文明确时，**人称词缀必须保留**（Lotgàlo vidgeom.）；② 全省略：简短回答只留动词（Daphgeom.）；③ 从句中主语承前省略（【规范建议】）：Kiam venge, lot vidgeom.（回来时我看见你。）。
+① 主语省略：上下文明确时，人称词缀必须保留（Lotgàlo vidgeom.）；② 全省略：简短回答只留动词（Daphgeom.）；③ 从句中主语承前省略（【规范建议】）：Daia venge, lot vidgeom.（回来时我看见你。）。
 
 ### 第五章 复合句与语篇
 
 #### 5.1 从句嵌套
 
-关系从句可内含名词性从句：**Toki tokin ke ya sci ke lot venge, dormirge.**（那个我知道你来了的人在睡觉。）。
+关系从句可内含名词性从句：Toki tokin ve ya sci ve lot venge, dormirge.（那个我知道你来了的人在睡觉。）。
 
-多个关系从句并列修饰同一名词时依次后置：tokin ke ya vidge ke lot sci（那个我看见、你知道的人）。
+多个关系从句并列修饰同一名词时依次后置：tokin ve ya vidge ve lot sci（那个我看见、你知道的人）。
 
 #### 5.2 间接引语【规范建议】
 
-转述用 tŭ/zai ＋ ke：**Ya tŭ ke lot venge.**（我说你来了。）。间接疑问用 ke ＋ 条件语气：**Ya demand ke lot venirse.**（我问你是否来。）。
+转述用 tŭ/zai ＋ ve：Ya tŭ ve lot venge.（我说你来了。）。间接疑问用 ve ＋ 条件语气：Ya demand ve lot venirse.（我问你是否来。）。
 
 #### 5.3 比较与程度【规范建议】
 
-比较级：**pli（更）＋ 形容词 ＋ ol（比）**：Lot pli hára ol ya.（你比我高。）；劣级用 malpli（较少/更不）。ol 是比较基准连词（词典义「比」），不得用 ke。
+比较级：møli（更）＋ 形容词 ＋ vo（比较对象）：Lot møli hára vo ya.（你比我高。）；较低程度用 nifa（少）。vo 是比较基准标记，不用 ve。
 
-最高级：**pleymulta（最）＋ 形容词**，或 tre ＋ 形容词（很）：Toki makont pleymulta hára est.（这座山最高。）。
+最高级：使用 møli ＋ 比较集合 ＋ vo，表示高于集合中的所有对象；tre ＋ 形容词表示“很”。
 
-◆ 程度副词 tre（很）修饰形容词本身；比较基准一律由 ol 引出，ke 只引导从句、不作比较标记。
+◆ 程度副词 tre（很）修饰形容词本身；比较基准一律由 vo 引出，ve 只引导从句、不作比较标记。
 
 #### 5.4 反事实与虚拟【规范建议】
 
@@ -210,9 +209,9 @@ converted: 2026-12-05
 
 | 词 | 功能 | 示例 |
 | --- | --- | --- |
-| tial | 所以（因果） | Tial ya esperom. |
-| do | 那么（承接） | Do, kio nun? |
-| gis | 此外（追加） | Ya venge; gis ya kune venge. |
+| sær | 所以（因果） | Sær ya esperom. |
+| dali | 那么（承接） | Dali, vøia nun? |
+| vata | 此外（追加） | Ya venge; vata ya venge. |
 | óta | 然而（转折） | Ya vol; óta ya povnai. |
 | úna | 除非（条件排除） | Úna lot venge, ya irar. |
 | senkonsider | 不管怎样 | Senkonsider, yaph parlaroma. |
@@ -223,11 +222,11 @@ converted: 2026-12-05
 
 常体用于日常；敬体用于对长辈、上级及正式场合。动词人称词缀两套：常体 -om/-oma/-der/-das/-gel/-gal；敬体 -os/-omo/-dem/-dap/-tís/-tæph。代词本身不变，敬体体现在动词词缀上。使用条件：对长辈、上级、陌生人、正式文书与公共演说一律用敬体；平辈亲友日常用常体；同一段话内不混用两套词缀；诗歌体与历史体不用敬体后缀。
 
-敬体与疑问/祈使可共用：**Lot mlnkgàlo daphgedemnya?**（您读书吗？）；**Daphtadem!**（请您读吧！）。
+敬体与疑问/祈使可共用：Lot mlnkgàlo daphgedemia?（您读书吗？）；Daphtadem!（请您读吧！）。
 
 #### 6.2 礼貌策略【规范建议】
 
-间接请求：用条件/虚拟软化祈使——**Ke lot volse, ya lotgàlo informom.**（如果您愿意，我告诉您。）。
+间接请求：用条件/虚拟软化祈使——Ve lot volse, ya lotgàlo informom.（如果您愿意，我告诉您。）。
 
 委婉否定：否定词缀 -nai ＋ 敬体人称：**Ya scienaios.**（我不太知道——敬体委婉）。
 
@@ -257,7 +256,7 @@ r 一律读大舌颤音 /r/；取消全部送气（清浊对立保留）；词�
 
 分数用「分母属格 + 分子基数」表达：firaló tré 四分之三（分母 fira 四带属格 -ló 前置，分子 tré 三在后）。半用 par（一对、双）或 parso（部分）：parso 一半、par parso 双份。
 
-倍数沿用既有 oble（倍）：tvá oble 两倍、tré oble 三倍、milfoy 千次（作副词表次数）。分配数用 iom（一些）与 kelka（若干）表达：kelka tokin 若干人、tútkelke 一点点。
+倍数沿用既有 oble（倍）：tvá oble 两倍、tré oble 三倍、milfoy 千次（作副词表次数）。分配数用 nifa（一些）与 nifa（若干）表达：nifa tokin 若干人、tútkelke 一点点。
 
 #### 8.3 日期与时刻
 
@@ -273,9 +272,9 @@ r 一律读大舌颤音 /r/；取消全部送气（清浊对立保留）；词�
 
 #### 8.5 时间副词与时态呼应
 
-有时间词出现时，对应时态词缀可省略（见 3.1）：hodie ya daph 我今天写（-ge 省略）。时间副词置于句首或动词前：yester lot venge 昨天你回来、tomor ya irar 明天我去、kiam 当…时、tiam 那时、poste 后来、ante 之前。
+有时间词出现时，对应时态词缀可省略（见 3.1）：hodie ya daph 我今天写（-ge 省略）。时间副词置于句首或动词前：yester lot venge 昨天你回来、tomor ya irar 明天我去、daia 当…时、dali 那时、dali 后来、ante 之前。
 
-时间词与时态匹配表：yester/hodie/tomor 分别对应过去/现在/将来；kelkafoy 有时（惯常体）、sempre 始终（持续体）、poste 后来（完成体）。
+时间词与时态匹配表：yester/hodie/tomor 分别对应过去/现在/将来；nifada 有时（惯常体）、sempre 始终（持续体）、dali 后来（完成体）。
 
 ### 第九章 语气词与情感表达
 
@@ -287,19 +286,19 @@ wara（确实，的确）：强调断言。Ya wara tŭ.（我确实这么说。�
 
 kra（是，判断）：表强调判断，与系词 est 对立：Toki sov kra yaphnó kæn.（这房子正是我们的家。）
 
--ga（也，接续）：表并列追加。Ya æ lot kune irar ga.（我和你也一起去。）
+-ga（也，接续）：表并列追加。Ya æ lot irar ga.（我和你也一起去。）
 
 ya（是的）／Wa（是的，对的）：应答肯定。
 
 #### 9.2 新造感叹词
 
-新增三个功能感叹词（新造，词源注源书写系统）：ho（惊叹，源自希腊语 ὦ）表强烈感叹；oi（痛叹，源自拉丁语 oi）表痛苦/惋惜；ke（祈愿，源自拉丁语 utinam 简化为 ke）表愿望与祈使软化。
+新增三个功能感叹词（新造，词源注源书写系统）：ho（惊叹，源自希腊语 ὦ）表强烈感叹；oi（痛叹，源自拉丁语 oi）表痛苦/惋惜；ve（祈愿，源自拉丁语 utinam 简化为 ve）表愿望与祈使软化。
 
 Ho, toki sov granda!（啊，这房子真大！）
 
 Oi, ya timo fyarçeom.（唉，我感到恐惧。）
 
-Ke lot venire!（愿你来吧！）
+Ve lot venire!（愿你来吧！）
 
 #### 9.3 情感词族与构词链
 
@@ -307,7 +306,7 @@ Ke lot venire!（愿你来吧！）
 
 愤怒：kolero（名）→ koleri（形，愤怒的）→ kolerli（副）；íra（形，发怒的）→ íren（动，发怒）→ íran（名，怒气）
 
-悲伤：malgojo（名）→ malgojen（变悲伤）；trista（形）→ tristen（变悲伤）
+悲伤：vagojo（名）→ vagojen（变悲伤）；trista（形）→ tristen（变悲伤）
 
 喜悦：gojo（名）→ gojli（副）；féla（快乐，形）→ félen 变快乐、félji 使快乐
 
@@ -321,13 +320,13 @@ Ke lot venire!（愿你来吧！）
 
 #### 9.4 情感表达的语用
 
-直接表达情感用动词第一人称 + 情感副词：Ya gojli daph.（我喜悦地写。）；间接表达用 fyar（感觉）引导：Ya fyar, ke lot bon.（我感到他很好。）。强烈情感用感叹词前置：Ho, ya nostalga loton！（啊，我思念你！）
+直接表达情感用动词第一人称 + 情感副词：Ya gojli daph.（我喜悦地写。）；间接表达用 fyar（感觉）引导：Ya fyar, ve lot bon.（我感到他很好。）。强烈情感用感叹词前置：Ho, ya nostalga loton！（啊，我思念你！）
 
 ### 第十章 造词法与词源规范
 
 #### 10.1 复合词构词顺序
 
-复合词遵循「修饰语在前、中心在后」与 SOV 一致：sangebét（热血）＝ sang 血 + bét 热；malnovmond（旧世界）＝ malnova 旧 + mond 世界；furniflama（炉火）＝ fourneau 炉 + flama 火。
+复合词遵循「修饰语在前、中心在后」与 SOV 一致：sangebét（热血）＝ sang 血 + bét 热；vanovmond（旧世界）＝ vanova 旧 + mond 世界；furniflama（炉火）＝ fourneau 炉 + flama 火。
 
 复合词元音桥：词干以辅音结尾、后接元音开头词根时，插入连接元音（e/o 依词根而定）：sang-e-bét、tokin-o-mar（人海）。
 
@@ -339,7 +338,7 @@ Ke lot venire!（愿你来吧！）
 
 #### 10.3 专名转写
 
-人名转写采用拉丁化（保留原读音的拉丁字母近似）：Jíyué、Shiléntasov、Zil_la princesse。地名用音译 + 词类标注：Ukraín（乌克兰）、Kozak（哥萨克）。专名首字母大写，不参与变格（作宾语时用宾格后缀：loton Jíyuégàlo 见季玥）。
+人名转写采用拉丁化（保留原读音的拉丁字母近似）：Jíyué、Shiléntasov、Zil_ princesse。地名用音译 + 词类标注：Ukraín（乌克兰）、Kozak（哥萨克）。专名首字母大写，不参与变格（作宾语时用宾格后缀：loton Jíyuégàlo 见季玥）。
 
 新词回填流程：造词 → 校验音系（toIpa）→ 标注词源（源书写系统）→ 回填词典 → 递增 DICT_REV。
 
@@ -353,7 +352,7 @@ nai 词缀（动词否定）：Ya scienai.（我不知道。）——最常用�
 
 sen（无，介词/冠词）：sen limito（无限制）、sen dolor（无痛苦）——否定名词存在
 
-næra / nenia（没有，否定代词；规范形 næra 见《词法规范》5.4）：næra afer（无事）、næra alva eblo（毫无可能）——否定存在
+næra / næra（没有，否定代词；规范形 næra 见《词法规范》5.4）：næra afer（无事）、næra alva eblo（毫无可能）——否定存在
 
 否定义动词根：glem（忘记）、perdi（失去）、malbon（变坏）——词汇性否定
 
@@ -367,7 +366,7 @@ neniavai（绝非）：Toki neniavai vera.（这绝非真理。）——nai 强�
 
 senplen（毫不）：Ya senplen timogàlo fyarom.（我毫不感到恐惧。）——sen + plena（满）
 
-nuniai（并不）：Toki nuniai malfaçila.（这并不难。）——nun（现在）+ nai 强调
+nuniai（并不）：Toki nuniai vafaçila.（这并不难。）——nun（现在）+ nai 强调
 
 #### 11.3 否定焦点与语序
 
@@ -379,13 +378,13 @@ nuniai（并不）：Toki nuniai malfaçila.（这并不难。）——nun（现
 
 诗歌体活用既有规则达成修辞效果：
 
-排比：并列分句省略相同动词（承前省略），保留人称词缀：Ya daph, lot daph, yaph kune daph.（我写，你写，我们一起写。）
+排比：并列分句省略相同动词（承前省略），保留人称词缀：Ya daph, lot daph, yaphøt daph.（我写，你写，我们一起写。）
 
-倒装：强调宾语切 OSV（见 4.1）：Loton, ya vid.（你，我看见。）诗歌中可进一步前移状语：Nokt en, lot venge.（在夜里，他回来。）
+倒装：强调宾语切 OSV（见 4.1）：Loton, ya vid.（你，我看见。）诗歌中可进一步前移状语：Noktæt, lot venge.（在夜里，他回来。）
 
 反问：疑问调型二 + 否定：Lot povnai sci?（你难道不知道？）——表强烈肯定
 
-省略：上下文清晰时省略主语或整个名词短语（见 4.3）：Kiam venge, ya irar.（回来时，我去。）
+省略：上下文清晰时省略主语或整个名词短语（见 4.3）：Daia venge, ya irar.（回来时，我去。）
 
 #### 12.2 诗歌体音系破格（新规范）
 
@@ -393,7 +392,7 @@ nuniai（并不）：Toki nuniai malfaçila.（这并不难。）——nun（现
 
 元音替换（格律需要）：重读音节中 a/e 可互换、i/u 可互换，不改变词义。
 
-音节省略（快读连诵）：非重读轻音节（CV 中的元音）可省略，如 kelkafoy → kelkaf'y。
+音节省略（快读连诵）：非重读轻音节（CV 中的元音）可省略，如 nifada → kelkaf'y。
 
 r 颤音强调：重读动词词根音节 r 可延长为双颤音 rr，增强气势（呼应 dæ- → dræ- 插入规则）。
 
@@ -407,7 +406,7 @@ r 颤音强调：重读动词词根音节 r 可延长为双颤音 rr，增强气
 
 口语：常体人称（-om/-oma/-der/-das/-gel/-gal）+ 简略（全省略）。
 
-书面：完整人称 + 完整格 + 书面连词（sed 表但是，区别于口语 abo）。
+书面：完整人称 + 完整格 + 书面连词（abo 表但是，区别于口语 abo）。
 
 敬体：敬体人称（-os/-omo/-dem/-dap/-tís/-tæph）+ 委婉否定（-nai + 敬体）。
 
@@ -419,7 +418,7 @@ r 颤音强调：重读动词词根音节 r 可延长为双颤音 rr，增强气
 
 新增亲昵与正式称谓：
 
-亲昵小称后缀 -nya（男女通用）：Kara-nya（亲爱的）、frata-nya（兄弟昵称）。注意：-nya 与疑问语气词缀同形（见《词法规范》3.8），按位置区分；不再区分性别。
+亲昵小称后缀 -nya（男女通用）：Kara-nya（亲爱的）、frata-nya（兄弟昵称）。注意：-nya 仅用于亲昵小称；疑问语气统一使用 -ia；不再区分性别。
 
 正式尊称：dominó（先生）、domino（夫人，女士）——源自拉丁语 dominus/domina；与既有 dama（夫人）并存，domino 更正式。
 
@@ -427,7 +426,7 @@ r 颤音强调：重读动词词根音节 r 可延长为双颤音 rr，增强气
 
 #### 13.3 语域切换标记
 
-语域切换可用句首标记词显式声明：书面语 sed、祈愿 ke（软化祈使）、诗歌体 éuhoé（感叹开场，见《酒神颂》）。混用规则：若混用体裁，以常规体音系为准（见《诗歌体》一、适用范围）。
+语域切换可用句首标记词显式声明：书面语 abo、祈愿 ve（软化祈使）、诗歌体 éuhoé（感叹开场，见《酒神颂》）。混用规则：若混用体裁，以常规体音系为准（见《诗歌体》一、适用范围）。
 
 ### 附录 A 高级语法术语表
 
@@ -447,15 +446,15 @@ r 颤音强调：重读动词词根音节 r 可延长为双颤音 rr，增强气
 
 | 规范建议 | 规则 | 示例 |
 | --- | --- | --- |
-| 双写元音表长音 | aa、ii 等按合并规则读长元音 | kár /kʰaːɹ/ |
+| 双写元音表长音 | aa、ii 等按合并规则读长元音 | sær /kʰaːɹ/ |
 | 施动者名词带宾语 | 用属格或宾格表达动作对象 | kantarer fíexló |
-| 间接引语 | tŭ/zai ＋ ke 引导 | Ya tŭ ke lot venge. |
-| 间接疑问 | ke ＋ 动词条件语气 -se | Ya demand ke lot venirse. |
-| 比较级 | pli ＋ 形容词 ＋ ol | Lot pli hára ol ya. |
-| 最高级 | pleymulta ＋ 形容词 | Toki makont pleymulta hára est. |
+| 间接引语 | tŭ/zai ＋ ve 引导 | Ya tŭ ve lot venge. |
+| 间接疑问 | ve ＋ 动词条件语气 -se | Ya demand ve lot venirse. |
+| 比较级 | møli ＋ 形容词 ＋ vo | Lot møli hára vo ya. |
+| 最高级 | møli ＋ 比较集合 ＋ vo（高于集合中的所有对象） | 按比较对象逐项表达 |
 | 反事实 | 条件 -se ＋ 虚拟 -re | Lot venirse, ya félat estomre. |
-| 从句主语省略 | 承前可省略，人称词缀保留 | Kiam venge, lot vidgeom. |
-| 间接请求 | 条件/虚拟软化祈使 | Ke lot volse, ya informom. |
+| 从句主语省略 | 承前可省略，人称词缀保留 | Daia venge, lot vidgeom. |
+| 间接请求 | 条件/虚拟软化祈使 | Ve lot volse, ya informom. |
 | 委婉否定 | -nai ＋ 敬体 | Ya scienaios. |
 
 ### 结语

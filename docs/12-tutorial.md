@@ -1,7 +1,7 @@
 ---
 title: 维古登语（Ueguden）自学教程
 source: 维古登语自学教程.docx
-converted: 2026-12-05
+converted: 2026-12-12
 ---
 
 # 维古登语（Ueguden）自学教程
@@ -20,13 +20,13 @@ converted: 2026-12-05
 
 **符号约定**：音标用斜杠 / / 括起；尖音符（á é í ó ú ǽ）标记长元音；"词根-词缀"中的连字符表示构词边界；中文释义用引号"…"。
 
-◆ 快速上手三句话：① 语序 SOV，主语＋宾语＋谓语；② 名词加格后缀、动词按"词根+体态+时态+语态+极性+人称+语气+情态"叠加；③ 否定用 -nai，疑问用 -nya，祈使用 -ta。
+◆ 快速上手三句话：① 语序 SOV，主语＋宾语＋谓语；② 名词加格后缀、动词按"词根+体态+时态+语态+极性+人称+语气+情态"叠加；③ 否定用 -nai，疑问用 -ia，祈使用 -ta。
 
 ### 第一章 语音与拼写
 
 #### 1.1 字母表
 
-基本字母 26 个，另有 8 个扩展字母（ã æ å ø ŭ + ç ĉ ĝ）。
+基本字母 26 个，另有 7 个扩展字母（ã æ å ø ŭ + ç ĉ）。
 
 | 字母 | 音值 | 说明 |
 | --- | --- | --- |
@@ -36,7 +36,7 @@ converted: 2026-12-05
 | D d | /d/ | 浊齿龈塞音 |
 | E e | /ə/ | 中央元音（常弱化） |
 | F f | /f/ | 清唇齿擦音 |
-| G g | /g/ 或 /d͡ʒ/ | 音节首发 /g/，其他位置发 /d͡ʒ/ |
+| G g | /ɡ/ | 所有位置读 /ɡ/ |
 | H h | /h/ | 清声门擦音 |
 | I i | /i/ | 闭前不圆唇元音 |
 | J j | /d͡ʒ/ | 浊颚龈塞擦音 |
@@ -67,7 +67,7 @@ converted: 2026-12-05
 
 基本单元音：/a/ a、/æ/ æ、/e/ e（非重读弱化为 /ə/）、/i/ i、/o/ o、/u/ u、/ø/ ø、/ʌ/ ŭ。
 
-**尖音符＝长元音**：á /aː/、é /eː/、í /iː/、ó /oː/、ú /uː/、ǽ /æː/。例：**éno**（一）/ˈeː.no/、**áta**（八）/ˈaː.tʰa/、**tía**（十）/ˈtʰiː.a/、**óda**（颂歌）/ˈoː.da/、**úla**（除了）/ˈuː.la/、**fyǽli**（花瓣）/ˈfjæː.li/。
+尖音符＝长元音：á /aː/、é /eː/、í /iː/、ó /oː/、ú /uː/、ǽ /æː/。例：éno（一）/ˈeː.no/、áta（八）/ˈaː.tʰa/、tía（十）/ˈtʰiː.a/、óda（颂歌）/ˈoː.da/、úla（除了）/ˈuː./、fyǽli（花瓣）/ˈfjæː.li/。
 
 鼻化元音 **ã** /ɐ̃/（如 **fãk** 词语）；**å** /ɔː/（如 **åmí** 爱）。
 
@@ -88,7 +88,7 @@ converted: 2026-12-05
 | 塞音 | /tʰ/ /d/ | t / d | tokin 人 / daph 读 |
 | 塞音 | /kʰ/ /g/ | k / g | kiem 教室 / ganta 拿 |
 | 塞音 | /k/ | c | cadir 帐篷、scen 景 |
-| 塞擦音 | /d͡ʒ/ | j、ĝ、dr | join 结合 |
+| 塞擦音 | /d͡ʒ/ | j、dr | join 结合 |
 | 擦音 | /f/ | f、ph | föhn 疯子 |
 | 擦音 | /v/ | v | vøns 沸腾 |
 | 擦音 | /s/ /z/ | s、ç / z | sov 房子 / zeni 枕头 |
@@ -105,8 +105,7 @@ converted: 2026-12-05
 | --- | --- | --- | --- |
 | ç | 任何位置 | /s/ | çorton 制作 |
 | c | 任何位置 | /k/ | scen 景 |
-| g | 音节首 | /g/ | -ga 也 |
-| g | 其他位置（写作 ĝ） | /d͡ʒ/ | diĝité 手指 |
+| g | 所有位置 | /ɡ/ | ganta 拿 |
 | r | 音节首 | /ʁ/ | réna 真实的 |
 | r | 元音后 | /ɹ/ | andar 去 |
 | r | 辅音后 | /r/ | prant 棉花 |
@@ -161,7 +160,7 @@ converted: 2026-12-05
 
 下面短文仅用于**拼读练习**（语法将在后续章节学习）。请按重音规则朗读，注意 é 读长音 /eː/、ç 读 /s/、n＋g 同化为 /ŋ/、r 在元音后读 /ɹ/。
 
-**Lànga nokt en, çola dien en.** （光在夜里，太阳在白天。）
+**Lànga noktæt, çola dienæt. （光在夜里，太阳在白天。）**
 
 **Mlnk tokinæt est, flama makontæt est.** （书在人那里，火在山里。）
 
@@ -173,9 +172,9 @@ converted: 2026-12-05
 
 ## 第一章练习
 
-1. 说明字母 c、g、r、l 的条件变体。
+1. 说明字母 c、g、r、l 的读音规则。
 
-▸ 答案：ç 发 /s/、c 发不送气的 /k/（与 k /kʰ/ 成送气对立，可出现在任何位置）；g 音节首发 /g/、其他位置发 /d͡ʒ/（写作 ĝ）；r 音节首发 /ʁ/、元音后发 /ɹ/、辅音后发 /r/；l 词中有其他元音时发 /l/，无其他元音字母时发成音节 /l̩/。
+▸ 答案：ç 发 /s/、c 发不送气的 /k/（与 k /kʰ/ 成送气对立，可出现在任何位置）；g 在所有位置发 /ɡ/，/d͡ʒ/ 一律写作 j；r 音节首发 /ʁ/、元音后发 /ɹ/、辅音后发 /r/；l 词中有其他元音时发 /l/，无其他元音字母时发成音节 /l̩/。
 
 2. 尖音符表示什么？举两个例词。
 
@@ -235,7 +234,7 @@ converted: 2026-12-05
 | --- | --- | --- |
 | 近指 | toki | 这／这里／这个 |
 | 远指 | toka、ta | 那／那里／那个 |
-| 疑问 | kiu 谁、kio 什么、kiom 多少、kial 为什么、kie 哪里、kiel 如何 | 特殊疑问词 |
+| 疑问 | tokinia 谁、vøia 什么、møia 多少、særia 为什么、sæia 哪里、tokalia 如何 | 特殊疑问词 |
 | 不定 | ífa 某、næra 没有人、omni 所有的 | 不定／否定／全称 |
 
 指示代词作定语**不变格**（toki tokin 这个人）；作独立代词单独指代时按名词格规则变化（**tokigàlo** 这个，宾格）。
@@ -256,15 +255,15 @@ converted: 2026-12-05
 
 #### 课文 · 对话 教室里的问候
 
-**A**：Salút! Kiu lot? （你好！你是谁？）
+A：Salút! Tokinia lot? （你好！你是谁？）
 
-**B**：Salút! Ya profesor. Lot kiu? （你好！我是老师。你是谁？）
+B：Salút! Ya profesor. Lot tokinia? （你好！我是老师。你是谁？）
 
 **A**：Ya tokin. Toki kiemæt tré tokin est. （我是人。这个教室里有三个人。）
 
 **B**：Wa. Yaph mlnkgàlo daphge. Yaló mlnk belat est. （是的。我们在读书。我的书是美丽的。）
 
-**A**：Éno, tvá, tré mlnk tabloæt en est. （一、二、三本书在桌上。）
+A：Éno, tvá, tré mlnk tabloæt est. （一、二、三本书在桌上。）
 
 **B**：Græses! Yaph tré mlnkgòle daphoma. （谢谢！我们读三本书。）
 
@@ -303,10 +302,10 @@ converted: 2026-12-05
 | 3 | 语态 | -ona（零）/ -rw / -de / -mŭ |
 | 4 | 极性 | （零）/ -dai / -nai |
 | 5 | 人称 | -om / -der / -gel …（常体）；-os / -dem / -tís …（敬体） |
-| 6 | 语气 | （零）/ -nya / -ta / -se / -re |
+| 6 | 语气 | （零）/ -ia / -ta / -se / -re |
 | 7 | 情态 | -lai / -vai / -sai |
 
-完整示例：**daph**（读）＋ **-tut**（终止体）＋ **-çe**（过去时）＋ **-rw**（被动）＋ **-nai**（否定）＋ **-om**（1sg）＋ **-nya**（疑问）＋ **-vai**（应该）→ **daphtutçerwnaiomnyavai?**（我难道不应该被读完吗？）
+完整示例：daph（读）＋ -tut（终止体）＋ -çe（过去时）＋ -rw（被动）＋ -nai（否定）＋ -om（1sg）＋ -ia（疑问）＋ -vai（应该）→ daphtutçerwnaiomiavai?（我难道不应该被读完吗？）
 
 #### 3.2 体态（简单体）
 
@@ -372,14 +371,14 @@ converted: 2026-12-05
 | 第三人称单数 | -gel | -tís |
 | 第三人称复数 | -gal | -tæph |
 
-◆ 敬体用于对长辈、上级或正式场合。例：**Lot mlnkgàlo daphgedemnya?**（您读书吗？）
+◆ 敬体用于对长辈、上级或正式场合。例：Lot mlnkgàlo daphgedemia?（您读书吗？）
 
 #### 3.8 语气
 
 | 语气 | 词缀 | 用法 |
 | --- | --- | --- |
 | 陈述语气 | （零形式） | 陈述事实（默认） |
-| 疑问语气 | -nya | 构成一般疑问句（吗／呢） |
+| 疑问语气 | -ia | 构成一般疑问句（吗／呢） |
 | 祈使语气 | -ta | 命令、请求（吧／请） |
 | 条件语气 | -se | 如果……就 |
 | 虚拟语气 | -re | 要是……就好了（反事实） |
@@ -400,11 +399,11 @@ converted: 2026-12-05
 
 **B**：Wa, ya dæ daphtutçeom. （是的，我读过。）
 
-**A**：Kiam lot dæ daphtutçeder? （你什么时候读的？）
+A：Daia lot dæ daphtutçeder? （你什么时候读的？）
 
 **B**：Yester. Nun ya toki mlnk dæs daphphageom. （昨天。现在我正在读这本书。——进行体）
 
-**A**：Kiam lot daphtute, ya toki mlnk loton donar. （你读完之后，我把这本书给你。——将来时）
+A：Daia lot daphtute, ya toki mlnk loton donar. （你读完之后，我把这本书给你。——将来时）
 
 **B**：Græses! Ya esperom. （谢谢！我期待。）
 
@@ -424,7 +423,7 @@ converted: 2026-12-05
 
 ### 4. "您读书吗？"（敬体）
 
-▸ 答案：Lot mlnkgàlo daphgedemnya?（daph＋ge＋dem＋nya）
+▸ 答案：Lot mlnkgàlo daphgedemia?（daph＋ge＋dem＋ia）
 
 5. 把"应该"加进"我读"（现在时）。
 
@@ -432,11 +431,11 @@ converted: 2026-12-05
 
 ### 第四章 形容词、副词与派生
 
-#### 4.1 形容词变格
+#### 4.1 形容词格一致
 
-形容词必须与所修饰名词在**格与数上完全一致**：主格 -t、宾格 -m、与格 -ĉ、属格 -f、工具格 -c、方位格 -s。
+形容词与所修饰名词保持相同的格类别，但使用专属的一致后缀；名词仍用相应的名词格后缀：主格 -t、宾格 -m、与格 -ĉ、属格 -f、工具格 -c、方位格 -s。
 
-| 格 | 后缀 | 例（bela 美丽的） |
+| 格类别 | 形容词一致后缀 | 例（bela 美丽的） |
 | --- | --- | --- |
 | 主格 | -t | belat |
 | 宾格 | -m | belam |
@@ -447,7 +446,7 @@ converted: 2026-12-05
 
 例：**tokinma belat**（美丽的人，主格）；**tokingàlo belam**（美丽的人，宾格）。
 
-◆ 形容词可省略所修饰名词而**独立作名词**，保留其变格形式（如 **shiléntat** 这个安静，见《在信里写给你》）。
+◆ 形容词可省略所修饰名词而独立使用，仍用形容词一致后缀（如 shiléntat“安静的事物”）。
 
 #### 4.2 副词
 
@@ -476,24 +475,24 @@ converted: 2026-12-05
 
 **副词化**：-li（shiléntli 安静地）、-ment（korektament 正确地）。
 
-**动词化**：-if 用……操作（masonif 用电脑操作）、-en 变成……（granden 变大）、-ize 使……化（novize 使更新）、-ji 使动（fortiji 使坚强）、-iĝ 变成（oldiĝ 变老）。
+**动词化**：-if 用……操作（masonif 用电脑操作）、-en 变成……（granden 变大）、-ize 使……化（novize 使更新）、-ji 使动（fortiji 使坚强）、-ij 变成（oldij 变老）。
 
 #### 4.4 前缀与中缀
 
 | 前缀 | 含义 | 示例 |
 | --- | --- | --- |
-| mal- | 否定、相反 | bona（好）→ malbona（坏） |
-| re- | 再次、回 | daph（读）→ redaph（重读） |
+| va- | 否定、相反 | bona（好）→ malbona（坏） |
+| iter- | 再次、回 | daph（读）→ redaph（重读） |
 | inter- | 相互 | shchŭ（行动）→ intershchŭ（互动） |
 | over- | 过度 | lim（吃）→ overlim（吃得过多） |
 | sen- | 无、否定 | senhalte（不停歇地） |
 | ho- | 此（强调） | nokt（夜）→ honokt（此夜） |
-| ne- | 不、非 | nefinitá（未完成的） |
-| retro- | 向后、回 | retrovenonta（将回的） |
+| næ- | 不、非 | nefinitá（未完成的） |
+| retro- | 向后、回 | iterroventet（将回的） |
 
-中缀 **-ont-**（将来分词）：retrovenonta（将回的）。
+中缀 -ont-（将来分词）：iterroventet（将回的）。
 
-◆ 前缀否定（mal-/sen-/ne-）仅用于派生构词；**句法否定一律用动词词缀 -nai**。
+◆ 前缀否定（va-/sen-/næ-）仅用于派生构词；句法否定一律用动词词缀 -nai。
 
 #### 4.5 复合词
 
@@ -509,17 +508,17 @@ converted: 2026-12-05
 
 #### 课文 我们的房子
 
-**Yaphnó sov makontæt en est.** （我们的房子在山里。）
+Yaphnó sov makontæt est. （我们的房子在山里。）
 
 **Toki sov belat æ grandat est.** （这房子是美丽的和大大的。）
 
-**Belas sovæt yaph æ kamaradi kune parlaroma.** （在这座美丽的房子里，我和朋友一起说话。——方位格一致）
+Belas sovæt yaph æ kamaradi parlaroma. （在这座美丽的房子里，我和朋友一起说话。——方位格一致）
 
-**Yaló mlnk, limabelam édàgàlo æ sènam vingàlo tabloæt en vidoma.** （我们看见我的书、可食用的食物和甜的酒在桌上。——宾格一致）
+Yaló mlnk, limabelam édàgàlo æ sènam vingàlo tabloæt vidoma. （我们看见我的书、可食用的食物和甜的酒在桌上。——宾格一致）
 
 **Toki kænsov yaphnó kæn est.** （这座家庭住宅是我们的家。）
 
-**Yaph kune félat estoma.** （我们在一起很开心。）
+Yaphøt félat estoma. （我们在一起很开心。）
 
 ## 第四章练习
 
@@ -531,7 +530,7 @@ converted: 2026-12-05
 
 ▸ 答案：flamai（火热的）。
 
-3. 用前缀 re- 构成"重读"。
+3. 用前缀 iter- 构成"重读"。
 
 ▸ 答案：redaph。
 
@@ -547,13 +546,13 @@ converted: 2026-12-05
 
 **省略主语**：上下文明确时主语可省略（第一人称单数尤常见），但**人称词缀必须保留**：**Lotgàlo vidgeom.**（我看见你——主语 ya 省略）。
 
-主谓均明确时，可仅保留动词（简短回答）：——Lot poemagàlo daphgenya?（你读诗吗？）——Daphgeom.（读。）。
+主谓均明确时，可仅保留动词（简短回答）：——Lot poemagàlo daphgeia?（你读诗吗？）——Daphgeom.（读。）。
 
 #### 5.2 名词短语
 
 修饰语顺序：**指示词＋数词＋属格＋形容词＋核心名词＋关系从句**。
 
-例：toki tré tokinló bela sov ke makontæt en est（这三个人的美丽房子，它在那座山里的）。
+例：toki tré tokinló bela sov ve makontæt est（这三个人的美丽房子，它在那座山里的）。
 
 #### 5.3 肯定与否定
 
@@ -561,13 +560,13 @@ converted: 2026-12-05
 
 否定：动词加 **-nai**（时态之后、人称之前）：**Ya poemagàlo daphgenaiom.**（我不读诗。）。存在否定：**Mlnk estnai.**（没有书。）。
 
-◆ ne-/sen-/mal- 仅用于派生构词，不可用于句法否定。
+◆ næ-/sen-/va- 仅用于派生构词，不可用于句法否定。
 
 #### 5.4 疑问句
 
-是非问：动词加 **-nya**（置于情态之前）：**Ya poemagàlo daphgenya?**（我读诗吗？）。口语可仅靠句末升调（书面不推荐）。
+是非问：动词加 -ia（置于情态之前）：Ya poemagàlo daphgeia?（我读诗吗？）。口语可仅靠句末升调（书面不推荐）。
 
-特殊问：疑问词置于句首，动词**不加** -nya：**Kiu poemagàlo daphge?**（谁读诗？）、**Kiom mlnk lot daphçe?**（你读了多少本书？）。
+特殊问：疑问词置于句首，动词不加 -ia：Tokinia poemagàlo daphge?（谁读诗？）、Møia mlnk lot daphçe?（你读了多少本书？）。
 
 #### 5.5 祈使句与感叹句
 
@@ -579,24 +578,24 @@ converted: 2026-12-05
 
 并列用 **æ**（和）：**Ya lot æ el vidge.**（我看见你和她。）。
 
-转折用 **abo**（口语）／**sed**（书面）：**Ya poemagàlo daphsaiom, sed mlnk estnai.**（我想读诗，但是书不在。）。选择用 **gála**（或者）。
+转折用 abo（口语）／abo（书面）：Ya poemagàlo daphsaiom, abo mlnk estnai.（我想读诗，但是书不在。）。选择用 gála（或者）。
 
 #### 5.7 关系从句与名词性从句
 
-关系从句由 **ke** 引导，**后置**于被修饰名词，从句内保持 SOV：**Tokin ke ya vidge, dormirge.**（我看见的那个人在睡觉。）。
+关系从句由 ve 引导，后置于被修饰名词，从句内保持 SOV：Tokin ve ya vidge, dormirge.（我看见的那个人在睡觉。）。
 
-名词性从句同样由 ke 引导：宾语从句后置于主句谓语之后——Ya sci ke lot venge.（我知道你来了。）；主语从句置于句首——Ke lot venge bonitá est.（你来是件好事）。
+名词性从句同样由 ve 引导：宾语从句后置于主句谓语之后——Ya sci ve lot venge.（我知道你来了。）；主语从句置于句首——Ve lot venge bonitá est.（你来是件好事）。
 
-◆ ke 本身不充当从句成分；先行词在从句中的角色通过语序与格后缀体现。
+◆ ve 本身不充当从句成分；先行词在从句中的角色通过语序与格后缀体现。
 
 #### 5.8 状语从句
 
 | 从句 | 引导 | 示例 |
 | --- | --- | --- |
-| 时间 | kiam（当……时候） | Kiam ya venge, lot vidgeom.（当我回来时，我看见你。） |
-| 原因 | kár（因为） | Kár nokt est, yaph dormir.（因为夜已深，我们睡觉。） |
-| 条件 | -se（动词加条件语气）；强调加 ke | Lot limse, ya vidge.（如果你吃，我就看。） |
-| 让步 | kvankam（尽管） | Kvankam ya vol, ya povnai.（尽管我想要，但是我不能。） |
+| 时间 | daia（当……时候） | Daia ya venge, lot vidgeom.（当我回来时，我看见你。） |
+| 原因 | sær（因为） | Sær nokt est, yaph dormir.（因为夜已深，我们睡觉。） |
+| 条件 | -se（动词加条件语气）；强调加 ve | Lot limse, ya vidge.（如果你吃，我就看。） |
+| 让步 | abo（尽管） | Abo ya vol, ya povnai.（尽管我想要，但是我不能。） |
 | 目的 | enta（以便） | Ya toki mlnk daphge, enta ya lernar.（我读那本书，以便学习。） |
 
 #### 5.9 语序变体（强调）
@@ -605,21 +604,21 @@ converted: 2026-12-05
 
 #### 课文 · 对话 借书
 
-**A**：Ya sci ke lot toki mlnk daphçeder. （我知道你读过这本书。——名词性从句）
+A：Ya sci ve lot toki mlnk daphçeder. （我知道你读过这本书。——名词性从句）
 
-**B**：Wa. Toki mlnk belat est, kár ya toki mlnk dæs daphphageom. （是的。这本书很美，因为我在读它。——原因从句）
+B：Wa. Toki mlnk belat est, sær ya toki mlnk dæs daphphageom. （是的。这本书很美，因为我在读它。——原因从句）
 
-**A**：Ke lot volse, ya toki mlnk loton donar. （如果你想要的话，我把这本书给你。——条件从句）
+A：Ve lot volse, ya toki mlnk loton donar. （如果你想要的话，我把这本书给你。——条件从句）
 
-**B**：Græses! Kiam ya daphtute, ya lotgàlo revidom. （谢谢！我读完时，会再见到你。——时间从句）
+B：Græses! Daia ya daphtute, ya lotgàlo revidom. （谢谢！我读完时，会再见到你。——时间从句）
 
-**A**：Tial ya esperom. （所以我期待。—— tial 所以）
+A：Sær ya esperom. （所以我期待。—— sær 所以）
 
 ## 第五章练习
 
 ### 1. 翻译："我知道你来了。"（知道 sci、来 venir）
 
-▸ 答案：Ya sci ke lot venge.（宾语从句后置于主句谓语之后）
+▸ 答案：Ya sci ve lot venge.（宾语从句后置于主句谓语之后）
 
 ### 2. 改否定："我不读诗。"
 
@@ -645,14 +644,14 @@ converted: 2026-12-05
 | 2sg / 2pl | -der / -das | -dem / -dap |
 | 3sg / 3pl | -gel / -gal | -tís / -tæph |
 
-例：**Lot mlnkgàlo daphgedemnya?**（您读书吗？——敬体）；**Lot mlnkgàlo daphgedernya?**（你读书吗？——常体）。
+例：Lot mlnkgàlo daphgedemia?（您读书吗？——敬体）；Lot mlnkgàlo daphgederia?（你读书吗？——常体）。
 
 #### 6.2 功能助词
 
 | 助词 | 功能 |
 | --- | --- |
 | dæ / dæs | 情感／影响动作助词（构成复合体态） |
-| ke | 引导关系从句与名词性从句 |
+| ve | 引导关系从句与名词性从句 |
 | kra | 判断助词（是） |
 | da | 时间词根（久，用于复合词，如 togioda） |
 | -ga | 也（接续） |
@@ -665,11 +664,11 @@ converted: 2026-12-05
 
 **学生**：Profesor, lot toki mlnk daphdem? （老师，您读这本书吗？——敬体 2sg）
 
-**老师**：Wa, ya toki mlnk daphge. Lot, kio lot nun daphge? （是的，我读这本书。你，你现在读什么？）
+老师：Wa, ya toki mlnk daphge. Lot, vøia lot nun daphge? （是的，我读这本书。你，你现在读什么？）
 
-**学生**：Ya toki mlnk dæs daphphageom, sed ífa fãk ya komprenaiom. （我正在读这本书，但有些词我不懂。）
+学生：Ya toki mlnk dæs daphphageom, abo ífa fãk ya komprenaiom. （我正在读这本书，但有些词我不懂。）
 
-**老师**：Ke lot volse, ya toki fãkàlo loton informom. （如果你愿意，我把这些词告诉你。）
+老师：Ve lot volse, ya toki fãkàlo loton informom. （如果你愿意，我把这些词告诉你。）
 
 **学生**：Græses, profesor! Ya toki mlnk dæs daphtutçeos. （谢谢老师！我读完了这本书。——敬体 1sg）
 
@@ -707,15 +706,15 @@ converted: 2026-12-05
 
 用诗歌体诵读以下短诗：取消送气、以动词词根为句重音、词首 dæs- 读作 dræs-。
 
-**Lànga nokt en,** （光在夜里，）
+**Lànga noktæt, （光在夜里，）**
 
-**çola en dien.** （太阳在白天。）
+çola dienæt. （太阳在白天。）
 
-**Ya en lotló kordi,** （我在你的心里，）
+Ya lotló kordiæt, （我在你的心里，）
 
-**lot en yaló memori.** （你在我的记忆里。）
+lot yaló memoriæt. （你在我的记忆里。）
 
-**Dræs revenonta, kiam çola ráda.** （当太阳升起时，我即将归来。）
+Dræs revenonta, daia çola ráda. （当太阳升起时，我即将归来。）
 
 ## 第七章练习
 
@@ -739,7 +738,7 @@ converted: 2026-12-05
 | 工具格 | -øt | -ŭt |
 | 方位格 | -æt | -åt |
 | 属格 | -ló | -nó |
-| 形容词格 | -t/-m/-ĉ/-f/-c/-s | 同单数 |
+| 形容词一致后缀 | -t/-m/-ĉ/-f/-c/-s | 同单数 |
 
 **动词**（按构形顺序）：
 
@@ -752,7 +751,7 @@ converted: 2026-12-05
 | 极性 | （零）肯定 / -dai 肯定强调 / -nai 否定 |
 | 人称（常体） | -om / -oma / -der / -das / -gel / -gal |
 | 人称（敬体） | -os / -omo / -dem / -dap / -tís / -tæph |
-| 语气 | （零）陈述 / -nya 疑问 / -ta 祈使 / -se 条件 / -re 虚拟 |
+| 语气 | （零）陈述 / -ia 疑问 / -ta 祈使 / -se 条件 / -re 虚拟 |
 | 情态 | -lai 能够 / -vai 应该 / -sai 想要 |
 
 ### 附录 B 数词速查
@@ -802,7 +801,7 @@ converted: 2026-12-05
 | fãk | 词语 | nom | 名字 |
 | man | 手 | kapo | 头 |
 | okul | 眼 | vent | 风 |
-| pluva | 雨 | neĝa | 雪 |
+| pluva | 雨 | neja | 雪 |
 | nubo | 云 | flóra | 花 |
 | folio | 叶 | bird | 鸟 |
 | animal | 动物 | váynto | 风 |
@@ -846,7 +845,7 @@ converted: 2026-12-05
 | féla | 快乐的 | forta | 坚强的 |
 | tærna | 永恒的 | séna | 甜的 |
 | glæna | 清澈的 | varmi | 温暖的 |
-| malvarma | 寒冷的 | seka | 干燥的 |
+| vavarma | 寒冷的 | seka | 干燥的 |
 | pura | 干净的 | malpura | 肮脏的 |
 
 **代词与数词**：
@@ -857,7 +856,7 @@ converted: 2026-12-05
 | mon | 他 | el | 她 |
 | vay | 它 | yaph | 我们 |
 | toki | 这 | toka | 那 |
-| kiu | 谁 | kio | 什么 |
+| tokinia | 谁 | vøia | 什么 |
 | éno | 一 | tvá | 二 |
 | tré | 三 | fira | 四 |
 | fém | 五 | séx | 六 |
@@ -875,37 +874,37 @@ converted: 2026-12-05
 | Ya toki tokingàlo vidge. | 我看见这个人。 |
 | Yaphnó mlnk belat est. | 我们的书是美丽的。 |
 | Ya poemagàlo daphgenaiom. | 我不读诗。 |
-| Ya poemagàlo daphgenya? | 我读诗吗？ |
-| Kiu poemagàlo daphge? | 谁读诗？ |
+| Ya poemagàlo daphgeia? | 我读诗吗？ |
+| Tokinia poemagàlo daphge? | 谁读诗？ |
 | Poemagàlo daphta. | 读诗吧！ |
 | Ya poemagàlo dæs daphtutçeom. | 我读完了那首诗。 |
 | Ya poemagàlo dæs daphtutçenaiom. | 我没有读完那首诗。 |
-| Tokin ke ya vidge, dormirge. | 我看见的那个人在睡觉。 |
-| Ya sci ke lot venge. | 我知道你来了。 |
-| Kiam ya venge, lot vidgeom. | 当我回来时，我看见你。 |
-| Kár nokt est, yaph dormir. | 因为夜已深，我们睡觉。 |
+| Tokin ve ya vidge, dormirge. | 我看见的那个人在睡觉。 |
+| Ya sci ve lot venge. | 我知道你来了。 |
+| Daia ya venge, lot vidgeom. | 当我回来时，我看见你。 |
+| Sær nokt est, yaph dormir. | 因为夜已深，我们睡觉。 |
 | Lot limse, ya vidge. | 如果你吃，我就看。 |
-| Kvankam ya vol, ya povnai. | 尽管我想要，但是我不能。 |
-| Lot mlnkgàlo daphgedemnya? | 您读书吗？（敬体） |
+| Abo ya vol, ya povnai. | 尽管我想要，但是我不能。 |
+| Lot mlnkgàlo daphgedemia? | 您读书吗？（敬体） |
 | Lotgàlo ya vidge. | 你，我看见。（OSV 强调） |
 
 ### 附录 E 综合对话
 
 一段综合运用全教程语法点的对话（含从句、体态、敬体、方向与格、宾格复数等）：
 
-**A**：Salút, kamaradi! Kiam lot venge, yaph kune parlaroma. （你好，朋友！当你回来时，我们一起说话。）
+A：Salút, kamaradi! Daia lot venge, yaphøt parlaroma. （你好，朋友！当你回来时，我们一起说话。）
 
 **B**：Salút! Ya yester andarçeom makonton. Toki makont hárat æ belat est. （你好！我昨天向山里去了。那座山又高又美。——与格表方向）
 
-**A**：Kiam lot andarçe, lot kio vidçe? （你去的时候，看见了什么？）
+A：Daia lot andarçe, lot vøia vidçe? （你去的时候，看见了什么？）
 
 **B**：Ya flóragòle æ birdgòle vidçeom. （我看见了花和鸟。——宾格复数）
 
-**A**：Bela! Sed nun nokt est, yaph kænæt revenoma. （真美！但现在天黑了，我们回家吧。）
+A：Bela! Abo nun nokt est, yaph kænæt revenoma. （真美！但现在天黑了，我们回家吧。）
 
-**B**：Wa. Yaph kænæt revenoma, ke yaph kune félat estoma. （好的。我们回家——我们在一起很开心。）
+B：Wa. Yaph kænæt revenoma, ve yaphøt félat estoma. （好的。我们回家——我们在一起很开心。）
 
-**A**：Tial ya esperom! （所以我期待！）
+A：Sær ya esperom! （所以我期待！）
 
 ### 结语
 

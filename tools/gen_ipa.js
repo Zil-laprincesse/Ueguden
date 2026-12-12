@@ -1,6 +1,9 @@
 'use strict';
 const fs = require('fs');
-const htmlPath = 'C:/Users/Administrator/Desktop/UEGUDEN/Dictionary.html';
+const path = require('path');
+const htmlPath = process.argv[2]
+  ? path.resolve(process.argv[2])
+  : path.join(__dirname, 'dictionary.html');
 let html = fs.readFileSync(htmlPath, 'utf8');
 const rs = html.indexOf('const RAW = `') + 'const RAW = `'.length;
 const re = html.indexOf('`;', rs);
@@ -9,9 +12,14 @@ const re = html.indexOf('`;', rs);
 const VOW = 'aeiouæøåãʌáéíóúǽ';
 const VM = {a:'a',e:'ə',i:'i',o:'o',u:'u',æ:'æ',ø:'ø',å:'ɔː',ã:'ɐ̃',ʌ:'ʌ',á:'aː',é:'eː',í:'iː',ó:'oː',ú:'uː',ǽ:'æː'};
 const isV = ch => VOW.includes(ch);
-const isC = ch => 'bcdfghjklmnprstvzçĝĉx'.includes(ch);
+const isC = ch => 'bcdfghjklmnprstvzçĉx'.includes(ch);
 function toIpa(f){
   const vpos=[]; for(let i=0;i<f.length;i++) if(isV(f[i])) vpos.push(i);
+  const hasWrittenVowel = vpos.length > 0;
+  // In a word without written vowels, l may form a syllabic nucleus.
+  if(!hasWrittenVowel){
+    for(let i=0;i<f.length;i++) if(f[i]==='l') vpos.push(i);
+  }
   const stress = vpos.length>=2 ? vpos[vpos.length-2] : (vpos[0] ?? -1);
   let stressAt = stress;
   if(stress >= 0){ let j = stress - 1; while(j >= 0 && isC(f[j])) j--; stressAt = j + 1; }
@@ -26,7 +34,6 @@ function toIpa(f){
     else if(ch==='c') ipa+='k';
     else if(ch==='ç') ipa+='s';
     else if(ch==='g') ipa+='ɡ';
-    else if(ch==='ĝ') ipa+='d͡ʒ';
     else if(ch==='ĉ') ipa+='tʃ';
     else if(ch==='j') ipa+='d͡ʒ';
     else if(ch==='r'){ const nxt=f[i+1], prv=f[i-1]; ipa += (nxt && isV(nxt)) ? ((prv && isC(prv)) ? 'r' : 'ʁ') : 'ɹ'; }
@@ -39,7 +46,7 @@ function toIpa(f){
     else if(ch==='z') ipa+='z';
     else if(ch==='h') ipa+='h';
     else if(ch==='m') ipa+='m';
-    else if(ch==='l') ipa+='l';
+    else if(ch==='l') ipa+=hasWrittenVowel ? 'l' : 'l̩';
     else if(ch==='w') ipa+='w';
     else if(ch==='y') ipa+='j';
     else if(VM[ch]) ipa+=VM[ch];
@@ -77,7 +84,7 @@ const NEW = [
   ['defekto','名','缺陷。','源自拉丁语「defectus」。'],
   ['limito','名','限制。','源自拉丁语「limes」。'],
   ['presiá','名','压力。','源自法语「pression」。'],
-  ['sharĝo','名','负担。','源自世界语「ŝarĝo」。'],
+  ['sharjo','名','负担。','源自世界语「ŝarĝo」。'],
   ['depresio','名','抑郁。','源自拉丁语「depressio」。'],
   ['nihilismo','名','虚无主义。','源自拉丁语「nihil」。'],
   ['fortika','形','结实的。','源自拉丁语「fortis」。'],
@@ -93,7 +100,7 @@ const NEW = [
   ['semestro','名','学期。','源自拉丁语「semestris」。'],
   ['reprezento','名','代表。','源自拉丁语「repraesentare」。'],
   ['atenta','形','细心的。','源自拉丁语「attentus」。'],
-  ['nostalĝia','名','怀念，怀旧。','源自希腊语「nostalgia」。'],
+  ['nostaljia','名','怀念，怀旧。','源自希腊语「nostalgia」。'],
   ['embarasa','形','尴尬的。','源自法语「embarras」。'],
   ['rumoro','名','谣言。','源自拉丁语「rumor」。'],
   ['klaĉo','名','闲话，流言。','源自世界语「klaĉo」。'],
@@ -111,7 +118,7 @@ const NEW = [
   ['hektaro','名','公顷。','源自法语「hectare」。'],
   ['mensa','名','食堂。','源自拉丁语「mensa」。'],
   ['oble','名','倍。','源自世界语「oble」。'],
-  ['preteraĝo','名','往事。','「preter」+「-aĝo」。'],
+  ['preterajo','名','往事。','「preter」+「-aĝo」。'],
   ['introverta','形','内向的。','源自拉丁语「introvertere」。'],
   ['timida','形','害羞的。','源自拉丁语「timidus」。'],
   ['façila','形','容易的。','源自拉丁语「facilis」。'],
@@ -138,7 +145,7 @@ for(const [w, pos, meaning, ety] of NEW){
   words.add(w); added++;
 }
 // 排序
-function normKey(s){ return s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/^[-]/,'').replace(/ç/g,'c').replace(/ĝ/g,'g').replace(/ĉ/g,'c').replace(/ʌ/g,'{').replace(/ø/g,'o').replace(/æ/g,'a').replace(/å/g,'a').replace(/ã/g,'a').replace(/ǽ/g,'a'); }
+function normKey(s){ return s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/^[-]/,'').replace(/ç/g,'c').replace(/ĉ/g,'c').replace(/ʌ/g,'{').replace(/ø/g,'o').replace(/æ/g,'a').replace(/å/g,'a').replace(/ã/g,'a').replace(/ǽ/g,'a'); }
 lines.sort((a,b)=>{ const x=normKey(a.split('|')[0]), y=normKey(b.split('|')[0]); return x<y?-1:x>y?1:0; });
 html = html.slice(0, rs) + lines.join('\n') + html.slice(re);
 fs.writeFileSync(htmlPath, html, 'utf8');

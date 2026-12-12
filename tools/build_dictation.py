@@ -37,7 +37,7 @@ def norm_key(s: str) -> str:
     """归并排序/分节键：与 tools/gen_ipa.js 的 normKey 保持一致"""
     s = "".join(c for c in unicodedata.normalize("NFD", s.lower())
                 if unicodedata.category(c) != "Mn")
-    for a, b in (("ç", "c"), ("ĝ", "g"), ("ĉ", "c"), ("ʌ", "{"), ("ø", "o"),
+    for a, b in (("ç", "c"), ("ĉ", "c"), ("ʌ", "{"), ("ø", "o"),
                  ("æ", "a"), ("å", "a"), ("ã", "a"), ("ǽ", "a")):
         s = s.replace(a, b)
     return s.lstrip("-")
@@ -199,7 +199,7 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
 <script>
 'use strict';
 const RAW = `__RAW__`;
-const KEYS = ['í','á','é','ó','ú','ǽ','æ','ø','å','ŭ','ã','ç','ĉ','ĝ','à','ò','ë','ö','ü'];
+const KEYS = ['í','á','é','ó','ú','ǽ','æ','ø','å','ŭ','ã','ç','ĉ','à','ò','ë','ö','ü'];
 const STORE = 'ueguden_dictation_wrong_v1';
 
 const items = RAW.split('\n').filter(function(l){return l.indexOf('|')>0;}).map(function(l){
@@ -210,7 +210,7 @@ const items = RAW.split('\n').filter(function(l){return l.indexOf('|')>0;}).map(
 function norm(s){ return s.normalize('NFC').trim().replace(/\s+/g,' ').toLowerCase(); }
 function bare(s){ return norm(s).normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[̀-ͯ]/g,''); }
 function groupOf(w){
-  let k = bare(w).replace(/ç/g,'c').replace(/ĝ/g,'g').replace(/ĉ/g,'c').replace(/ø/g,'o').replace(/æ/g,'a').replace(/å/g,'a').replace(/ʌ/g,'{').replace(/^-+/,'');
+  let k = bare(w).replace(/ç/g,'c').replace(/ĉ/g,'c').replace(/ø/g,'o').replace(/æ/g,'a').replace(/å/g,'a').replace(/ʌ/g,'{').replace(/^-+/,'');
   const c = (k[0]||'·').toUpperCase();
   return /[A-Z]/.test(c) ? c : '词缀与符号';
 }
@@ -449,7 +449,7 @@ def build_docx(data: dict, argv: list[str]) -> None:
         "用法：卷面只给汉语释义与词类，请在「默写」栏手写维古登语词形；"
         "答案按同一序号排在卷末，核对时逐行对照即可。")
     doc.add_paragraph(
-        "范围：%s ｜ 提示列：%s ｜ 词形须带正字法要求的变音符号（í á é ó ú ǽ æ ø å ŭ ã ç ĉ ĝ à ò），"
+        "范围：%s ｜ 提示列：%s ｜ 词形须带正字法要求的变音符号（í á é ó ú ǽ æ ø å ŭ ã ç ĉ à ò），"
         "默写时符号写错也算错。"
         % ("全部条目" if not (letters or poss or limit) else
            " ".join(filter(None, ["字母 " + " ".join(letters) if letters else "",

@@ -1,14 +1,14 @@
 ---
 title: 酒神颂 — 诗歌体应用实例
 source: 酒神颂 - 诗歌体应用实例.docx
-converted: 2026-11-08
+converted: 2026-12-12
 ---
 
 # 第 1 行
 
 译文：Bakus foropæt kant docént vidçéom — kreder, postéri!
 
-IPA：/ˈba.kus ˈfor.ro.pæt kant doˈsent vidˈse.om — kred posˈte.ri/
+IPA：/ˈba.kus ˈfor.ro.pæt kant daliˈsent vidˈse.om — kred posˈte.ri/
 
 翻译：我在远方的岩石上看见巴克斯教导歌谣——后人们，请相信吧！
 
@@ -22,7 +22,7 @@ IPA：/nimf ˈler.nont æ akra auris kaˈpri.ped ˈsa.tir/
 
 第 3 行
 
-译文：Éuhoé! nova timo méns trepĝél, plén Bakus toraks turbid lætĝél: éuhoé!
+译文：Éuhoé! nova timo méns trepjél, plén Bakus toraks turbid lætjél: éuhoé!
 
 IPA：/e.u.hoˈe! nova ˈme.tu ˈmens trepˈd͡ʒel plen ˈba.kus ˈpek.tor ˈtur.bid lætˈd͡ʒel: e.u.hoˈe!/
 
@@ -46,7 +46,7 @@ IPA：/fas ˈi.ʃon perˈvi.sak ˈti.jad ˈvin.lak font æ uˈber riv kanˈtar �
 
 第 6 行
 
-译文：fas æ féla konjuĝ adit stél honor, æ tékt Pénthéi disiéct non lén ruin,
+译文：fas æ féla konjuj adit stél honor, æ tékt Pénthéi disiéct non lén ruin,
 
 IPA：/fas æ ˈbe.at ˈkon.jud͡ʒ ˈad.dit stel ˈho.nor æ tekt ˈpen.tei diˈsi.ekt non len ˈru.in/
 
@@ -54,7 +54,7 @@ IPA：/fas æ ˈbe.at ˈkon.jud͡ʒ ˈad.dit stel ˈho.nor æ tekt ˈpen.tei di�
 
 第 7 行
 
-译文：Thrac æ Lycurĝ éxit.
+译文：Thrac æ Lycurj éxit.
 
 IPA：/trak æ liˈkurd͡ʒ ˈek.sit/
 
@@ -70,7 +70,7 @@ IPA：/ˈdoh.mo ˈflek.der amɱ ˈdoh.mo ˈbar.bar mar/
 
 第 9 行
 
-译文：dohmo separ juĝ uvid, nod serpenti çoercder
+译文：dohmo separ juj uvid, nod serpenti çoercder
 
 IPA：/ˈdoh.mo ˈse.par jud͡ʒ ˈu.vid nod viˈpe.rin ˈsœrk.der/
 
@@ -86,9 +86,9 @@ IPA：/bisˈto.nid srin sin dolus/
 
 第 11 行
 
-译文：dohmo, kiam parént régn trans ardu, çoept Giĝant palar impét
+译文：dohmo, daia parént régn trans ardu, çoept Gijant palar impét
 
-IPA：/ˈdoh.mo ˈki.am paˈrent regn per ˈar.du sœpt giˈd͡ʒant palar imˈpet/
+IPA：/ˈdoh.mo ˈki.am paˈrent regn per ˈar.tvá sœpt giˈd͡ʒant palar imˈpet/
 
 翻译：你，当（巨人）罗伊托斯凭借狂暴冲击，穿越陡峭的王国，开始（攻击）巨人族时，
 
@@ -118,7 +118,7 @@ IPA：/æ ˈpa.tri red͡ʒ forpren niˈtent juˈven ˈde.kor form/
 
 第 15 行
 
-译文：æ çit léon mors, puĝn, æ hostil proél.
+译文：æ çit léon mors, pujn, æ hostil proél.
 
 IPA：/æ sit ˈle.on mors pud͡ʒn æ ˈhos.til ˈpro.el/
 

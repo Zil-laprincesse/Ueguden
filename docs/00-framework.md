@@ -1,7 +1,7 @@
 ---
 title: 维古登语语言框架
 source: 框架.docx
-converted: 2026-12-05
+converted: 2026-12-12
 note: 总论文档：语言定位、整体架构、各部分索引
 ---
 
@@ -11,9 +11,9 @@ note: 总论文档：语言定位、整体架构、各部分索引
 
 字母表：
 
-A a /a/ B b /b/ C c /k/ D d /d/ E e /ə/ F f /f/ G g /d͡ʒ/ /g/ H h /h/ I i /i/
+A a /a/ B b /b/ C c /k/ D d /d/ E e /ə/ F f /f/ G g /ɡ/ H h /h/ I i /i/
 
-J j /d͡ʒ/ K k /kʰ/ L l /l/ /i/ M m /m/ N n /n/ O o /o/ P p /p/ Q q /ku/ R r /ʁ/ /ɹ/ /r/
+J j /d͡ʒ/ K k /kʰ/ L l /l/ /l̩/ M m /m/ N n /n/ O o /o/ P p /p/ Q q /ku/ R r /ʁ/ /ɹ/ /r/
 
 S s /s/ T t /tʰ/ U u /u/ V v /v/ W w /w/ X x /ks/ Y y /j/ Z z/z/
 
@@ -25,7 +25,7 @@ S s /s/ T t /tʰ/ U u /u/ V v /v/ W w /w/ X x /ks/ Y y /j/ Z z/z/
 
 发音：
 
-er /ɜ/ ér /ɜː/ 音节首g-/g/ ，其他位置-ĝ-/d͡ʒ/
+er /ɜ/ ér /ɜː/ g 在所有位置读 /ɡ/；/d͡ʒ/ 一律写作 j
 
 ç /s/（任何位置）；c /k/（不送气）与 k /kʰ/（送气）成对立；ĉ /tʃ/；ph /f/；dr /dr/；mn /mn/；bh /bʰ/、dh /dʰ/、nh /ɲ/（仅借词）
 
@@ -165,7 +165,7 @@ sh /ʃ/ shch /ʃːʲ/ oe /oə/
 | 语气 | 词缀 | 发音 | 说明 |
 | --- | --- | --- | --- |
 | 陈述语气 | （无） |   |   |
-| 疑问语气 | -nya | /nja/ |   |
+| 疑问语气 | -ia | /i.ja/ |   |
 | 祈使语气 | -ta | /tʰa/ |   |
 | 条件语气 | -se | /se/ |   |
 | 虚拟语气 | -re | /rə/ |   |
@@ -184,7 +184,7 @@ sh /ʃ/ shch /ʃːʲ/ oe /oə/
 
 | 情态 | 词缀 | 发音 | 说明 |
 | --- | --- | --- | --- |
-| 能够 | -lai | /laɪ/ |   |
+| 能够 | -lai | /ɪ/ |   |
 | 应该 | -vai | /vaɪ/ |   |
 | 想要 | -sai | /saɪ/ |   |
 
@@ -238,8 +238,8 @@ sh /ʃ/ shch /ʃːʲ/ oe /oə/
 
 | 前缀 | 含义 | 示例 | 含义 |
 | --- | --- | --- | --- |
-| mal- | 否定、相反 | granda（大的）→ malgranda | 小的 |
-| re- | 再次 | daph（读）→ redaph | 重读 |
+| va- | 否定、相反 | granda（大的）→ malgranda | 小的 |
+| iter- | 再次 | daph（读）→ redaph | 重读 |
 | inter- | 相互 | shchŭ（行动）→ intershchŭ | 互动 |
 | over- | 过度 | lim（吃）→ overlim | 吃得过多 |
 

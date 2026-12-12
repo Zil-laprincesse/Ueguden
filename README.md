@@ -8,7 +8,7 @@ title: 维古登语（Ueguden）
 > 本仓库是它的**规范、词典、语料与工具**的唯一权威集合。
 
 ![License: CC BY-SA 4.0](https://img.shields.io/badge/License-CC%20BY--SA%204.0-lightgrey.svg)
-![Dictionary](https://img.shields.io/badge/dictionary-4364%20entries-blue.svg)
+![Dictionary](https://img.shields.io/badge/dictionary-4344%20entries-blue.svg)
 ![Docs](https://img.shields.io/badge/specs-16%20documents-green.svg)
 
 ---
@@ -53,25 +53,25 @@ title: 维古登语（Ueguden）
 | --- | --- |
 | 类型 | 黏着语（agglutinative） |
 | 语序 | **SOV**（主语—宾语—谓语），动词居句末 |
-| 字母 | 26 个基本拉丁字母 + 8 个扩展字母（元音 `ã æ å ø ŭ`，辅音 `ç ĉ ĝ`） |
+| 字母 | 26 个基本拉丁字母 + 7 个扩展字母（元音 `ã æ å ø ŭ`，辅音 `ç ĉ`） |
 | 音系要点 | `c /k/` 与 `k /kʰ/` 送气对立；`r` 按位置三值（`/ʁ/`音节首、`/ɹ/`元音后、`/r/`辅音后）；尖音符标记长元音 |
 | 名词 | **6 格**（主 / 宾 / 与 / 工具 / 方位 / 属）× 单复数，复数标记 `-té` |
 | 动词 | 词缀链叠加：**体态 + 时态 + 语态 + 极性 + 人称 + 语气 + 情态** |
 | 形容词 | 有格与数的变化，须与所修饰名词一致 |
 | 体裁变体 | 常规体 ｜ **诗歌体（古 Ueguden）**：42 位变格（6 人称 × 7 格）+ 21 位变位（3 人称 × 7 格），含夺格 |
-| 词汇量 | 4364 条（词典第七版） |
+| 词汇量 | 4344 条（词典第七版） |
 
 ## 当前标准
 
 学习和引用本项目时，请以以下版本为准：
 
-- **词汇标准**：`dictionary/ueguden_dict.json`（词典第七版，**4364 条**，`DICT_REV = 7`）
+- **词汇标准**：`dictionary/ueguden_dict.json`（词典第七版，**4344 条**，`DICT_REV = 7`）
 - **语法标准**：[`docs/00-framework.md`](docs/00-framework.md)、[`docs/02-orthography.md`](docs/02-orthography.md)、[`docs/04-morphology.md`](docs/04-morphology.md)、[`docs/06-syntax.md`](docs/06-syntax.md)、[`docs/08-advanced-grammar.md`](docs/08-advanced-grammar.md)
 - **诗歌体标准**：[`docs/09-poetic-register.md`](docs/09-poetic-register.md) + [`docs/10-poetic-tables.md`](docs/10-poetic-tables.md)
 - **词典版本沿革**：初版 → 第二版 → 第三版 → 第四版（修订）→ 第五版（修订）→ 第六版 → **第七版**，旧版全部保留在 `dictionary/archive/`
 
 > ✅ **统计口径已统一**：历代文档头部沿用的「3963 词目」是第五版时期的旧统计。
-> 第六轮起源文档头部与全仓库一致采用当前词条数（**4364**），`tools/validate.py` 会持续校验此项。
+> 2026-12 语法功能词重整及正字法统一后，当前词库为 **4344** 条；`tools/validate.py` 会持续校验词条数声明。
 
 ## 参与贡献
 
@@ -94,11 +94,11 @@ title: 维古登语（Ueguden）
 This repository is the canonical collection of its grammar, dictionary, corpus and tooling.
 
 - **Type:** agglutinative · **Word order:** SOV
-- **Alphabet:** 26 Latin letters + 8 extended (`ã æ å ø ŭ ç ĉ ĝ`)
+- **Alphabet:** 26 Latin letters + 7 extended (`ã æ å ø ŭ ç ĉ`)
 - **Nouns:** 6 cases (nominative, accusative, dative, instrumental, locative, genitive) × singular/plural
 - **Verbs:** affix chain — aspect + tense + voice + polarity + person + mood + modal
 - **Registers:** standard, and a **poetic register (Old Ueguden)** with 42 declensions and 21 conjugations
-- **Lexicon:** 4364 entries (`DICT_REV = 7`)
+- **Lexicon:** 4344 entries (`DICT_REV = 7`)
 
 **Layout:** `docs/` specifications and tutorial · `dictionary/` lexicon (MD/CSV/JSON) ·
 `corpus/` poems, letters, novel · `study/` printable dictation workbook ·
