@@ -481,16 +481,16 @@ A：Daia lot daphtute, ya toki mlnk loton donar. （你读完之后，我把这�
 
 | 前缀 | 含义 | 示例 |
 | --- | --- | --- |
-| va- | 否定、相反 | bona（好）→ malbona（坏） |
-| iter- | 再次、回 | daph（读）→ redaph（重读） |
+| va- | 否定、相反 | bona（好）→ vabona（坏） |
+| iter- | 再次、回 | daph（读）→ iterdaph（重读） |
 | inter- | 相互 | shchŭ（行动）→ intershchŭ（互动） |
 | over- | 过度 | lim（吃）→ overlim（吃得过多） |
 | sen- | 无、否定 | senhalte（不停歇地） |
 | ho- | 此（强调） | nokt（夜）→ honokt（此夜） |
-| næ- | 不、非 | nefinitá（未完成的） |
-| retro- | 向后、回 | iterroventet（将回的） |
+| næ- | 不、非 | næfinitá（未完成的） |
+| retro- | 向后、回 | retroventet（将回的） |
 
-中缀 -ont-（将来分词）：iterroventet（将回的）。
+后缀 -tet（将来分词）：retroventet（将回的）。
 
 ◆ 前缀否定（va-/sen-/næ-）仅用于派生构词；句法否定一律用动词词缀 -nai。
 
@@ -532,7 +532,7 @@ Yaphøt félat estoma. （我们在一起很开心。）
 
 3. 用前缀 iter- 构成"重读"。
 
-▸ 答案：redaph。
+▸ 答案：iterdaph。
 
 ### 4. 形容词独立作名词："这个安静"怎么说？（shilénta 安静的）
 
@@ -836,7 +836,7 @@ Dræs revenonta, daia çola ráda. （当太阳升起时，我即将归来。）
 | 词 | 释义 | 词 | 释义 |
 | --- | --- | --- | --- |
 | bela | 美丽的 | bonitá | 好的 |
-| malbona | 坏的 | granda | 大的 |
+| vabona | 坏的 | granda | 大的 |
 | malgranda | 小的 | nova | 新的 |
 | malnova | 旧的 | hára | 高的 |
 | longa | 长的 | kurta | 短的 |

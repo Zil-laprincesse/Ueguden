@@ -1386,18 +1386,18 @@ zána /ˈzaː.na/ 表“零”，既可作数词也可作名词：
 
 | 前缀 | 发音 | 作用 | 示例 |
 | --- | --- | --- | --- |
-| va- | /mal/ | 否定、相反 | granda（大的）→ malgranda（小的） |
-| iter- | /ʁə/ | 再次、回 | daph（读）→ redaph（重读） |
+| va- | /mal/ | 否定、相反 | granda（大的）→ vagranda（小的） |
+| iter- | /ʁə/ | 再次、回 | daph（读）→ iterdaph（重读） |
 | inter- | /in.tər/ | 相互 | shchŭ（行动）→ intershchŭ（互动） |
 | over- | /o.vər/ | 过度 | lim（吃）→ overlim（吃得过多） |
 | sen- | /sən/ | 无、否定 | halte（停止）→ senhalte（不停歇地） |
 | ho- | /ho/ | 此（强调） | nokt（夜）→ honokt（此夜） |
-| næ- | /nə/ | 不、非 | finitá（完成的）→ nefinitá（未完成的） |
-| retro- | /ˈʁə.tʰro/ | 向后、回 | ven（来）→ iterroventet（将回的） |
+| næ- | /nə/ | 不、非 | finitá（完成的）→ næfinitá（未完成的） |
+| retro- | /ˈʁə.tʰro/ | 向后、回 | ven（来）→ retroventet（将回的） |
 
 ### 7.6 复合词
 
-中缀：-ant-（现在分词：正在……的）、-int-（过去分词：已经……的）、-ont-（将来分词：将要……的）。例：penter（画）→ penterget（正在画的）、penterçet（画完的）、pentertet（将要画的）；作副词时改用 -e：pentergeli（一边画着）。
+后缀：-get（现在分词：正在……的）、-çet（过去分词：已经……的）、-tet（将来分词：将要……的）。例：penter（画）→ penterget（正在画的）、penterçet（画完的）、pentertet（将要画的）；作副词时改用 -e：pentergeli（一边画着）。
 
 复合词由两个或以上词根直接拼合，语序为 修饰语 + 核心词。
 
