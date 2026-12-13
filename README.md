@@ -30,6 +30,7 @@ title: 维古登语（Ueguden）
 | 查一个词 | **在线词典** <https://zil-laprincesse.github.io/Ueguden/tools/dictionary.html> ｜ 离线版 [`tools/dictionary.html`](tools/dictionary.html) |
 | 默写单词 | **默写器** <https://zil-laprincesse.github.io/Ueguden/tools/dictation.html> ｜ 打印版 [`study/`](study/)（卷面 + 答案册） |
 | 从零学这门语言 | [`docs/12-tutorial.md`](docs/12-tutorial.md)（自学教程，含练习与答案） |
+| 系统自学（重编版） | [`textbook/`](textbook/)（《维古登语教程》32 页 Word/PDF，含课文选读与附录） |
 | 读完整规范 | [`docs/13-full-spec.md`](docs/13-full-spec.md)（规范总纲，109 张表） |
 | 看怎么发音 | [`docs/01-phonology.md`](docs/01-phonology.md) · [`docs/02-orthography.md`](docs/02-orthography.md) |
 | 学语法 | [`docs/04-morphology.md`](docs/04-morphology.md) → [`docs/06-syntax.md`](docs/06-syntax.md) → [`docs/08-advanced-grammar.md`](docs/08-advanced-grammar.md) |
@@ -44,6 +45,7 @@ title: 维古登语（Ueguden）
 | `dictionary/` | 主词库：Markdown / CSV / JSON 三种格式；`archive/` 存历代版本 |
 | `corpus/` | 语料库：诗歌 `poems/`、书信 `letters/`、小说 `novel/` |
 | `study/` | 学习材料：可打印默写卷（配 [`tools/build_dictation.py`](tools/build_dictation.py) 生成） |
+| `textbook/` | 教程重编版与样章：Word/PDF + 生成脚本（[`textbook/README.md`](textbook/README.md)） |
 | `tools/` | 在线词典、默写器、构词与音标脚本、校验器、转换器 |
 | `archive/` | 原始 `.docx` 与历史笔记（供 Release 附件与比对） |
 
