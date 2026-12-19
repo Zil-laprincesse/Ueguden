@@ -7,6 +7,7 @@
 from __future__ import annotations
 
 import csv
+from sense_review import concordance, review
 import io
 import json
 from pathlib import Path
@@ -20,6 +21,7 @@ def main() -> None:
     data = json.loads(JSON_PATH.read_text(encoding="utf-8"))
     entries = data["entries"]
     # 稳定引用 ID：以统一版基线第七版 n 为初始顺序一次发放；以后 n 可重排，uid 不变。
+    refs = concordance()
     for e in entries:
         e.setdefault("uid", f"U7-{e['n']:04d}")
         # 幂等清理旧试验留下的临时说明
@@ -93,7 +95,7 @@ def main() -> None:
             "source": "词典第七版基线词条（归档）；统一版人工审校底表",
             "review_status": "配价已由作者第二轮明示，其余字段待审定" if known else "待审定",
         }
-        e["senses"] = [sense]
+        review(e, sense, refs)
 
     data["standard"] = "ueguden-unified-v1"
     data["standard_version"] = "1.0.0-review.2"
@@ -112,7 +114,7 @@ def main() -> None:
         n = e["n"]
         flags = []
         val = ""
-        status = "结构通过；义项/配价/搭配待逐条复核"
+        status = e["senses"][0]["review_status"]
         if n in oe:
             flags.append("oe 读音例外")
         if 2102 <= n <= 2107:
@@ -125,15 +127,17 @@ def main() -> None:
             val = " / ".join(valency[n][0]) + "：" + valency[n][1]
             status = "配价有作者第二轮明示依据；其余人工审定项待复核"
             flags.append("valency 已按作者第二轮裁定写入")
-        if e["pos"] == "动词" and not val:
-            flags.append("动词配价未逐义项核定")
+        proposals = [s["case_government"] for s in e["senses"] if s.get("frame_source") == "编辑推定"]
         rows.append({
             "uid": e["uid"], "n": n, "word": e["word"], "pos": e["pos"],
             "ipa": e["ipa"], "valency": val, "status": status,
             "flags": "；".join(flags),
+            "editorial_frames": " / ".join(proposals),
+            "form_refs": " ".join(e["form_refs"]),
+            "unresolved": "；".join(s["sense_id"] + " " + ",".join(k for k,v in s.items() if v=="待审定") for s in e["senses"]),
         })
     with REVIEW_CSV.open("w", encoding="utf-8-sig", newline="") as fh:
-        w = csv.DictWriter(fh, fieldnames=["uid", "n", "word", "pos", "ipa", "valency", "status", "flags"])
+        w = csv.DictWriter(fh, fieldnames=list(rows[0]))
         w.writeheader()
         w.writerows(rows)
     print(f"已写 {len(entries)} 条统一版词典记录；审核清单 {len(rows)} 行")

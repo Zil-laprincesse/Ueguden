@@ -102,7 +102,7 @@ def check_dict(spec: dict) -> dict:
                        "syllabification", "stress_position", "etymology", "etym_evidence_grade",
                        "register", "example", "source", "review_status"}
     for e in es:
-        if not e.get("senses") or not senses_required <= set(e["senses"][0]):
+        if not e.get("senses") or any(not senses_required <= set(s) for s in e["senses"]):
             err(f"{e['word']} 缺作者第二轮规定的逐义项人工审定字段")
             break
     if data.get("lexicon_schema") != "ueguden-sense-v1":
@@ -122,7 +122,8 @@ def check_dict(spec: dict) -> dict:
     if f"entries: {len(es)}" not in md or "dict_rev: 7" not in md:
         err("ueguden_dict.md 元数据落后")
     # 派生网页：缓存号必须一致，行数完整
-    for name, rev in (("dictionary.html", 39), ("dictation.html", 39)):
+    for name, rev in (("dictionary.html", 40), ("dictation.html", 40)):
+        # Both offline views embed the same sense inventory.
         t = (ROOT / "tools" / name).read_text(encoding="utf-8")
         if f"DICT_REV = {rev}" not in t and f"DICT_REV={rev}" not in t:
             err(f"{name} 缓存号未写为 DICT_REV={rev}")

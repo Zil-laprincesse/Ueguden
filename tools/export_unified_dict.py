@@ -9,7 +9,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 JSON_PATH = ROOT / "dictionary" / "ueguden_dict.json"
-DICT_REV = 39
+DICT_REV = 40
 
 
 def esc(s: object) -> str:
@@ -70,10 +70,14 @@ th{position:sticky;top:0;background:#514635;color:#fff} tr:hover td{background:#
 <script>
 const DATA=__DATA__;
 const TOTAL=DATA.length;
+function notes(e){
+ const lines=e.senses.map(s=>[s.pos,s.gloss,s.frame_source,s.case_government,s.countability,s.collocation_restrictions,s.example].filter(x=>x&&x!=='待审定'&&x!=='不适用').map(esc).join(' · '));
+ return '<details><summary>义项与编辑推定</summary>'+lines.join('<br>')+'<br>同形语料行数 '+e.form_hits+'</details>';
+}
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 function render(){const q=document.getElementById('q').value.trim().toLowerCase();let rows=DATA.filter(e=>!q||[e.word,e.ipa,e.pos,e.gloss,e.etym,e.uid].join(' ').toLowerCase().includes(q));
 document.getElementById('count').textContent=`显示 ${rows.length} / ${TOTAL} 条`;
-document.getElementById('rows').innerHTML=rows.map(e=>`<tr><td>${e.n}</td><td>${esc(e.uid)}</td><td><b>${esc(e.word)}</b></td><td>${esc(e.ipa)}</td><td>${esc(e.pos)}</td><td>${esc(e.gloss)}</td><td>${esc(e.etym)}${e.pronunciation_exception?'<div class="muted">读音例外：'+esc(e.pronunciation_exception.note)+'</div>':''}${e.ipa_status?'<div class="muted">'+esc(e.ipa_status)+'</div>':''}</td></tr>`).join('');}
+document.getElementById('rows').innerHTML=rows.map(e=>`<tr><td>${e.n}</td><td>${esc(e.uid)}</td><td><b>${esc(e.word)}</b></td><td>${esc(e.ipa)}</td><td>${esc(e.pos)}</td><td>${esc(e.gloss)}${notes(e)}</td><td>${esc(e.etym)}${e.pronunciation_exception?'<div class="muted">读音例外：'+esc(e.pronunciation_exception.note)+'</div>':''}${e.ipa_status?'<div class="muted">'+esc(e.ipa_status)+'</div>':''}</td></tr>`).join('');}
 document.getElementById('q').addEventListener('input',render);render();
 </script></body></html>"""
     page = page.replace("__D_R__", str(data["dict_rev"])).replace("__REV__", str(DICT_REV)).replace("__VER__", data["standard_version"]).replace("__DATA__", payload)
