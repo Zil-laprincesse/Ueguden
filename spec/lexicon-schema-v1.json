@@ -1,0 +1,50 @@
+{
+  "schema_id": "ueguden-sense-v1",
+  "authority": "作者第二轮《词典人工证据不足的问题》",
+  "status": "正式字段标准；数据内容允许待审定",
+  "entry_fields_added_in_review_1": ["uid"],
+  "sense_required_fields": [
+    "sense_id", "sense_no", "pos", "gloss", "countability", "valency",
+    "case_government", "collocation_restrictions", "morphological_analysis",
+    "syllabification", "stress_position", "etymology", "etym_evidence_grade",
+    "register", "example", "source", "review_status"
+  ],
+  "display_fields_zh": [
+    "词形", "义项编号", "词类", "可数性", "配价", "格支配", "搭配限制",
+    "构词分析", "音节划分", "重音位置", "词源", "证据等级", "语体",
+    "例句", "出处", "审定状态"
+  ],
+  "pending_value": "待审定",
+  "evidence_grades": {
+    "A": "作者明确确认的造词来源",
+    "B": "有历史版本、造词记录或明确文献支持",
+    "C": "可由现有词根和构词规则合理分析；须明确标为推定",
+    "D": "仅根据拼写、音形相似推测；须明确标为推定",
+    "U": "来源不明"
+  },
+  "stress_evidence_priority": [
+    "作者明确确认的特殊读音",
+    "固定重音词缀的规则",
+    "已确认保留源语重音的借词",
+    "常规音节重量与重音规则",
+    "自动生成的待审读音"
+  ],
+  "valency_reviewed": {
+    "dormir": {"gloss": "睡觉", "valency": "一价", "structure": "主格＋动词"},
+    "vid": {"gloss": "看见", "valency": "二价", "structure": "主格＋宾格＋动词"},
+    "daph": {"gloss": "阅读", "valency": "二价", "structure": "主格＋宾格＋动词", "note": "上下文明确时可省受事，词典保留受事角色"},
+    "ven": {"gloss": "来", "valency": "一价，可附目标", "structure": "主格＋可选与格＋动词"},
+    "sci": {"gloss": "知道", "valency": "二价", "structure": "主格＋宾格或命题从句＋动词"},
+    "est": {"gloss": "是、存在", "valency": "按义项分别规定", "structure": "系词结构或存在结构", "note": "义项拆分待人工审定"}
+  },
+  "countability_values_allowed": ["待审定", "可数", "不可数", "集合", "度量单位", "不适用"],
+  "review_status_allowed": ["待审定", "部分审定", "已审定", "有争议"],
+  "collocation_minimum": [
+    "可搭配的词类与语义类别",
+    "必需格、可选格及介词支配关系",
+    "常用搭配和固定表达",
+    "字面义、引申义及文学用法",
+    "至少一个完整例句和必要的反例",
+    "语料出处或作者审定记录"
+  ]
+}

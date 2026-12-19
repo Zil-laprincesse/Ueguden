@@ -20,11 +20,11 @@ Toki mondæt, multat afertémé, ve yaph dezirpovnai — scio, tempus, varotém�
 
 在这个世界上，很多东西，是我们无法觊觎的，知识，时间，物品，很多很多，亦很杂乱，古今有多少的人，因为过分地期盼某个东西，反而得不偿失，既而转为对这个世界的忧恨与抱怨，越积越多，越积越多，最后，失去的，是时间，是金钱，是生命。
 
-Europaíoæt, éno varma mitinkohaloæt, tokinmé nuper novam órdagàlo konstruçe.
+Europaíoæt, éno varma mitinkohaloæt, tokintémé nuper novam órdagàlo konstruçe.
 
 在欧洲的某个地方，一处热闹的会场中，人们刚刚建立起了一个新的秩序。
 
-Guanfeng mitinkohaloæt pashçe. Tokalia ĉefat tokinténó éno «Judiçiastró»okazioló, ve nuper okazçe, mon tre superam parolrajtogàlo havçe. fira korpogardistoŭt, mon ekscitim æ tokinténó varmam diskutogàlo boatnçe. Daia mon atentli boatnçe, inter monph estçe angla lingovo — kanonika «rejina akcenta», rusa lingovo — samat fortat «tuktuk»a tono tokalia slava natioøt; æ æ ĉini lingovo, ve Guanfengøt; japonika, germana — toki loko serto lingovofornako estçe.
+Guanfeng mitinkohaloæt pashçe. Tokalia ĉefat tokinténó éno «Judiçiastró»okazioló, ve nuper okazçe, mon tre superam parolrajtogàlo havçe. fira korpogardistotéŭt, mon ekscitim æ tokinténó varmam diskutogàlo boatnçe. Daia mon atentli boatnçe, inter monph estçe angla lingovo — kanonika «rejina akcenta», rusa lingovo — samat fortat «tuktuk»a tono tokalia slava natioøt; æ æ ĉini lingovo, ve Guanfengøt; japonika, germana — toki loko serto lingovofornako estçe.
 
 关沨踱步走进会场中，作为前不久“审判者”事件的主要人物之一，他有着至高的发言权。在四名保镖的护送中，他听到了人们激动又热烈的议论声，仔细一听，这之中有讲英语的，是经典的“女王口音”，有讲俄语的，带着和斯拉夫民族一样，有力的突咕突咕的音调；也有讲中文的，关沨熟悉它；日语，德语，这里简直就是一个语言熔炉。
 
@@ -36,7 +36,7 @@ Guanfeng éno møli anteam lokogàlo trovçe æ sidçe — ibie mon homogàlo sk
 
 “你觉得这个新生的政体是否足以给世界带来安稳与和平？”新西兰人说。
 
-«Se sóli politika flankoøt — ya pensge, ve toki iam sufiĉge. Ĉefa punto tempus est; se tokinmé tempusa anguloøt analisge, ya timge, ve ya æ sertgenai.» — Amerikano respondçe.
+«Se sóli politika flankoøt — ya pensge, ve toki iam sufiĉge. Ĉefa punto tempus est; se tokintémé tempusa anguloøt analisge, ya timge, ve ya æ sertgenai.» — Amerikano respondçe.
 
 “如果单纯地从政治方面的话，我想这个已经足够了，重点是时间，要从时间的角度分析的话，我恐怕我也拿不准。”美国人回答。
 
@@ -60,7 +60,7 @@ Guanfeng éno møli anteam lokogàlo trovçe æ sidçe — ibie mon homogàlo sk
 
 “您真是一个会比喻的好手。”新西兰人笑了笑，说，“不管怎样，这些都发生在了那取之不尽的未来，先看现在吧，至少观摩一下它诞生的时刻。”
 
-Tvá parlar ĉesçe, abo monph tre interkonsentçe. Guanfeng remarkçe, ve tutat halo, daia plenat horo proksimçede, nifa post nifa trankuilençe. Omni tokin shiléntli ífagàlo atendçe. toki momentoæt, tokinmé sóli éno momentogàlo atendpovçe. Halo, tokalia trankuili varma óla kaserolæt, estçe — sóli éno guta akvo, æ vay statim bolte.
+Tvá parlar ĉesçe, abo monph tre interkonsentçe. Guanfeng remarkçe, ve tutat halo, daia plenat horo proksimçede, nifa post nifa trankuilençe. Omni tokin shiléntli ífagàlo atendçe. toki momentoæt, tokintémé sóli éno momentogàlo atendpovçe. Halo, tokalia trankuili varma óla kaserolæt, estçe — sóli éno guta akvo, æ vay statim bolte.
 
 两人不再交谈了，纵使再投机。关沨注意到整个会场也随着整点的接近而渐渐平静下来。人们都安静地等待着什么。这时，人们只能等待着某个时刻。会场内部就像一锅平静的热油，只需一滴水，就可以立马沸腾起来。
 
@@ -180,7 +180,7 @@ Dali, konatat gala post monph aperçe. «Kialo tre simpliça est.» Omni kapogà
 
 “索伦森？”“哦，她是我之前见到的，很厉害。”
 
-Dali, tokinmé shiléntençe.
+Dali, tokintémé shiléntençe.
 
 之后，人们沉默了下去。
 
@@ -200,7 +200,7 @@ Chenwei iter toki vian vençe.
 
 陈维又一次来到了这条街上。
 
-Toki via tre larja est; ofte næ multat autotémé pasge. Itpafæt duplage flavge linioæt, autotémé plenli starçe — tokinmé vaygàlo parklok nomirelai. Sær nuper stadionoæt konserto okazçe, toki voyo fermrwçe, dali des møli næra tokin estçe.
+Toki via tre larja est; ofte næ multat autotémé pasge. Itpafæt duplage flavge linioæt, autotémé plenli starçe — tokintémé vaygàlo parklok nomirelai. Sær nuper stadionoæt konserto okazçe, toki voyo fermrwçe, dali des møli næra tokin estçe.
 
 这条街很宽，平时没有多少车经过。中间的双黄线上停满了车，说是一条停车场也不为过。因为最近体育场开演唱会，这条道路被封控了，就更没有什么人了。
 
@@ -354,11 +354,11 @@ Autumnusló vent fremçe; omnifer shiléntenmisçe.
 
 秋风萧瑟，万物始寂。
 
-Tempesta gradatim nahatençe, dai gradatim kurtençe; noktló shanti dienló pleymultam partogàlo okuperçe. Noktæt, tokinmé pleymultli dæs dormtutçe; ké dormoæt estçe. Stelfulgo çélagàlo plenjiçe, meslum pura estçe, autumnusló vent vizajogàlo karesçe. Foliomé pleymultli orkolorençe, æ drevra gradatim verdençe; vent dæ blovphaçe, foliomé lento flugçe æ turnçede.
+Tempesta gradatim nahatençe, dai gradatim kurtençe; noktló shanti dienló pleymultam partogàlo okuperçe. Noktæt, tokintémé pleymultli dæs dormtutçe; ké dormoæt estçe. Stelfulgo çélagàlo plenjiçe, meslum pura estçe, autumnusló vent vizajogàlo karesçe. Foliotémé pleymultli orkolorençe, æ drevra gradatim verdençe; vent dæ blovphaçe, foliotémé lento flugçe æ turnçede.
 
 天气逐渐转凉，白昼逐渐变短，夜的宁静占据了一天中的大部分时间。夜晚，人们大都睡着了，整个世界在沉睡之中，星光漫天，月光皎洁，秋风拂面。树叶大都变得金黄，而下端渐绿，风一吹，漫漫悠悠，飘飘荡荡。
 
-Zhouyiling toki atmosferagàlo shatçe. Swaksekæt, tokinmé kurtam momentgàlo sina reblirçelai.
+Zhouyiling toki atmosferagàlo shatçe. Swaksekæt, tokintémé kurtam momentgàlo sina reblirçelai.
 
 周逸灵喜欢这个意境。在深夜，可以暂时做回自己的短暂片刻。
 
@@ -366,7 +366,7 @@ El noktæt panón shatçe.
 
 她喜欢在夜间写作。
 
-Zhouyiling de barnatempus nifa aferogòle panón shatçe, dali elvagàlo monter. El pensçe ve elló penso, ixøt æ lonkøt, panónangàlo teksrwçe — interesat prozedo estçe. Panónan dali de elvulmé patosgàlo daphrwçe — æ interesat prozedo estçe. Xiaoling møli betpédat vo samætermé estçe, æ toki aferogòle paçientli panónçelai. Skolaæt, elló toki pensomé sempre junat «tréminut bét»gàlo vidrwçe; sempre elvulmé klasanomé antejujoøt pensçe ve el tvátré paginagòle panónçe, dali panónnaite. Abo el neniam tokali fariçe — æ neniam tokali farite.
+Zhouyiling de barnatempus nifa aferogòle panón shatçe, dali elvagàlo monter. El pensçe ve elló penso, ixøt æ lonkøt, panónangàlo teksrwçe — interesat prozedo estçe. Panónan dali de elvulmé patosgàlo daphrwçe — æ interesat prozedo estçe. Xiaoling møli betpédat vo samætertémé estçe, æ toki aferogòle paçientli panónçelai. Skolaæt, elló toki pensotémé sempre junat «tréminut bét»gàlo vidrwçe; sempre elvulmé klasanomé antejujoøt pensçe ve el tvátré paginatégòle panónçe, dali panónnaite. Abo el neniam tokali fariçe — æ neniam tokali farite.
 
 周逸灵她从小就喜欢写一些东西，然后拿给别人看。她认为她的思想经过笔与纸被编码成文字，是个有趣的过程。然后文字再由别人解码成情感，这个过程也很有趣。小灵她也比同龄人更稳重些，能耐下性子去写这些东西。在上学的时候，她的这些想法总是被人们视为年轻的“三分钟热度”，总是被别的同学以偏见偏颇地认为“写个两三页就不会再写了”，但她从未这样过。——也永远不会这样。
 
@@ -378,11 +378,11 @@ Xiaoling elló sinkló lokogàlo havçe; el toki lokogàlo «Édēn» númeriçe
 
 小灵她有一个自己心灵上的归所，她把那里叫作“伊甸园”。
 
-Donghao iam æ elgàlo dér «Édēn» dæ demandtutçe. Zhouyilingló prikriboøt, ibie sempre matin estçe — ovaæit matin. Çéla tre hárat estçe, -dai éno nubo estçenai. Luft nifa nahatat estçe: grano, lŭå, verdat herbo, hárat birĉo. Oép mikrat æ kurvat herbokraunaæt tremçe æ brilçe, stelflamoló brilgàlo donçe. Apud herbtropa, lastajmé kelkajmé ferimé kikumé fyǽliló jupogàlo pendiphaçe, atendtaçe ve çola monphgàlo varmijiçe. Toki iomnahatat, çintat, shayne ovaæit rompibelat aeroæt — gála kolorplenat foliomé, gála oép æ spiderretoøt arjentat váynrwçe herbo, gála someræt neniam estçe tre blavat rukei — omni tokali bela, grata, ornama æ gojiga estçe. Toki tre belge natura scenæt, éno malgrandat izba síraçe; izba plenli slava nasioló litat stilogàlo havçe, abo komakaesgàlo perdiçenai, æ gradatim nifa elegansesgàlo monterarçe.
+Donghao iam æ elgàlo dér «Édēn» dæ demandtutçe. Zhouyilingló prikriboøt, ibie sempre matin estçe — ovaæit matin. Çéla tre hárat estçe, -dai éno nubo estçenai. Luft nifa nahatat estçe: grano, lŭå, verdat herbo, hárat birĉo. Oép mikrat æ kurvat herbokraunaæt tremçe æ brilçe, stelflamoló brilgàlo donçe. Apud herbtropa, lastajmé kelkajmé ferimé kikutémé fyǽliló jupogàlo pendiphaçe, atendtaçe ve çola monphgàlo varmijiçe. Toki iomnahatat, çintat, shayne ovaæit rompibelat aeroæt — gála kolorplenat foliotémé, gála oép æ spiderretoøt arjentat váynrwçe herbo, gála someræt neniam estçe tre blavat rukei — omni tokali bela, grata, ornama æ gojiga estçe. Toki tre belge natura scenæt, éno malgrandat izba síraçe; izba plenli slava nasioló litat stilogàlo havçe, abo komakaesgàlo perdiçenai, æ gradatim nifa elegansesgàlo monterarçe.
 
 冬灏曾经也问过她有关“伊甸园”的事。据周逸灵描述，那里永远是个早晨，玻璃般的早晨。天空高高的，没有一丝云彩。空气有些许凉，禾木、灌木、青草、高大的白桦树。露珠在纤细的低着头的草梢上抖动着，闪烁着，发出星火般的光辉。草径旁最后几朵小野菊，耷拉着它们花瓣做的裙儿，等着阳光把它们晒暖。在这微冷的、纯净的、仿佛是玻璃般易碎一样的空气中，不论是五色缤纷的树叶，亦或是被露水和蜘蛛网染成了银色的草，或是夏天从来没有过的极蓝的小河，都是那样的美丽、漂亮，华丽，令人快活。在这些极美的自然景致中，坐落着一间小木屋，木屋上下都透着斯拉夫民族粗犷的风格，但又不失精致，一定程度上还透露着些许的文雅。
 
-Kiogàlo Xiaoling tŭçe — naturali, toka izba estçe. Elló paroloøt, el ofte ibie dæs andarshŭçe, enta elló kreadogàlo komodat mediogàlo donçe; ibie el serto shiléntençelai, lento pensçe ve el fariçesai, æ pensçe ve el dali panónvaiçe, æ pensçe ve el serto bezonçe. Elló «Édēn»dependo, sær toki, nifa post nifa aujerçe; præsertim post toki feriogàlo, el íma omni dien fém horagòle vayæt kostarçe.
+Kiogàlo Xiaoling tŭçe — naturali, toka izba estçe. Elló paroloøt, el ofte ibie dæs andarshŭçe, enta elló kreadogàlo komodat mediogàlo donçe; ibie el serto shiléntençelai, lento pensçe ve el fariçesai, æ pensçe ve el dali panónvaiçe, æ pensçe ve el serto bezonçe. Elló «Édēn»dependo, sær toki, nifa post nifa aujerçe; præsertim post toki feriogàlo, el íma omni dien fém horatégòle vayæt kostarçe.
 
 而小灵所说的，自然也就是那间小屋了。据她所说，她经常去那里，为自己的创作提供一个安逸的环境，在那里她才能真正静下来，慢慢去想自己想做的，去想下一步应该写点什么，去想真正需要什么。她对“伊甸园”的依赖因为这些而不断增加，尤其在那次假期之后，她几乎每天都要花五个小时在里面。
 
@@ -428,23 +428,23 @@ Omni forjetta, tokin æ animalo diferenc havçenai. Shafotémé sóli blinde dus
 
 抛去一切不谈，人和动物没有区别。羊群只是盲目地跟着头羊，盲目地相信头羊，而不管头羊领的路是否正确，它们只是闭上眼跟着.
 
-De toki puntæt, æ tokinmé sama estçe.
+De toki puntæt, æ tokintémé sama estçe.
 
 从这一点来看，人也一样。
 
-Tokinténó kordomé de çola, ve vay brulçe, vata vatrankuiles kokuerçe; æ toki malshantat kordomé omni toki grandat banieæt konfluçe. Inter monph, kelkat journalistotémé, mediatémé, æ politikistotémé, æ kelkat ociosat habitantomé estçe.
+Tokinténó kordomé de çola, ve vay brulçe, vata vatrankuiles kokuerçe; æ toki malshantat kordomé omni toki grandat banieæt konfluçe. Inter monph, kelkat journalistotémé, mediatémé, æ politikistotémé, æ kelkat ociosat habitantotémé estçe.
 
 人们的心被烈日烤得焦躁，而这些急躁的心全都汇聚在了这栋大楼前。他们其中有的是记者，是媒体，也有政客，和一些无所事事的居民。
 
-Toki grandge banieæt, origine konatat abzeiken — monda egli, de norda poluso vidrwçe, muroæt, ve vay falte æ danjere suspendçe — iam longe forprenrwçe; anstatu vay abzeiken, ve tokinmé vaygàlo noskçenai, vençe. Æ nun tokinmé ibie kunvenge, plejparte toki loko relatioøt havçe. Sub çola, ve vay brulçe, omninó vizajoæt nifa kolero estçe. Éno reprezentanto inter monph, tokalia journalisto divestrwçe — næ hárat, nigrat mallarjat pantalonoøt, ve monph monló tvá krurogòle exakte tokalia tvá limglarotémé shajnijçe, piedoøt, ve monph dismetçe, starçe. Super supra korpo, skoteinbluat mallonga maniko; omni korpoæt næ multa karno estçe. Toki reprezentanto tre memfida shajnçe, shayne mon omni homaroló kátjigàlo portse, vençe «krimenæt demand»; monló brustaló titulus, daia mon tokon æ rén quasençe, trolavoçede.
+Toki grandge banieæt, origine konatat abzeiken — monda egli, de norda poluso vidrwçe, muroæt, ve vay falte æ danjere suspendçe — iam longe forprenrwçe; anstatu vay abzeiken, ve tokintémé vaygàlo noskçenai, vençe. Æ nun tokintémé ibie kunvenge, plejparte toki loko relatioøt havçe. Sub çola, ve vay brulçe, omninó vizajoæt nifa kolero estçe. Éno reprezentanto inter monph, tokalia journalisto divestrwçe — næ hárat, nigrat mallarjat pantalonoøt, ve monph monló tvá krurotégòle exakte tokalia tvá limglarotémé shajnijçe, piedoøt, ve monph dismetçe, starçe. Super supra korpo, skoteinbluat mallonga maniko; omni korpoæt næ multa karno estçe. Toki reprezentanto tre memfida shajnçe, shayne mon omni homaroló kátjigàlo portse, vençe «krimenæt demand»; monló brustaló titulus, daia mon tokon æ rén quasençe, trolavoçede.
 
 这栋大楼中，原本人们熟悉的、危悬于一面将倾之墙上，那个从北极俯视的地球平面图徽标，早已被拆除，取而代之的是一个人们不认识的徽标。而如今人们聚集于此，也多半是与这个地方有关。在骄阳的助长下，每个人的脸上似乎都带有几分怒意。他们其中的一个代表，穿着打扮像一个记者，他不高，黑色束脚裤，把两腿修得活像两根筷子，叉开支着身体。上身一件深蓝色短袖，浑身上下没有多少肉。这个代表神气十足，仿佛肩负着整个人类的使命，前来“兴师问罪”，他胸前挂着的名牌随着他的东奔西走晃动着。
 
-Post kelkat horatémé, haloæt nifa post nifa tumulta blirçe; kelkat membromé, ve monph iam mitinkoæt estçe, elirçe; tokinmé sciçe ve mitinko finçede. Toki reprezentantoló vido sempre éno homogàlo goalçe; omninó ǽralotémé æ toki reprezentantogàlo, serĉçe, sekvçe.
+Post kelkat horatémé, haloæt nifa post nifa tumulta blirçe; kelkat membromé, ve monph iam mitinkoæt estçe, elirçe; tokintémé sciçe ve mitinko finçede. Toki reprezentantoló vido sempre éno homogàlo goalçe; omninó ǽralotémé æ toki reprezentantogàlo, serĉçe, sekvçe.
 
 过了几个时辰，会场内逐渐喧闹了起来，几个与会的成员走了出来，人们知道，会议结束了。那代表的目光始终盯着一个人，所有人的目光也跟随着这位代表搜寻。
 
-Membromé, ve monph toki mitinkon atendçe, éno post elva elirçe; tokinténó ǽralotémé serĉadogàlo neniam renuntiaçe. «Reprezentanto»ló vido sempre pordoló homamasogàlo goalçe, tokalia tokinmé tekstoæt eraromé korektse — omni mon nifa suspektçe; abo daia de haloæt møli æ møli vamultli tokinmé elirçe, tokinténó malshantat kordomé æ eltirrwçe.
+Membromé, ve monph toki mitinkon atendçe, éno post elva elirçe; tokinténó ǽralotémé serĉadogàlo neniam renuntiaçe. «Reprezentanto»ló vido sempre pordoló homamasogàlo goalçe, tokalia tokintémé tekstoæt eraromé korektse — omni mon nifa suspektçe; abo daia de haloæt møli æ møli vamultli tokintémé elirçe, tokinténó malshantat kordomé æ eltirrwçe.
 
 与会成员一个一个出来，人们的目光始终没有放弃搜索。“代表”的目光始终盯着大门的人群，就像给一篇文章校错字一样，每个人都要怀疑一下，但随着从会场内出来的人越来越少，人们焦急的心也被牵了出来。
 
@@ -456,15 +456,15 @@ Post momento shanti, sela éno gala tokinmasoæt aperçe. Estçe antea galaló s
 
 在片刻的寂静后，又有一个声音出现在了人群中。是先前那个声音的追随者：“反对回避！作出解释！”可以说，这一声呼喊彻底打消了人们心底的顾虑与不安，让他们彻底变成一个彻头彻尾的小孩子，让他们终于放心地跟随这一个“潮流”，一个刚出生的、不知方向的、没站稳的，稚嫩的“潮流”。于是便在人群中出现了第三声，和之前的声音一样。第四声第五声。人声鼎沸。他们很有默契地在同一时刻一起喊这几个字，没有领导者，在这一点他们倒称得上团结。
 
-Sono, ve homtémé ekstere fariçe, tre sukcesli Guanfengló orelotémé vençe. Post mitinko, mon grandam amasogàlo afertémé traktar havçe; daia mon tokali okuperçe, ve sin dividi povçenai, subite monló oreloæt protestat kriomé, éno post elva, vençe; toka sonotémé, tokalia grupotémé akrat alarmotémé, mongàlo de laboroæt statim eltirçe. «Vøia toki sono ekstere?» Guanfeng singarde helpantogàlo demandçe. Monló helpanto, latere starçe, nifa maltrankuile tŭçe: «Er… sinyoro… ekstere… tokinmé protestge.» Tokali tŭçe dali, helpanto lateren Guanfenggàlo vidçe, el monló vulto judiçiar provçe monló paroltémé æ aktustémé korekta estçeia.
+Sono, ve homtémé ekstere fariçe, tre sukcesli Guanfengló orelotémé vençe. Post mitinko, mon grandam amasogàlo afertémé traktar havçe; daia mon tokali okuperçe, ve sin dividi povçenai, subite monló oreloæt protestat kriomé, éno post elva, vençe; toka sonotémé, tokalia grupotémé akrat alarmotémé, mongàlo de laboroæt statim eltirçe. «Vøia toki sono ekstere?» Guanfeng singarde helpantogàlo demandçe. Monló helpanto, latere starçe, nifa maltrankuile tŭçe: «Er… sinyoro… ekstere… tokintémé protestge.» Tokali tŭçe dali, helpanto lateren Guanfenggàlo vidçe, el monló vulto judiçiar provçe monló paroltémé æ aktustémé korekta estçeia.
 
 人们在外面制造的动静很成功地传到关沨的耳朵里。会后，他有一大堆事务要去处理，正忙得分身乏术时，耳边突然传来了一声声此起彼伏的抗议声，那些声音像一阵阵刺耳的警笛声，一下子把他从工作中拖了出来。“外面是什么声音？”关沨警惕地问助手。他的助手站在一旁，有些许忐忑地说：“呃……先生，外面……有人在抗议。”说完后助手瞟了一眼关沨，试图从他的表情中判断他的言行是否正确。
 
-Guanfeng klarigogàlo audçe; monló okulåt nifa nekompreno brilçe. Mon starçede, tvá mantégòle labortabloæt apogçe, æ iter demandçe: «Monph — protestge? Kiogàlo protestge?» «Lotgàlo, sinyoro.» — helpanto respondçe.
+Guanfeng klarigogàlo audçe; monló okultéåt nifa nekompreno brilçe. Mon starçede, tvá mantégòle labortabloæt apogçe, æ iter demandçe: «Monph — protestge? Kiogàlo protestge?» «Lotgàlo, sinyoro.» — helpanto respondçe.
 
 关沨听了解释，眼神中闪过了一丝不解。他站了起来，双手撑着办公桌，又问道：“他们，在抗议？抗议什么？”“抗议您，先生。”助手回答道。
 
-Post momento shanti, Guanfengló okulåt ífa skoteinençe shajnçe. Mon valaute suspirçe, mantégòle de tablo post dorso retirçe, æ valaute kelkam pashtégòle pashetçe. Helpantoló okultéméæt, toki nifa verki «sévat pasholó poema» similçe. Oficolokæt, Guanfengló pashion møli æ møli peza blirçe; ekster çando, protestat kriomé sela éno post elva levçede.
+Post momento shanti, Guanfengló okultéåt ífa skoteinençe shajnçe. Mon valaute suspirçe, mantégòle de tablo post dorso retirçe, æ valaute kelkam pashtégòle pashetçe. Helpantoló okultéméæt, toki nifa verki «sévat pasholó poema» similçe. Oficolokæt, Guanfengló pashion møli æ møli peza blirçe; ekster çando, protestat kriomé sela éno post elva levçede.
 
 片刻的沉默后，关沨的眼中好像有什么东西暗了下去。他轻叹一声，双手从桌面收回背后，轻轻地踱了几步。在助手看来，这有点像在作“七步诗”。办公室里，关沨的踱步声愈加沉重；窗外，抗议声仍此起彼伏。
 
@@ -480,7 +480,7 @@ Iter momento shanti. Guanfeng sempre tokali yaphnó dilijensim helpantogàlo emb
 
 又是一阵沉默。关沨这样总是让我们敬业的助手难堪。
 
-«Ya… ya scige. Dankon sær lotló respondo.» Post nekonata tempus, Guanfeng fine monon éno frazoøt respondçe. Mon senforte kapogàlo skuçe — shayne éno ætasló fino bedaurçe, shayne nifa toki konsosiatioæt futuro, sela infano vindoåt, zorgçe, gála — SPICæt sorto suspirçe æ senpovçe. Abo møli multli senpoves, sen metodus estçe. Mon monló ĉefam kovrilogàlo fermçe, æ tabloæt dokumentomé, granda æ vagranda, órdajçe.
+«Ya… ya scige. Dankon sær lotló respondo.» Post nekonata tempus, Guanfeng fine monon éno frazoøt respondçe. Mon senforte kapogàlo skuçe — shayne éno ætasló fino bedaurçe, shayne nifa toki konsosiatioæt futuro, sela infano vindoåt, zorgçe, gála — SPICæt sorto suspirçe æ senpovçe. Abo møli multli senpoves, sen metodus estçe. Mon monló ĉefam kovrilogàlo fermçe, æ tabloæt dokumentotémé, granda æ vagranda, órdajçe.
 
 “我……我知道了，谢谢你的回复。”不知过了多久，关沨终于回了他一句话。他无可奈何地摇了摇头，像是在对一个时代结束而感到惋惜，又像是对这个仍在襁褓中的婴儿似的学会的未来感到些许担忧，亦或，是对SPIC命运的叹惜与无奈。但更多的是无可奈何，束手无策，他把手中的钢笔盖上，又整了整桌子上大大小小的文件。
 
@@ -488,19 +488,19 @@ Iter momento shanti. Guanfeng sempre tokali yaphnó dilijensim helpantogàlo emb
 
 “怎么办，会长？需要出去辩解吗？”助手满怀期待地说，他的声音比以往高昂了些，仿佛随时准备与敌拼杀的士兵，“我可以为您提供资料。”他的脸上写满了兴奋。
 
-Super Guanfengló mano sela toka stako dokumentomé forte premrwçe, daia ĉefa iam pektoæt fibulrwçe. «Dankon. Ya autogàlo bezonge; yaph trans pordo, sæia vamultli tokintémé, forirte.» Parolçe, helpanto monló trankuiligàlo, ordinariat tokinténó malsamam, sent povçe. Helpanto mongàlo tre admirerçe — abo rezulto toki, ve mon volçesai, estçenai.
+Super Guanfengló mano sela toka stako dokumentotémé forte premrwçe, daia ĉefa iam pektoæt fibulrwçe. «Dankon. Ya autogàlo bezonge; yaph trans pordo, sæia vamultli tokintémé, forirte.» Parolçe, helpanto monló trankuiligàlo, ordinariat tokinténó malsamam, sent povçe. Helpanto mongàlo tre admirerçe — abo rezulto toki, ve mon volçesai, estçenai.
 
 关沨的手上仍然攥着那沓文件，而钢笔已经别到胸口上了。“谢谢你。我需要一辆车，我们从人少的一个门离开。”说话时，助手能感受到他异于常人的沉着。助手很佩服他——尽管结果不是他想要的。
 
-«Særia? Se yaph nun elirte æ disputte, fortaso miskompreno solvtede, ekstera publika vento møli bona blirte, æ yaph povtelai…» Helpantoló Guanfengló ǽraloló fãkmé interromprwçe; mon konsosiçe ve mon super multli parlarçe.
+«Særia? Se yaph nun elirte æ disputte, fortaso miskompreno solvtede, ekstera publika vento møli bona blirte, æ yaph povtelai…» Helpantoló Guanfengló ǽraloló fãktémé interromprwçe; mon konsosiçe ve mon super multli parlarçe.
 
 “为什么？我们现在出去辩论，说不定误会就能消解，外界的舆论风向就会转好，我们就能……”助手的话被关沨的眼神打断，他意识到他说得太多了。
 
-«Infano, se tokinmé omni sóli lau intuitio æ pasio farige, tokinmé ofte malsukcesogàlo ricevge.» Mon kapogàlo eksteren klinçe — toka protestantotégòle goalçe — «tokalia monph: monphøt, lógaæt parlar funkcigenai.» Monló tono æ stabila æ moderati estçe, tokalia maljuna patro, ve mon infano lógaæt parlarge.
+«Infano, se tokintémé omni sóli lau intuitio æ pasio farige, tokintémé ofte malsukcesogàlo ricevge.» Mon kapogàlo eksteren klinçe — toka protestantotégòle goalçe — «tokalia monph: monphøt, lógaæt parlar funkcigenai.» Monló tono æ stabila æ moderati estçe, tokalia maljuna patro, ve mon infano lógaæt parlarge.
 
 “孩子，如果一切只按照直觉与激情行事，得到的往往是失败。”他把头往外面一偏，这是在指那些抗议者，“就像他们，与他们讲道理是行不通的。”他的口吻既沉稳又亲切，像是一位与孩子讲道理的老父亲。
 
-«Tokinténó ligotémé fidoæt bazgede; ya monph relatioøt starjgenailai, abo ya kredçe ve inter yaph veta relatio existge.» Guanfeng rektali helpantoæt okultégòle vidçe; helpanto sciçe ve toki monon lasta ultimatum estçe. Se tokinmé sela nifa shchŭ faritenai, inter mon æ toki ĉefadministranto neakordigebla apartijo aperte.
+«Tokinténó ligotémé fidoæt bazgede; ya monph relatioøt starjgenailai, abo ya kredçe ve inter yaph veta relatio existge.» Guanfeng rektali helpantoæt okultégòle vidçe; helpanto sciçe ve toki monon lasta ultimatum estçe. Se tokintémé sela nifa shchŭ faritenai, inter mon æ toki ĉefadministranto neakordigebla apartijo aperte.
 
 “人们的关系是以信任为前提的，我无法与他们建立关系，但我相信我们之间有足够的关系。”关沨直视着助手的眼睛，助手知道这是在给他下最后通牒。如果再不采取一些行动的话，他和这位首席行政官之间就会产生一些不可调和的隔膜了。
 
@@ -572,15 +572,15 @@ Lifta pordo malfermçede, de capsaæt elfluçe LEDlampoténó malvarmat lumo. Gu
 
 电梯门开了，透出轿厢里LED灯发出的冷光。关沨走进那四面八方都由冰冷的铁皮制成的电梯，按了楼层之后，手不自觉地撑在了背后的无障碍扶手上，感到了一阵金属的寒意。他连忙把手撤了下来，插回了外衣的口袋里。
 
-Pordo malfermçede; Post daia mon trans kelkat kouloirtémé pasçe, éno trekŭæt mon aliam pordogàlo pushçe vaferm æ kelkam konatatégòle vizajogòle vidçe.
+Pordo malfermçede; Post daia mon trans kelkat kouloirtémé pasçe, éno trekŭæt mon aliam pordogàlo pushçe vaferm æ kelkam konatatégòle vizajotégòle vidçe.
 
 门开了，转过了几个走廊，在一个拐角处推开了另一扇门，看到了几个熟悉的面孔。
 
-Omni iam tokalia ante estçe. SPICzimeræt, Zhangxuming membroøt projektotégòle diskutçe; plafonoæt lumskorinoló lumo vélaæt reflektçede; tabloæt, nifa dise abo næ senorde, kelkat stakomé dokumentomé kushçe; Zhouyiling monphgòle órdajçe. Rideau tirrwçe; omni zimerló interno nifa skoteini estçe. Guanfengló alveno membroténó diskutogàlo interrompçenai; monph tokion iam alkutimençe.
+Omni iam tokalia ante estçe. SPICzimeræt, Zhangxuming membroøt projektotégòle diskutçe; plafonoæt lumskorinoló lumo vélaæt reflektçede; tabloæt, nifa dise abo næ senorde, kelkat stakotémé dokumentotémé kushçe; Zhouyiling monphgòle órdajçe. Rideau tirrwçe; omni zimerló interno nifa skoteini estçe. Guanfengló alveno membroténó diskutogàlo interrompçenai; monph tokion iam alkutimençe.
 
 一切都已如初，SPIC活动室里，章绪明正在与成员们研讨项目，天花板上的投影仪投射出的光映在幕布上，桌子上零散而又不紊乱地摆着几沓文件，周逸灵正在整理它们。窗帘被拉上了，整个活动室内部有些幽暗。关沨的到来并没有打断成员们的研讨会，他们对此已经习以为常了。
 
-Mon singarde malanten andarçe, valaute éno shaisetogàlo tirçe æ malrapide sidiçe. Mon sela næ plenli de toka «fugo» nuper ante reagçe; monló fruntoæt kelkat tenuat sudorogutotémé pençe. Mon shaisetoæt fulcirçede, malanten klinçede æ lau forto malfortençe. Mitinko, ve kelkam dientégòle daurçe, iam monló korpusgàlo æ animogàlo lacjçe; post mitinko, mon sela hastli «fuga» eksterençevai; internat aferåt, mon eltenlaiia gála næ — iam sóli ekstera premo mongàlo tormentar sufiĉçe. Konsosiatioló fondo, «Judiçiastró»okazio, ekstera publika opinio… omni toki, ve mon frentjevai, estçe. Guanfeng shaisæt malforta falçe; toki momentoæt, mon sóli éno ĉesam knopfogàlo ganta volçe, omni énoli halti, sin sina énoli hresta las.
+Mon singarde malanten andarçe, valaute éno shaisetogàlo tirçe æ malrapide sidiçe. Mon sela næ plenli de toka «fugo» nuper ante reagçe; monló fruntoæt kelkat tenuat sudorogutotémé pençe. Mon shaisetoæt fulcirçede, malanten klinçede æ lau forto malfortençe. Mitinko, ve kelkam dientégòle daurçe, iam monló korpusgàlo æ animogàlo lacjçe; post mitinko, mon sela hastli «fuga» eksterençevai; internat afertéåt, mon eltenlaiia gála næ — iam sóli ekstera premo mongàlo tormentar sufiĉçe. Konsosiatioló fondo, «Judiçiastró»okazio, ekstera publika opinio… omni toki, ve mon frentjevai, estçe. Guanfeng shaisæt malforta falçe; toki momentoæt, mon sóli éno ĉesam knopfogàlo ganta volçe, omni énoli halti, sin sina énoli hresta las.
 
 他小心地走到后面，轻轻拉来一个板凳，缓缓地坐下。刚才的那场“逃亡”他还没有完全反应过来，前额挂着几滴细密的汗珠。他倚着凳子，向后一靠，顺势瘫软了下去。连续几天的会议本已让他身心俱疲，会后还要匆匆忙忙地“逃”出去，内部的事务能不能接住不说，光是外界的压力就已经够他受的了。学会的成立，“审判者”事件，外界的舆论……这一切都是他需要去面对的。关沨瘫倒在椅子上，此刻的他只想拿一个暂停键，让一切都先停一停，让自己缓一缓。
 
@@ -596,11 +596,11 @@ Mon haltgenailai; proksiæt futuro, sela éno journalisti receptio mongàlo, ĉe
 
 ——不过至少现在可以。
 
-Guanfeng shiléntli SPICmembroténó diskutogàlo boatnçe. Zhangxuming skorinæt citarçe æ argumentçe; monló pashomé senĉese múlaçede, monló tvá manomé energeiali skorinæt trolavoçede; monló plena de pasio klarjion omni monló «lógoló mondoæt», ve mon vaygàlo konstruçe, plenli enandarçede; de audantoténó okuloméæt, ve vay lumçe, næ malfacilge vidi ve Zhangxumingló klarjion sukcesa estçe.
+Guanfeng shiléntli SPICmembroténó diskutogàlo boatnçe. Zhangxuming skorinæt citarçe æ argumentçe; monló pashomé senĉese múlaçede, monló tvá manotémé energeiali skorinæt trolavoçede; monló plena de pasio klarjion omni monló «lógoló mondoæt», ve mon vaygàlo konstruçe, plenli enandarçede; de audantoténó okuloméæt, ve vay lumçe, næ malfacilge vidi ve Zhangxumingló klarjion sukcesa estçe.
 
 关沨静静地听着SPIC成员们做的研讨会，章绪明在银幕前旁征博引着，他脚步不停地挪动着，双手在银幕上激烈地挥舞着，他充满激情的讲解让每个人无不投入于他构建的“理性世界”中，从听众们放光的眼中不难看出，章绪明的讲解是成功的。
 
-Abo éno tokin malsama estçe. El neke toki lógoló mondoæt enandarçe, neke pasiam Zhangxumingló vultogàlo vidçe. Zhouyiling nuper dokumentomé tabloæt ordinerçe, æ sengoele eló romanam kajerogàlo foliumçe. Daia el vidçe ve Guanfeng, tokalia shlimo, shaisæt múladegenai, el alproksimçede; tokinåt tumulta disputo, el singarde Guanfenggàlo demandçe: «Prezidanto? Lot bone fartgeia?» Guanfeng elæt alveno míradeçenai. Mon manogàlo trolavçe, sin vigoriji pençe, æ tŭçe: «Ha, importgenai, importgenai; lot andarta okupde.» Zhouyiling æ monló goalgàlo komprençe, æ tokalia vento shiléntli forirçe.
+Abo éno tokin malsama estçe. El neke toki lógoló mondoæt enandarçe, neke pasiam Zhangxumingló vultogàlo vidçe. Zhouyiling nuper dokumentotémé tabloæt ordinerçe, æ sengoele eló romanam kajerogàlo foliumçe. Daia el vidçe ve Guanfeng, tokalia shlimo, shaisæt múladegenai, el alproksimçede; tokintéåt tumulta disputo, el singarde Guanfenggàlo demandçe: «Prezidanto? Lot bone fartgeia?» Guanfeng elæt alveno míradeçenai. Mon manogàlo trolavçe, sin vigoriji pençe, æ tŭçe: «Ha, importgenai, importgenai; lot andarta okupde.» Zhouyiling æ monló goalgàlo komprençe, æ tokalia vento shiléntli forirçe.
 
 可有一个人不一样。她既没有进入这理性世界，也没有看见章绪明激情洋溢的神态，周逸灵刚刚把桌上的文件整理完，正漫无目的地翻动着她的小说本。见到关沨像一滩泥一样在椅子上不动弹，她靠了过去，在众人喧闹的争辩声中，她小心翼翼地问关沨：“会长？您还好吧？”关沨对她的到来并不感到惊讶。他摆了摆手，努力让自己精神了些后，他说：“害，不打紧不打紧，你去忙吧。”周逸灵也知道了他的用意，像一阵风一样悄然离去。
 
@@ -628,7 +628,7 @@ Página post página, Guanfeng sentçe ve toki sága serto spirita festeno, ve v
 
 “你认识的一个画家？”关沨起了兴趣，“你们在哪儿相见的啊？兴许我认识他。”
 
-Zhouyiling romanam kajerogàlo gantaçe; elló vido singarde malsupren vidçe, æ el malgrandam plektogàlo eló tempioæt múlaetçe. Tra elló okultémé, Guanfeng shajnçe nifa emocio, ve el vaygàlo neniam ante havçe, vidi. «Mon…» el ĉesçe, ambau mantémé elló romanam kajerogàlo tençe, shayne vayæt ífagàlo respond monon trov pençe: «…yaph tvá sóli fortuitli éno fojogàlo renkontçede; yaph revidelaiia, tokinmé scigenai.»
+Zhouyiling romanam kajerogàlo gantaçe; elló vido singarde malsupren vidçe, æ el malgrandam plektogàlo eló tempioæt múlaetçe. Tra elló okultémé, Guanfeng shajnçe nifa emocio, ve el vaygàlo neniam ante havçe, vidi. «Mon…» el ĉesçe, ambau mantémé elló romanam kajerogàlo tençe, shayne vayæt ífagàlo respond monon trov pençe: «…yaph tvá sóli fortuitli éno fojogàlo renkontçede; yaph revidelaiia, tokintémé scigenai.»
 
 周逸灵拿过小说本，眼神小心地向下瞟去，摆弄起鬓角的那根小辫，关沨透过她的眼睛，似乎看到了一丝她先前从未有过的情感。“他……”她顿了一下，两只手捧着她的小说本，似乎在努力从这里面找到些什么去回复他，“……我们俩只是碰巧见了一面，能不能再见还不一定呢。”
 
@@ -660,7 +660,7 @@ Zhouyiling ekmíretçe; el precisam Guanfengló toki frazoló alvagàlo sciçena
 
 “是这样啊！那，”关沨见到这么慌乱的副会长，他认为没有必要把她——SPIC可敬的副会长，学会主席团首席行政官第一助理——逼得那么紧，以至于毫无退路——毕竟他们之间又不是什么深仇大恨，这只是关沨单纯地想要试探一下她，而现在，结果也很明显了。“那就不多扰了，祝你幸运！”留下这句简单的祝福，关沨站起身来，此刻，章绪明主持的研讨会刚刚结束，人们还在兴致勃勃地讨论着，就像从电影院走出来的人们兴奋地谈论着电影情节一样。
 
-Lumskorino fermrwçe, rideata malfermrwçe, çolam lumogàlo plenli enandar lasçe. Supre lampomé lumigrwçe; zimer iter plenençe lumoló.
+Lumskorino fermrwçe, rideata malfermrwçe, çolam lumogàlo plenli enandar lasçe. Supre lampotémé lumigrwçe; zimer iter plenençe lumoló.
 
 投影仪被关上了，窗帘拉开，使阳光尽兴地闯进来。头顶的灯点亮了，活动室又充满了光明。
 
@@ -676,7 +676,7 @@ Næra respondçe, abo Guanfeng sciçe ve toki oponogàlo signifgenai. Post «Jud
 
 没有人应答，但关沨知道，这并不代表反对。成员们在经过‘审判者’事件之后，已经培养出了超过同事关系的默契，上下级也自然没有必要去刻意区分了。
 
-«receptioæt, omni grupo éno reprezentantogàlo atendar sendjevai; vicprezidantoló æ yalógàloó tvá grupomé sela éno send bezonge.»
+«receptioæt, omni grupo éno reprezentantogàlo atendar sendjevai; vicprezidantoló æ yalógàloó tvá grupotémé sela éno send bezonge.»
 
 “会上，每一个组得派一个代表去出席，副会长和我的那两个小组需再出一个代表。”
 
@@ -684,11 +684,11 @@ Mon nifa trankuilençe æ daurigçe: «Zhouyiling? Bonvolta materialotégòle ri
 
 他微微沉静了一下后，继续说：“周逸灵？麻烦您整理一下会上要用的资料，越详尽越好；王百钧？你和你弟对外做一个公告，邀请媒体来……开会的时间，就定在……”他翻弄着日程表，纸张的哗哗声不绝于耳，最终，他找到了一个空位，用手指像小鸡啄米一般在上面敲了两下，“定在下周三。”他语气坚定地说。
 
-Vesperli, çola nuper sube horizonto subirçe; vayló origina lokoæt, çélarando sela oranjflavam lumogàlo, ve çola vaygàlo lasçe, eligçe, tokalia fajro, ve vay malvarmoæt brulçe. Homomé toki flamagàlo «glómi lumo» nomi shatge; malantea çéla malglænablava estçe; malproksimat nubomé tokalia kotonotémé, ve vay brulçe, shajnçe — supre, glómaf lumoló flava váynrwçe; malsupre, malhelblauaf çélaló koloro regrwçe — æ malglænablava. Tokali, omni çélaló nubomé tokat kolortéméøt komponrwçe. Daia mon pontoló finoæt starçe, vaproksimen vidçe, altat banietémé trans ponto, malglænablava omberæt, ibie æ ibie kelkam lampotégòle lumjçe; mondo, tokiæt indjion, shantion andarge.
+Vesperli, çola nuper sube horizonto subirçe; vayló origina lokoæt, çélarando sela oranjflavam lumogàlo, ve çola vaygàlo lasçe, eligçe, tokalia fajro, ve vay malvarmoæt brulçe. Homomé toki flamagàlo «glómi lumo» nomi shatge; malantea çéla malglænablava estçe; malproksimat nubotémé tokalia kotonotémé, ve vay brulçe, shajnçe — supre, glómaf lumoló flava váynrwçe; malsupre, malhelblauaf çélaló koloro regrwçe — æ malglænablava. Tokali, omni çélaló nubotémé tokat kolortéméøt komponrwçe. Daia mon pontoló finoæt starçe, vaproksimen vidçe, altat banietémé trans ponto, malglænablava omberæt, ibie æ ibie kelkam lampotégòle lumjçe; mondo, tokiæt indjion, shantion andarge.
 
 傍晚，夕阳刚刚沉入地平线下，在它原本的位置，那天际，仍然发着太阳留下的橙黄色的光，像一团在寒冷中燃烧的火。人们喜欢把这团火叫作“余晖”，后面的天是深蓝的，远处的云像是块燃着的棉花，上头被那余晖浸染成黄色，下头的颜色是由那深蓝的天空掌控——亦为深蓝。于是漫天的云也都如这样的颜色拼凑起来了。站在桥头远眺，桥对面的高楼大厦，在深蓝的剪影中零零星星地亮了几盏灯，世界正在这深蓝中走向宁静。
 
-Toki grandat ponto trans rivero estçe, abo pontoæt næ multat automé estçe. Post daia mon omni necesam afertégòle traktaçe, Guanfeng, ve Zhouyiling mongàlo konviçe, eløt toka ponton vençe. Vento pontoæt tre moderati estçe — shayne someram varmogàlo glatiji, shayne junaf knabinoló demandogàlo boatn volçe.
+Toki grandat ponto trans rivero estçe, abo pontoæt næ multat autotémé estçe. Post daia mon omni necesam afertégòle traktaçe, Guanfeng, ve Zhouyiling mongàlo konviçe, eløt toka ponton vençe. Vento pontoæt tre moderati estçe — shayne someram varmogàlo glatiji, shayne junaf knabinoló demandogàlo boatn volçe.
 
 这是一座跨江大桥，但桥上的车不多。处理完所有必要的事务之后，关沨受到周逸灵的邀请，二人来到了这座桥上。桥上的风很轻和，似是要把夏天的炎热拂平，又像是要聆听一个青年女孩提出的问题。
 
@@ -758,7 +758,7 @@ Nuper tagmezo; Zhouyilingló trajno posttagmeza estçe, æ elló lojeyo veta pro
 
 刚刚晌午，周逸灵的火车是下午的，她的住处也离火车站比较近，所以她还有一些时间。她打算出去探索一番这座城市——她来到这里不久，也正需要对这里有些许的了解才对。自从WSS成立以来，她就随着SPIC来到了这里，算不上异国，但也是十足的他乡了。
 
-Zhouyiling miroiræt vençe, nifa eló frunthararogàlo órdajçe æ de lojejoæt elirçe. Daia de viaæt vençe, tagmeza çola someram vigoragàlo disvastigçe. Sub elló lojeyo komerca via estçe; diversitasit malgrandat magasinmé ambauen vialó lateratégòle premçe. Magasinmé vagranda estçe, abo klientotémé sela næ vamulta; æ grandat magasinmé, møli tokalia kelkat malgrandatéló kunfandijo, estçe. Kelkat riĉulomé tokion entrepreni vençe; sær monph møli riĉa vo malgrandaf magasinténó hératémé estçe, monph møli grandatégòle loktégòle luigçe, æ klientotémé møli multa vo malgrandat magasinméæt estçe, abo profitotémé, kontraue, næ multli diferencçe. Nun tagmezo estçe; homomé hejmoæt gála laborejoæt estçe; viaæt næ multat homomé estçe; multat malgrandat magasinmé provizore fermçede. Zhouyiling viaæt marshçe, ĉirkaurigardante; malplenes ĉirkau el inkongruam solitudagàlo elon donarçe. Vøia goal tokion ven? Kiun viziti? Daia iterven? Sæia andar? El nun nenium ideogàlo havçe; el sóli lau intuitio andarçe. El toka nudelmagasingàlo, ve el vaygàlo ofte visitçe, preterpasçe; momentogàlo vidçe æ fine enandar decidçe — sær matene el limçenai, æ daia pakarion, tokali el prandiogàlo æ sparçe.
+Zhouyiling miroiræt vençe, nifa eló frunthararogàlo órdajçe æ de lojejoæt elirçe. Daia de viaæt vençe, tagmeza çola someram vigoragàlo disvastigçe. Sub elló lojeyo komerca via estçe; diversitasit malgrandat magasintémé ambauen vialó lateratégòle premçe. Magasintémé vagranda estçe, abo klientotémé sela næ vamulta; æ grandat magasintémé, møli tokalia kelkat malgrandatéló kunfandijo, estçe. Kelkat riĉulomé tokion entrepreni vençe; sær monph møli riĉa vo malgrandaf magasinténó hératémé estçe, monph møli grandatégòle loktégòle luigçe, æ klientotémé møli multa vo malgrandat magasinméæt estçe, abo profitotémé, kontraue, næ multli diferencçe. Nun tagmezo estçe; homomé hejmoæt gála laborejoæt estçe; viaæt næ multat homomé estçe; multat malgrandat magasintémé provizore fermçede. Zhouyiling viaæt marshçe, ĉirkaurigardante; malplenes ĉirkau el inkongruam solitudagàlo elon donarçe. Vøia goal tokion ven? Kiun viziti? Daia iterven? Sæia andar? El nun nenium ideogàlo havçe; el sóli lau intuitio andarçe. El toka nudelmagasingàlo, ve el vaygàlo ofte visitçe, preterpasçe; momentogàlo vidçe æ fine enandar decidçe — sær matene el limçenai, æ daia pakarion, tokali el prandiogàlo æ sparçe.
 
 周逸灵来到镜前，稍稍整了一下自己的刘海，走出了住处。来到大街上，晌午的太阳正散发着夏天的活力。她的住处下就是一条商业街，各种小店挤占着街道的两侧，店很小，但去的人依旧不少；也有大商店，更像是几个小店的融合。一些有钱人来到这里创业，因为他们比那些小店老板有钱，所以他们租了更大的门面，去的人也比小店多，但收益反倒都差不到哪去。现在是晌午，人们或在家，或在工位，街上的人也不是很多，很多小店也暂时关了门。周逸灵走在街上，四处看着，周围的空旷给了她一种违和的孤独感。来到这里有什么目的？去见谁？何时回去？该向哪走？她现在完全没有主意，只是凭着直觉在走。她路过了那家她经常去的面馆，注视了片刻，还是决定走了进去，毕竟早上没吃饭，在收拾东西，这样正好把午饭也省了。
 
@@ -838,7 +838,7 @@ Daia el hejmen tagmezli revençe, vojoæt trans via el konatam figuragàlo renko
 
 “我…… 我下午要走了。” 周逸灵犹豫了一下，还是打算告诉她实情。“我要出差一个月。”
 
-«Ha? Komercvojajo? Tokinia lotgàlo andar lasçe? Maljuna Guan-ia?» — Donghaoló okulåt urgenta vulto aperçe. Zhouyiling tokigàlo audinte, trankuile ridetçe, kapogàlo skuimisçe æ iter vaygàlo skuçe.
+«Ha? Komercvojajo? Tokinia lotgàlo andar lasçe? Maljuna Guan-ia?» — Donghaoló okultéåt urgenta vulto aperçe. Zhouyiling tokigàlo audinte, trankuile ridetçe, kapogàlo skuimisçe æ iter vaygàlo skuçe.
 
 “啊？出差吗？是谁让你出的差？老关吗？” 冬灏眼里流露出急切的神情。周逸灵听了之后，平静地笑了，点了点头，又摇了摇头。
 
@@ -858,7 +858,7 @@ Post daia el lojejon revençe æ nifa hrestaçe, Zhouyiling valizogàlo levçe �
 
 回到住处，稍稍休息了一下，周逸灵就拎起箱子出发了。
 
-Fine, post daia de trajnoæt elirçe, el iter toka teron pashçe; firmes sube piedotémé elgàlo trankuilençe. Konatat vidantémé okultéméæt: vanova stacikajo, murtémé blankoverdaæt koloro, lokotéåt, ve vay senshelijçe, elmonterijçe grisa semento. Kajoló lato, ve vay malpurçe, daia atentli vidçe, tokinmé kelkam publikim rujam literotégòle vidi povçe: «Næ transirta kajogàlo». Kelkat vendistotémé laterli sidiçe, monphæt hudol, ve vay leomçe, vayæt kelkat malgrandat objektumtémé vendon. Ĉe gar, kelkat konduktorotémé pasajerotégòle, ve monph havçenai tempogàlo spira, trajnoæt enandar hastli.
+Fine, post daia de trajnoæt elirçe, el iter toka teron pashçe; firmes sube piedotémé elgàlo trankuilençe. Konatat vidantémé okultéméæt: vanova stacikajo, murtémé blankoverdaæt koloro, lokotéåt, ve vay senshelijçe, elmonterijçe grisa semento. Kajoló lato, ve vay malpurçe, daia atentli vidçe, tokintémé kelkam publikim rujam literotégòle vidi povçe: «Næ transirta kajogàlo». Kelkat vendistotémé laterli sidiçe, monphæt hudol, ve vay leomçe, vayæt kelkat malgrandat objektumtémé vendon. Ĉe gar, kelkat konduktorotémé pasajerotégòle, ve monph havçenai tempogàlo spira, trajnoæt enandar hastli.
 
 终于下了火车，她又一次踏上了这片土地，脚下的坚实让她安心，眼前熟悉的景象：老旧的火车站台，白绿配色的墙壁，掉漆处露出下面灰色的水泥。斑驳的月台侧面，仔细看可以看出淡淡的几个红字：请勿翻越站台。几个小贩席地而坐，面前摊了块布，摆上几个小物件叫卖。火车站有几个乘务员在催促来不及透气的乘客上车。
 
@@ -878,7 +878,7 @@ Chennainai iam longe kortoæt atendçe; statim daia el toka malgrandam figuragà
 
 陈奶奶早就在院子里迎接，一见到那托着一堆书的小身影，陈奶奶马上迎了上去，对周逸灵嘘寒问暖的，仿佛像自己的子女般。“瘦了瘦了，看着你，细胳膊细腿的，在外面工作也要注意身体啊，吃好喝好，不然怎么抗得起工作呀？来来，进屋进屋……”
 
-El eló zimeræt enandarçe; meublomé interne sela plenli sama tokalia ante estçe. Litkovril nete litoló piedoæt plikarrwçe; çando malfermrwçe, vento fenesteram kurtenogàlo valaute skuçe; kribotabloæt sela malnovat elló ságaló skedotémé, ve el monphgòle lasçe, kushçe. «Toka zimergàlo ya sempre loton konservçe, esperçe ve ífa tagogàlo lot revente æ daurji verkitelai.» — Chennainai tŭçe.
+El eló zimeræt enandarçe; meublotémé interne sela plenli sama tokalia ante estçe. Litkovril nete litoló piedoæt plikarrwçe; çando malfermrwçe, vento fenesteram kurtenogàlo valaute skuçe; kribotabloæt sela malnovat elló ságaló skedotémé, ve el monphgòle lasçe, kushçe. «Toka zimergàlo ya sempre loton konservçe, esperçe ve ífa tagogàlo lot revente æ daurji verkitelai.» — Chennainai tŭçe.
 
 她走进自己的那间屋子，里面的摆设还和之前一模一样。被子整齐地叠放在床脚上，窗子开着，风吹窗纱随着微风轻轻摇曳，书桌上还有她留下来的小说的废稿。“这间屋子我一直给你留着，就盼你哪天回来了，能够继续往下写。” 陈奶奶说。
 
@@ -970,7 +970,7 @@ Zhouyiling fine tempusn daph leterogàlo havçe. El kovert gantaçe æ atentli v
 
 “林傃寄，周逸灵亲启”
 
-El longe leterogàlo ricevçenai. Daia el vidçe ve sendinto mon estçe, Zhouyiling ekmíretçe. El papertranĉilogàlo elprençe, singarde, -dai nifa nervosali, nifa post nifa leterogàlo malfermçe. Estçe éno papero — tokinmé vaygàlo «karto» nomi povçe; papero tre dika estçe; el taksçe ve vay tía gramotégòle pezge. El æ nervoza æ scivola estçe: kimonon yalon leterogàlo sendçe? Mon ífagàlo tŭ havgeia? Tokali pensçe, el leteroló enhavogàlo daph startçe:
+El longe leterogàlo ricevçenai. Daia el vidçe ve sendinto mon estçe, Zhouyiling ekmíretçe. El papertranĉilogàlo elprençe, singarde, -dai nifa nervosali, nifa post nifa leterogàlo malfermçe. Estçe éno papero — tokintémé vaygàlo «karto» nomi povçe; papero tre dika estçe; el taksçe ve vay tía gramotégòle pezge. El æ nervoza æ scivola estçe: kimonon yalon leterogàlo sendçe? Mon ífagàlo tŭ havgeia? Tokali pensçe, el leteroló enhavogàlo daph startçe:
 
 她已经很久没收过信了。看到寄信人是他后，周逸灵怔了一下。她拿出裁纸刀，小心谨慎地，甚至有些紧张地，一点点拆开了信。是一张纸，说是 “卡片” 也不为过，纸很厚实，她估摸这纸得有十克重。她又紧张又疑惑，为什么他会给我寄信？有什么话吗？她想着，便读起了信的内容：
 
@@ -982,7 +982,7 @@ Salút. Tokalia lot nun fartge? Serto tre bone. De daia lot urbetogàlo forlasç
 
 你好。你近来如何？一定很不错吧。我自打你离开小镇后就想着你什么时候能再回来。有时在麦田一个人画画时我会想到你，在饭店一个人吃饭时也会。每每想到这些时，我就计算着你何时可以回来。冬天过去了，春天过去了，到了夏天也快过去时，谢天谢地，你终于回来了。我知道这个消息后，那种心情是难以言表的，于是，你回来当晚，我就写了信给你。我记得那个房东，陈奶奶吧？我托她带给你的，第一时间无法相见我很遗憾，就权当见字如面吧。
 
-Post lotló foriro, serto multat trangat afertémé okazçe; lot serto scigenai møia afertémé; monphæt parlar finijnaise, æ æ leteroæt finijnaise; se tokinmé insiste tŭ, tokinmé tré dientégòle æ tré noktotégòle pasigirevai! Ya importam afertégòle tŭte; restam paroltégòle, yaph daia renkonttede diritelai — esttenai vafruli.
+Post lotló foriro, serto multat trangat afertémé okazçe; lot serto scigenai møia afertémé; monphæt parlar finijnaise, æ æ leteroæt finijnaise; se tokintémé insiste tŭ, tokintémé tré dientégòle æ tré noktotégòle pasigirevai! Ya importam afertégòle tŭte; restam paroltégòle, yaph daia renkonttede diritelai — esttenai vafruli.
 
 你走后真是又发生了很多稀奇古怪的事情，你真的不知道有多少件事情，说是说不完的，信上也说不完，要是硬要说，得花上三天三夜哩！我把重要的事讲一讲吧，剩下的话到我们见面再讲不迟。
 
@@ -990,11 +990,11 @@ Post lotló foriro, ĉirkau tria tago, ya dali soli toka pomariumæt, ve vay for
 
 你走后，大概是第三天，我当时一个人在那废弃的果园，哦，你还记得吧，那个你说的 “隐秘基地”，我在那儿写生，当时是夜晚，晚上八点左右，我正画着街景，突然跑出来一个人影，那人离我特别近，以至于我看清了她的身形和脸 —— 不能说一样吧，那人简直是另一个世界的你！不过她没戴眼镜，好在我对你没戴眼镜的样子熟悉，才认得出那人。我一开始以为我看错了，可她实在太像你了！我试着叫了她一声你的名字，她一下子僵住了，从跑步的姿态一下子定在原地不动了。我刚想上前，她又飞也似地跑了，速度快的惊人。我感觉，那是我出现什么幻觉了，因为那几天我连着几天没睡好。
 
-Æ, post lotló foriro, kelkat el yalógàloó penikotémé sempre strange perdgede; ante toki absolute nufradipa afero estçe — ya sempre tre kautili yaló penikotégòle konservçe. Toki afero -dai nifa møli fruli vo anteat trangat afero okazçe; exakte momentoæt post lotló foriro, daia senkonsider ya nifa atentçenai, penikotémé strange malmultençe; vata nun vay sela tokali; ya iam grandam sumogàlo novatam penikotégòle aĉet elspezçe. Abo tokinmé excludarnailai ve ya sina fortuitli monphgòle perdiçe, tantli longe pasçe, æ éno peniko, ve vay perdçe, retrovrwçenailai; monph, shayne monph neniam existçe, plenli el malplena luft malaperçe.
+Æ, post lotló foriro, kelkat el yalógàloó penikotémé sempre strange perdgede; ante toki absolute nufradipa afero estçe — ya sempre tre kautili yaló penikotégòle konservçe. Toki afero -dai nifa møli fruli vo anteat trangat afero okazçe; exakte momentoæt post lotló foriro, daia senkonsider ya nifa atentçenai, penikotémé strange malmultençe; vata nun vay sela tokali; ya iam grandam sumogàlo novatam penikotégòle aĉet elspezçe. Abo tokintémé excludarnailai ve ya sina fortuitli monphgòle perdiçe, tantli longe pasçe, æ éno peniko, ve vay perdçe, retrovrwçenailai; monph, shayne monph neniam existçe, plenli el malplena luft malaperçe.
 
 还有，你走后，我的画笔总是会莫名丢掉几支，以前这是绝无可能的事情，我对自己的画笔保管向来十分到位。这事儿比起前面那件怪事还要更早发生几分，就在你离开后的一瞬间，只要我稍不留神，画笔就会莫名变少，到如今依旧是这样，我已经在购置新画笔上花了大笔开销。虽然不排除是我自己随手弄丢的可能，可过去了这么久，一支遗失的画笔都没能找回来，它们就好像从未存在过一般，凭空彻底消失了。
 
-Ankorata éno, -dai møli yokosa: onklino Wangló familio kelkam ĉikenotégòle alerçe; éno tagogàlo elló ĉikenoténó éno mankçe; sekvam tagogàlo tokinmé vaygàlo møli altaf fontanaló kraunaæt urbetoló centro starçe, malkovrçe! Serto veta føhna.
+Ankorata éno, -dai møli yokosa: onklino Wangló familio kelkam ĉikenotégòle alerçe; éno tagogàlo elló ĉikenoténó éno mankçe; sekvam tagogàlo tokintémé vaygàlo møli altaf fontanaló kraunaæt urbetoló centro starçe, malkovrçe! Serto veta føhna.
 
 还有一件更是搞笑，王大娘家养了几只鸡，有一天她的鸡少了一只，第二天发现它出现在小镇中心喷泉的最顶端！真是有够离谱的。
 

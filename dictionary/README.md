@@ -1,78 +1,41 @@
-# 词典 · dictionary/
+# Ueguden 词典 · 规范统一版复核稿
 
-维古登语主词库。**当前词汇标准是第七版**，共 **4344** 条词目（`DICT_REV = 7`）。
+当前数据为 **Ueguden 规范统一版 1.0.0-review.2** 的复核稿，基于词典第七版，**4344 条，未增删任何词条**。
+词典版次 `dict_rev=7` 保留为词表基线；JSON 顶层 `standard="ueguden-unified-v1"`、
+`standard_version="1.0.0-review.2"`、`dictionary_revision="unified-v1-review"` 标记本次复核。
 
 ## 文件
 
-| 文件 | 格式 | 用途 |
-| --- | --- | --- |
-| [`ueguden_dict.md`](ueguden_dict.md) | Markdown 表 | 人读版，GitHub 上可直接浏览与检索 |
-| [`ueguden_dict.csv`](ueguden_dict.csv) | CSV（UTF-8 BOM） | 表格版，Excel / Numbers 双击即开 |
-| [`ueguden_dict.json`](ueguden_dict.json) | JSON | 机器版，工具链与在线词典的数据源 |
-| `archive/` | 同上（Markdown） | 历代词典存档，用于比对与回溯 |
+| 文件 | 用途 |
+| --- | --- |
+| [`ueguden_dict.json`](ueguden_dict.json) | **现行机器数据源**（导出 CSV/MD/HTML 的唯一来源） |
+| [`ueguden_dict.csv`](ueguden_dict.csv) | UTF-8 BOM；字段 `n,uid,word,ipa,pos,gloss,etym` |
+| [`ueguden_dict.md`](ueguden_dict.md) | 供阅读与检索的 Markdown 表，含 `uid` |
+| `archive/` | 历代词典历史快照，保持旧貌，不追改、不作现行标准 |
+| [`../spec/dictionary-review.csv`](../spec/dictionary-review.csv) | 全部 4344 条的逐条审核与待复核标记 |
 
-三种格式全部由脚本自同一份源文档生成，内容一致：
+## 本次复核实际做了什么
 
-```bash
-python tools/build_dict.py "archive/docx/词典第七版.docx" dictionary
+- 给全部条目发放稳定引用号 `uid=U7-0001…U7-4344`；`n` 保留原排序，以后可重排，`uid` 不随排序漂移。
+- 保留原有 `word / ipa / pos / gloss / etym` 内容；**没有证据的义项拆分、配价、搭配、语源改写一律不编造**。
+- 对提案明确给出的可直接判定错误：`doktrino`、`projekciilo` 补记 `kʰ`；详见 `spec/dictionary-review.csv`。
+- 作者第二轮撤销 `làng` 历史例外：六词 `#2102–2107` 的 IPA 已按规则重化（`/laŋɡ/、/ˈlaŋ.ɡa/、/ˈlaŋ.ɡən/、/ˈlaŋ.ɡif/、/ˈlaŋɡ.d͡ʒi/、/ˈlaŋɡ.li/`），JSON 不留 `pronunciation_exception`。`oe` 八条登记为借词／词素／分读例外，仍待试听；`-rw`、`-der`、`-lai` 等试听候选按作者“等先听听再说”暂缓，不当成已确认。`spec/ipa-candidates.csv` 现有 20 条候选，不自动覆写正式 IPA。
+- `iter-` #1605–1614 的旧读音与现行前缀 `/i.tʰəɹ/` 冲突：已在审核表明确标“待试听重定”，生成候选单独存放，不偷偷覆写正式 IPA。
+- 作者第二轮明示 `dormir` 一价、`vid` 二价、`daph` 二价、`ven` 一价可附目标、`sci` 二价、`est` 按义项（系词／存在）分别规定，已写入 `valency`；其余动词及所有词的逐义项人工审定字段标“待审定”。
+- 每条新增 `senses`（schema `ueguden-sense-v1`），含词形、义项编号、词类、可数性、配价、格支配、搭配限制、构词分析、音节划分、重音位置、词源、证据等级、语体、例句、出处、审定状态；未知值写“待审定”，不编造。
+
+## 如何重生成
+
+```powershell
+python tools/apply_unified_lexicon.py   # 幂等写回规则允许的修改 + 全量审核表
+python tools/export_unified_dict.py     # JSON → CSV / Markdown / HTML
+python tools/validate.py                # 四格式一致性
 ```
 
-> ⚠️ **不要手工编辑 `ueguden_dict.*`**：它是一次性生成的产物。
-> 改词请提 Issue 或改源文档后重新生成，否则下一次生成会覆盖你的改动。
+旧说明“不要手改词典，只改 docx 再 build_dict.py”仅适用于历史归档；统一版现行维护入口是 JSON 与 `apply_unified_lexicon.py`。旧生成脚本在 `archive/tools-v7-pre-unification/`，不会自动覆盖本目录。
 
-## 词条格式
+## 尚未完成，不能冒充
 
-源文档中每个词条为一行：
-
-```
-词形 /音标/ 词类　释义。　词源。
-```
-
-拆分后映射到三个格式的六个字段：
-
-| 字段 | 含义 | 示例 |
-| --- | --- | --- |
-| `n` | 序号（1 – 4344） | `2002` |
-| `word` | 词形（按《正字法规范》） | `lojlok` |
-| `ipa` | 音标（IPA，含重音符 `ˈ`） | `/loˈd͡ʒe.jo/` |
-| `pos` | 词类（一律全称） | `名词` |
-| `gloss` | 中文释义 | `住处，住所。` |
-| `etym` | 词源 | `loj（居住）+ -lok（场所）。` |
-
-## 词类分布
-
-| 词类 | 数量 | 词类 | 数量 |
-| --- | ---: | --- | ---: |
-| 名词 | 2722 | 动词 | 768 |
-| 形容词 | 517 | 副词 | 229 |
-| 连词 | 20 | 代词 | 21 |
-| 介词 | 16 | 数词 | 15 |
-| 后缀 | 9 | 助词 | 8 |
-| 前缀 | 8 | 叹词 | 5 |
-| 分词 | 5 | 其他（复合标注等） | 21 |
-
-> 词类一律使用**全称**（名词 / 动词 / 形容词 / 副词 / 介词 / 代词 / 连词 / 数词 / 前缀）。
-> 第六轮已把历史遗留的缩写写法（`名`、`动`、`形`、`副`、`介`）及其复合形式统一为全称；
-> `tools/validate.py` 保留 `POS_MIXED` 检查作为回归防线。
-
-## 版本沿革
-
-| 版本 | 文件 | 说明 |
-| --- | --- | --- |
-| 第七版 | `ueguden_dict.*` | **当前标准**，4344 条（2026-12 语法功能词重整及正字法统一，版次不变），全表化结构 |
-| 第六版 | [`archive/dict-v6.md`](archive/dict-v6.md) | 4347 条，第六轮前的快照 |
-| 第五版（修订） | [`archive/dict-v5-revised.md`](archive/dict-v5-revised.md) | 段落式词表，含字母分节 |
-| 第四版（修订） | [`archive/dict-v4-revised.md`](archive/dict-v4-revised.md) | 第二版拼写 + 音标系统，补词源 |
-| 第三版 | [`archive/dict-v3.md`](archive/dict-v3.md) | — |
-| 第二版 | [`archive/dict-v2.md`](archive/dict-v2.md) | 确立第二代拼写与音标 |
-| 初版 | [`archive/dict-v1.md`](archive/dict-v1.md) | 最早词表 |
-
-旧版中的拼写（如 `khav`、`skribar`、`stranga`、`fenestr`、`ŝuo`、`aço`）属于**已废弃形式**，
-第五轮勘误（见 [`docs/14-errata.md`](../docs/14-errata.md)）已给出对应关系。**请勿用于新文本。**
-
-## 统计口径说明
-
-历代文档头部曾写有「共 3963 词目」，那是第五版时期的统计。第六轮已把源文档头部改写为当前值。
-第七版历史上曾为 **4344** 条；2026-12 语法功能词重整及正字法统一后当前为 **4344** 条（2026-09-26 补录 17 条通用新造词，**版次不变**；2026-10-25 依《重写规范 v2.0》删除 tamen，4367 → 4344），
-且经校验无重复词条、无缺音标、无缺释义、无缺词源。
-本仓库一律采用当前值 **4344**（`tools/validate.py` 会与 README 声明交叉校验）。
+提案 §5.1 的完整词典治理目标（逐义项词义/配价/搭配/词源/例句/语体/发音例外单列）是持续审校工程。
+本版完成的是**全量结构复核、稳定引用、可直接裁决项和问题清单**；其余 765 条动词（除提案点名的两条）
+及大量名词的语义细目仍标注待复核。请按 `spec/dictionary-review.csv` 的 `flags` 与 `status` 阅读，不能把“通过结构校验”理解为“义项已全部学术审定”。

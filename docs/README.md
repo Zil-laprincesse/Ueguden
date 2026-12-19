@@ -1,92 +1,41 @@
-# 文档总览 · docs/
+# Ueguden 规范统一版 · 文档地图
 
-本目录收录维古登语的全部规范与教程，共 **15 份 Markdown**。
-所有文件由 `tools/docx2md.py` 自 `archive/docx/` 中的原始 Word 文档自动转换，
-每份文件的 YAML front matter 里记录了它来自哪一份源文档。
+> 版本 **1.0.0-review.2**（作者复核稿）。当前 `docs/` 是维护中的 Markdown 规范，
+> 来源是 [`spec/ueguden-v1.json`](../spec/ueguden-v1.json) 与本目录正文；
+> **不再**由 `archive/docx/` 自动生成，也不允许再被旧 `docx2md.py` 覆盖。
+> 旧版全部文档原样冻结在 [`archive/docs-v7-pre-unification/`](../archive/docs-v7-pre-unification/)。
 
-> **转换原则**：只做结构化（标题层级、表格、加粗），不改动任何语言内容。
-> 若正文与原始 docx 不一致，以 `archive/docx/` 中的原始文档为准，并请提 Issue。
+## 权威顺序
 
----
+1. **规则数据源**：`spec/ueguden-v1.json`。
+2. **唯一权威语法正文**：[`00-unified-grammar.md`](00-unified-grammar.md)。
+3. **三份主规范**：[`02-orthography.md`](02-orthography.md)、[`04-morphology.md`](04-morphology.md)、[`06-syntax.md`](06-syntax.md)。
+4. **四份明细附表**：[`01-phonology.md`](01-phonology.md) 音位与读音流程、[`03-syllable-stress.md`](03-syllable-stress.md) 音节与重音、[`05-aspect.md`](05-aspect.md) 十二体态、[`07-clauses.md`](07-clauses.md) 关系与名词性从句。
+5. **独立古体**：[`09-poetic-register.md`](09-poetic-register.md)、[`10-poetic-tables.md`](10-poetic-tables.md) 仅用于古 Ueguden 诗歌、史诗，禁与常规体混用。其为复核中的试写版本，不追溯判旧诗。
+6. **派生说明／教程／索引**：[`08-advanced-grammar.md`](08-advanced-grammar.md)、[`11-translation-scheme.md`](11-translation-scheme.md)、[`12-tutorial.md`](12-tutorial.md)、[`13-full-spec.md`](13-full-spec.md) 由主规范整理而来，冲突时以主规范为准。
+7. **历史／编辑指南**：[`14-errata-history.md`](14-errata-history.md) 仅为历史索引；[`15-rewrite-spec-v2.md`](15-rewrite-spec-v2.md) 仅为小说编辑指南，不另设语法规则。
+8. **作者第二轮正式规范**：[`16-quantity-and-lexicon.md`](16-quantity-and-lexicon.md) 定量—数一致边界与词典人工审定标准；规则数据在 `spec/ueguden-v1.json`、schema 在 `spec/lexicon-schema-v1.json`。
+
+## 本次重新编排的要点
+
+- 旧版 `docs/00-framework.md`、`12-tutorial.md` 等既有教学价值也有过时例子；现已整体归档，不再和统一版争夺权威。
+- 音系、正字法、重音必须合读：先看 `00` 第 1 节，再查 `01` 七步流程和 `02` 字母表，最后用 `03` 核重音。
+- 词形与句法必须合读：`04` 的数格、数词和动词唯一生成顺序，`05` 的体态语义表，`07` 的从句空位、回指和配价，`06` 的格支配与否定辖域。
+- 具体冲突怎样裁定见 [`../spec/decisions.csv`](../spec/decisions.csv)，词典逐条状态见 [`../spec/dictionary-review.csv`](../spec/dictionary-review.csv)，总复核入口见 [`../spec/REVIEW.md`](../spec/REVIEW.md)。
 
 ## 阅读顺序
 
-### 入门路线（第一次接触维古登语）
-
-| 顺序 | 文档 | 内容 |
-| ---: | --- | --- |
-| 1 | [00-framework.md](00-framework.md) | 语言框架：字母表、音变规则、辅音群简化、整体设计 |
-| 2 | [01-phonology.md](01-phonology.md) | 核心音素与字母系统 |
-| 3 | [03-syllable-stress.md](03-syllable-stress.md) | 音节结构与重音规则 |
-| 4 | [12-tutorial.md](12-tutorial.md) | **自学教程**（语音→词法→动词→派生→句法→语用→诗歌体，含练习与答案） |
-
-### 规范路线（按顺序通读即得完整语法）
-
-| 顺序 | 文档 | 内容 |
-| ---: | --- | --- |
-| 1 | [00-framework.md](00-framework.md) | 总论与框架 |
-| 2 | [01-phonology.md](01-phonology.md) | 音系 |
-| 3 | [02-orthography.md](02-orthography.md) | 正字法（字母—音位对应、长元音、书写约定） |
-| 4 | [03-syllable-stress.md](03-syllable-stress.md) | 音节结构与重音 |
-| 5 | [04-morphology.md](04-morphology.md) | 词法（词类、名词 6 格、动词词缀链、派生） |
-| 6 | [05-aspect.md](05-aspect.md) | 体态（简单体与复合体、动作助词） |
-| 7 | [06-syntax.md](06-syntax.md) | 句法（SOV 语序、句型、否定、疑问） |
-| 8 | [07-clauses.md](07-clauses.md) | 从句问题 |
-| 9 | [08-advanced-grammar.md](08-advanced-grammar.md) | 高级语法（连接音变、情态、复杂结构） |
-| 10 | [11-translation-scheme.md](11-translation-scheme.md) | 中文转译方案 |
-
-### 诗歌体路线
-
-| 文档 | 内容 |
+| 目的 | 顺序 |
 | --- | --- |
-| [09-poetic-register.md](09-poetic-register.md) | 诗歌体规范：适用范围、拟古屈折、音系调整、节律重音、夺格 |
-| [10-poetic-tables.md](10-poetic-tables.md) | 42 位变格表 / 21 位变位表 / 形容词副词变格表 |
+| 先看改了什么、需要自己决定什么 | `spec/REVIEW.md` → `spec/decisions.csv` |
+| 系统掌握现行规则 | `00-unified-grammar.md` → `02` → `01` → `03` → `04` → `05` → `06` → `07` → `16` |
+| 写诗（古 Ueguden） | `09-poetic-register.md` → `10-poetic-tables.md` → `poetry/old-ueguden-77-samples.csv` |
+| 查词与复核 | `spec/dictionary-review.csv` → `spec/ipa-candidates.csv` → `dictionary/ueguden_dict.md` |
+| 改小说／语料 | `15-rewrite-spec-v2.md` → `migration/README.md` → `migration/corpus-review.csv` |
+| 改规则 | `spec/ueguden-v1.json` → `spec/decisions.csv` → 回填派生文件 → `python tools/validate.py` → 自动测试 |
 
-### 工程与维护
+## 文档生成与冻结
 
-| 文档 | 内容 |
-| --- | --- |
-| [13-full-spec.md](13-full-spec.md) | **规范总纲**：把上述规范合成一份完整手册（含 109 张表） |
-| [15-rewrite-spec-v2.md](15-rewrite-spec-v2.md) | 小说重写规范 v2.0：清除世界语残留、恢复严格 SOV |
-
----
-
-## 文件清单
-
-| 文件 | 源文档 | 规模 |
-| --- | --- | :---: |
-| `00-framework.md` | 框架.docx | 20 表 |
-| `01-phonology.md` | 核心音素与字母系统.docx | 12 表 |
-| `02-orthography.md` | 正字法规范.docx | — |
-| `03-syllable-stress.md` | 音节结构与重音规则.docx | 3 表 |
-| `04-morphology.md` | 词法规范.docx | 27 表 |
-| `05-aspect.md` | 体态表.docx | 3 表 |
-| `06-syntax.md` | 句法规范.docx | 4 表 |
-| `07-clauses.md` | 从句问题.docx | 2 表 |
-| `08-advanced-grammar.md` | 维古登语高级语法.docx | 11 表 |
-| `09-poetic-register.md` | 诗歌体.docx | — |
-| `10-poetic-tables.md` | 诗歌体（古Ueguden）变格变位表.docx | 3 表 |
-| `11-translation-scheme.md` | 中文转译方案.docx | 24 表 |
-| `12-tutorial.md` | 维古登语自学教程.docx | 37 表 |
-| `13-full-spec.md` | 维古登语规范总纲.docx | 109 表 |
-| `15-rewrite-spec-v2.md` | 重写规范 v2.md | — |
-
-## 文档间的优先级
-
-出现冲突时，按以下顺序裁定：
-
-1. [`02-orthography.md`](02-orthography.md)、[`04-morphology.md`](04-morphology.md)、[`06-syntax.md`](06-syntax.md) —— 分项规范
-2. [`13-full-spec.md`](13-full-spec.md) —— 规范总纲（合成版）
-3. [`00-framework.md`](00-framework.md) —— 框架（设计说明）
-4. [`12-tutorial.md`](12-tutorial.md) —— 教程（教学表述，可能简化）
-5. 其余文档
-
-诗歌体（`09`/`10`）与常规体互不覆盖，**禁止混用**；混用时以常规体为准。
-
-## 重新生成本目录
-
-```bash
-python tools/docx2md.py tools/manifest.json --base .
-```
-
-清单在 `tools/manifest.json`，增删文档改清单即可。
+- 旧 Word 文档仍在 `archive/docx/`，只作为历史来源和比对证据。需要读旧历史时看 `archive/docs-v7-pre-unification/`。
+- 旧转换脚本、旧 manifest、旧网页工具都在 `archive/tools-v7-pre-unification/`，不再自动写入现行 `docs/` 或 `tools/`。
+- 当前规则正文是人工审定的 Markdown；规则表在 `spec/ueguden-v1.json`。两者不同步时由 `tools/validate.py` 和测试报错。

@@ -18,7 +18,7 @@ converted: 2026-12-12
 
 **总则**以「信、达、雅」为准：先保意象与语义（信），再理顺维古登语的 SOV 与格系统（达），最后调谐句读（雅）。原文为抒情散文，句式绵长复沓，译文保留其复沓：「夏至已至／情书未至」「奈何花落／奈何失落」两处排比在维古登语中作并列分句处理。
 
-语序与格 严格 SOV，谓语居句末；六格 × 单复数。名词主语一律带主格 -ma/-mé（vespergloma、somerkluma、broskima、tarunima、tokinma…），人称代词取原形不加 -ma。形容词随所修饰名词变格（rozatam tarunigàlo、barnaim parologòle、orkolorat nufbálnugàlo）。处所用方位格 -æt 并可叠后置词（çandoæt、tabloæt、krifæt、lonkplanæt、lokæt），方向用与格 -on（lonkplanon、erdon）。
+语序与格 严格 SOV，谓语居句末；六格 × 单复数。名词主语一律带主格 -ma/-mé（vespergloma、somerkluma、broskima、tarunima、tokinma…），人称代词取原形不加 -ma。形容词随所修饰名词变格（rozatam tarunigàlo、barnaim parolotégòle、orkolorat nufbálnugàlo）。处所用方位格 -æt 并可叠后置词（çandoæt、tabloæt、krifæt、lonkplanæt、lokæt），方向用与格 -on（lonkplanon、erdon）。
 
 **动词**词缀链「词根 + 体态 + 时态 + 语态 + 极性 + 人称 + 语气 + 情态」，如 povçenaiom（pov+çe+nai+om）、kambijiçeomalai（kambiji+çe+oma+lai）、vidçerwnai（vid+çe+rw+nai）、làngtutçe（曾喜欢过）、scijige（sci+ji+ge）。依第七轮裁定，借词变位保留不定式尾（apogarçe、plikarçe、opiniarçe、resonarçe、aperarçe），原生词根直附词缀（florçe、vençe、falage、flugçe、tŭçe、ridaçenai）。词干尾一律不省略：-a 结尾动词接缀时保留词干元音（falaçe、gantageom、ridaçenai），借词保留不定式尾（apogarçe、plikarçe、ignoserta）。
 
@@ -34,13 +34,13 @@ converted: 2026-12-12
 
 〔1〕
 
-Daia ya ixgàlo gantageom, iter toka rozatam tarunigàlo rememorom. Vay elafrit æ timidat florçe — exakte tokalia toka åmí, ve ya dali tŭ povçenaiom. Eblo est, ve lot scienai: ya toka parologòle sekretali lonkplanon plikarçe. Abo vespergloma tre nufradipa estçe; vay for flugçe, abo fine vay lotló manæt fala povçenai.
+Daia ya ixgàlo gantageom, iter toka rozatam tarunigàlo rememorom. Vay elafrit æ timidat florçe — exakte tokalia toka åmí, ve ya dali tŭ povçenaiom. Eblo est, ve lot scienai: ya toka parolotégòle sekretali lonkplanon plikarçe. Abo vespergloma tre nufradipa estçe; vay for flugçe, abo fine vay lotló manæt fala povçenai.
 
 提笔时，我又念起那株粉月季。它开得那样轻，那样怯，像极了我当年没能说出口的喜欢。你大概不知道，我曾把那些话悄悄折成纸飞机，可晚霞太朦胧，它飞了很远，终究没能落进你手里。
 
 〔2〕
 
-Dali lot çandoæt apogarçe æ senpensli vidçe; ya lotgàlo vidante, ya sina senpensli estçe. Ya barnaim parologòle tŭçe; sóli lot ridaçenai. Abo ya fyarçe, ve lot, puel, tre kara estçe; æ ya scienaiom, tokalia fari. Ya opiniarçe, ve se yaph nifa møli proksimise, yaph gãædijitéló orkolorat nufbálnugàlo kambijiçeomalai. Æ ya opiniarçe, ve wara yaph mantégòle tenante for ambular povçeoma.
+Dali lot çandoæt apogarçe æ senpensli vidçe; ya lotgàlo vidante, ya sina senpensli estçe. Ya barnaim parolotégòle tŭçe; sóli lot ridaçenai. Abo ya fyarçe, ve lot, puel, tre kara estçe; æ ya scienaiom, tokalia fari. Ya opiniarçe, ve se yaph nifa møli proksimise, yaph gãædijitéló orkolorat nufbálnugàlo kambijiçeomalai. Æ ya opiniarçe, ve wara yaph mantégòle tenante for ambular povçeoma.
 
 那时你倚着窗发呆，我看你发呆而发呆；我讲幼稚的笑话，只有你没笑。我却觉得，女孩，你太可爱，我不知如何是好。我以为再靠近一点点，就能交换无名指上的金色约定，以为牵着手，真能走很远。
 

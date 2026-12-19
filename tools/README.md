@@ -1,83 +1,42 @@
-# 工具链 · tools/
+# Ueguden 规范统一版 · 工具链
 
-| 文件 | 语言 | 作用 |
-| --- | --- | --- |
-| [`dictionary.html`](dictionary.html) | HTML/JS | **在线词典**：单文件离线可用，直接双击打开，也可部署到 GitHub Pages |
-| [`dictation.html`](dictation.html) | HTML/JS | **默写器**：看汉语默写词形，随机抽题 / 即时判分 / 错词本（同为单文件离线） |
-| [`build_dictation.py`](build_dictation.py) | Python | 生成默写材料：`--html` 出默写器，`--docx` 出可打印默写卷（卷面 + 答案册） |
-| [`build_dict.py`](build_dict.py) | Python | 由 `词典第七版.docx` 生成 `dictionary/` 的 MD / CSV / JSON |
-| [`docx2md.py`](docx2md.py) | Python | 通用 docx → Markdown 转换器（标题层级、表格、加粗、合并单元格） |
-| [`manifest.json`](manifest.json) | JSON | `docx2md.py` 的转换清单：哪份 docx 转成哪个 md |
-| [`assemble.py`](assemble.py) | Python | 归置既有 Markdown、源 docx 与笔记到仓库目录 |
-| [`validate.py`](validate.py) | Python | **仓库自检**：词典字段、重复词、音标与词形合法性、表格列数、README 声明一致性 |
-| [`gen_ipa.js`](gen_ipa.js) | Node | 由词形批量生成音标（`g /ɡ/`、`j /d͡ʒ/`；含无元音词中的成音节 `l /l̩/`；默认更新本地 `dictionary.html`，可传入目标文件） |
-| [`build_novel_docx.js`](build_novel_docx.js) | Node | 由 `novel_ueguden_data.js` 生成小说双语对照 docx |
-| [`novel_ueguden_data.js`](novel_ueguden_data.js) | JS | 《阈界·永夜之狂澜》第二卷的逐段双语数据源 |
-| [`fix_novel_r3.js`](fix_novel_r3.js) | Node | 小说译文的第三轮批量订正脚本 |
+全部现行工具只读 `spec/ueguden-v1.json`／`dictionary/ueguden_dict.json`。
+旧版生成器（`docx2md.py`、旧 `build_dict.py`、旧 `build_dictation.py`、旧 `gen_ipa.js`、
+`novel_ueguden_data.js` 等）原样冻结在 [`../archive/tools-v7-pre-unification/`](../archive/tools-v7-pre-unification/)，
+**不能再自动覆盖现行 docs、词典或网页**。
 
-## 环境
-
-```bash
-pip install -r requirements.txt     # Python 依赖（python-docx）
-node --version                      # Node 仅用于 .js 工具，可选
-```
+| 文件 | 作用 |
+| --- | --- |
+| `ueguden_core.py` | 规则内核：名词六格×两数、形容词格一致、动词唯一八槽生成与右端全候选回解、数词序数、作者第二轮 `number_agreement`／`quantified_noun`（恰为1单数，其余复数） |
+| `apply_unified_lexicon.py` | 幂等写回提案可直接裁决的词典修改；发稳定 `uid`；生成 4,344 行 `spec/dictionary-review.csv` |
+| `export_unified_dict.py` | 从 JSON 重建 CSV、Markdown、离线 `dictionary.html`、`dictation.html`（缓存号 `DICT_REV=39`） |
+| `ipa.js` | **纯读音函数**：词素内最长匹配、`ph=/f/`、`g=/ɡ/`、`j=/d͡ʒ/`、`r` 三值、成音节 `l`、重音试算、例外表；不读写文件 |
+| `gen_ipa.js` | 显式导出 CLI：`--write` 只写 `spec/ipa-candidates.csv` 候选，**不自动写正式词典** |
+| `validate.py` | 统一版结构门：元数据、4,344 条 JSON/CSV/MD/HTML 一致、uid、审核表、文档存在与旧形告警 |
+| `migrate_corpus.py` | 从语料归档基线做保守短复数迁移；写逐行台账，不盲改旧词族 |
+| `build_poetry_samples.py` | 生成古体 77 个逐格样例行 |
+| `build_poetry_review.py` | 为两首旧诗生成待逐行标注工作表 |
+| `requirements.txt` | 仍列 python-docx（历史转换用；统一版现行工具不依赖第三方库） |
 
 ## 常用命令
 
-```bash
-# 1. 重新生成全部规范文档（改 docx 后）
-python tools/docx2md.py tools/manifest.json --base .
-
-# 2. 重新生成词典三格式（改词典 docx 后）
-python tools/build_dict.py "archive/docx/词典第七版.docx" dictionary
-
-# 3. 归档既有 md / 源 docx / 笔记
-python tools/assemble.py
-
-# 4. 提交前自检
-python tools/validate.py            # 结构性检查（默认）
-python tools/validate.py --corpus   # 额外扫描语料：世界语残留 + 未收录词形
-
-# 5. 生成默写材料（网页默写器 + 可打印默写卷）
-python tools/build_dictation.py --all
-python tools/build_dictation.py --docx --limit 200 --seed 7 --hint ipa --no-answers
+```powershell
+$env:PYTHONIOENCODING = "utf-8"
+python tools/validate.py
+python tools/validate.py --corpus
+python -m unittest discover -s tests -v
+node tests/test_ipa.js
+python tools/apply_unified_lexicon.py
+python tools/export_unified_dict.py
+node tools/gen_ipa.js --write
+python tools/migrate_corpus.py
+python tools/build_poetry_samples.py
+python tools/build_poetry_review.py
 ```
 
-## validate.py 检查项
+## 不再沿用旧机制
 
-| 代号 | 检查 | 级别 |
-| --- | --- | :---: |
-| 结构 | JSON 字段完整、序号从 1 连续 | 错误 |
-| 重复词 | 同一词形出现多次 | 错误 |
-| IPA | 音标含字母表外字符／钝音符 `à ò`（音标里应写 `ˈ`） | 错误 |
-| 词形 | 词形含《正字法规范》字母表外的字符 | 错误 |
-| 表格 | Markdown 表格列数跳变（转换事故的信号） | 错误 |
-| README | 声明词条数 / `DICT_REV` 与词典实际不一致 | 错误 |
-| 词类 | `名` 与 `名词` 两套写法并存（第六轮已统一为全称，保留作回归防线） | 提示 |
-| 语料 | 世界语残留（`la`/`kaj`/`ne`…） | 提示 |
-| 语料 | 剥离常见词缀后仍未收录的词形（新词候选） | 提示 |
-
-退出码：`0` 干净或仅有提示 ｜ `1` 有错误（CI 会失败）。
-加 `--strict` 时「只有提示」也返回 `1`，供本地严格自检使用。
-
-## 关于 `dictionary.html`
-
-单文件设计：CSS、JS、词库全部内嵌，无外部依赖，无网络请求。
-内嵌词库以 `const RAW = \`…\`` 内联，`DICT_REV` 常量用于触发浏览器端缓存重建——
-**改动词库后必须递增 `DICT_REV`**，否则使用者看到的是旧缓存。
-
-> 注意两个编号是两回事：`dictionary/ueguden_dict.json` 里的 `dict_rev` 是**词典版次**（第七版 = 7），
-> `dictionary.html` 里的 `DICT_REV` 是**缓存重建号**（只增不减，不要求与版次相等）。
-
-### 已发布的站点
-
-仓库已开启 GitHub Pages，源为 `main` 分支根目录，并放置了 `.nojekyll`
-（关闭 Jekyll，避免带 front matter 的 `.md` 被改写成 `.html` 而使站内链接失效）。
-
-| 地址 | 内容 |
-| --- | --- |
-| <https://zil-laprincesse.github.io/Ueguden/> | 入口页 `index.html`（仓库根目录） |
-| <https://zil-laprincesse.github.io/Ueguden/tools/dictionary.html> | **在线词典** |
-
-> ⚠️ GitHub 网页端**不会渲染**仓库里的 `.html`——点 `tools/dictionary.html` 只会看到源代码。
-> 要"点开就能用"，必须走上面的 Pages 地址。
+- `docs/` 是维护中的新源；旧 `.docx` 是历史输入，不参与现行生成链。
+- 网页词典不再用 `DICT_REV` 当词典版次：`dict_rev=7` 是词表版次；`DICT_REV=39` 只是离线网页缓存重建号。
+- 读音生成结果中，词条标 `ipa_status` 或 `pronunciation_exception` 的必须人工试听；`gen_ipa.js` 不会偷偷覆盖旧音标。
+- `validate.py --corpus` 只作扫描提示；是否迁移完成以 `migration/corpus-review.csv` 的逐行状态为准。

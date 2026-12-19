@@ -1,0 +1,44 @@
+{
+  "baseline": "archive/corpus-v7-pre-unification",
+  "files": [
+    {
+      "file": "letters/letter-to-the-beloved.md",
+      "lines": 53,
+      "changed_lines": 0,
+      "replacements": 0
+    },
+    {
+      "file": "letters/to-dear-you.md",
+      "lines": 101,
+      "changed_lines": 3,
+      "replacements": 3
+    },
+    {
+      "file": "letters/written-in-a-letter.md",
+      "lines": 49,
+      "changed_lines": 0,
+      "replacements": 0
+    },
+    {
+      "file": "novel/threshold-endless-night-vol2.md",
+      "lines": 1019,
+      "changed_lines": 42,
+      "replacements": 58
+    },
+    {
+      "file": "poems/dithyramb.md",
+      "lines": 125,
+      "changed_lines": 0,
+      "replacements": 0
+    },
+    {
+      "file": "poems/the-internationale.md",
+      "lines": 49,
+      "changed_lines": 0,
+      "replacements": 0
+    }
+  ],
+  "changed_lines": 45,
+  "replacements": 61,
+  "status": "仅形态机械拟改；未完成逐句人工原意回译；不得宣称全量已审"
+}

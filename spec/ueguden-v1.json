@@ -1,0 +1,161 @@
+{
+  "id": "ueguden-unified-v1",
+  "name_zh": "Ueguden 规范统一版",
+  "version": "1.0.0-review.2",
+  "status": "作者第二轮复核稿；已推送 GitHub main",
+  "baseline_commit": "ddebe3ef9f69b83164ef2402228e8105b26b2420",
+  "date": "2026-12-19",
+  "principles": [
+    "保留黏着词法、常规体 SOV、十二体态和独立古 Ueguden 诗歌体。",
+    "同一语体、同一环境下有互斥指令时，以本文件指定的默认规则为准。",
+    "常规体与古体诗歌体不得混用；混用时以常规体为准。",
+    "规则改动只依据《维古登语修订方案》与库内既有材料，不引入其他语言规则。"
+  ],
+  "authority": [
+    "spec/ueguden-v1.json：机器可读的单一规则数据源",
+    "docs/00-unified-grammar.md：唯一权威语法正文",
+    "docs/01-phonology.md、docs/03-syllable-stress.md、docs/05-aspect.md、docs/07-clauses.md：主规则的四份明细附表",
+    "docs/02-orthography.md、docs/04-morphology.md、docs/06-syntax.md：正字法、形态、句法的现行主规范",
+    "docs/09-poetic-register.md、docs/10-poetic-tables.md：仅适用于古 Ueguden 诗歌体的独立试验规范",
+    "docs/08-advanced-grammar.md、docs/11-translation-scheme.md、docs/12-tutorial.md、docs/13-full-spec.md：由主规则生成的说明/教程层；冲突时主规则优先",
+    "docs/14-errata.md、docs/15-rewrite-spec-v2.md：前者为历史记录，后者仅作小说编辑指南"
+  ],
+  "orthography": {
+    "basic": "abcdefghijklmnopqrstuvwxyz",
+    "extended": "ãæåøŭçĉ",
+    "acute_long": {"á": "aː", "é": "eː", "í": "iː", "ó": "oː", "ú": "uː", "ǽ": "æː"},
+    "stress_only": "àò",
+    "consonants": {
+      "b": "b", "c": "k", "ç": "s", "d": "d", "f": "f", "g": "ɡ", "h": "h",
+      "j": "d͡ʒ", "k": "kʰ", "l": "l", "m": "m", "n": "n", "p": "p", "r": "r",
+      "s": "s", "t": "tʰ", "v": "v", "w": "w", "y": "j", "z": "z", "ĉ": "tʃ"
+    },
+    "digraphs": {"ph": "f", "sh": "ʃ", "shch": "ʃːʲ", "qu": "ku", "x": "ks", "bh": "bʰ", "dh": "dʰ", "nh": "ɲ"},
+    "vowels": {"a": "a", "e": "e", "i": "i", "o": "o", "u": "u", "æ": "æ", "ø": "ø", "å": "ɔː", "ã": "ɐ̃", "ŭ": "ʌ"},
+    "notes": [
+      "g 在所有位置读 /ɡ/；/d͡ʒ/ 一律写 j；旧字母 ĝ 只存于历史快照。",
+      "ph 在词素内一律 /f/，跨词素边界不得自动把 p+h 合读。",
+      "c 为不送气 /k/，k 为送气 /kʰ/；t 为 /tʰ/，p 为不送气 /p/。",
+      "r 在音节首读 /ʁ/，元音后读 /ɹ/，辅音后读 /r/；古体统一 /r/。",
+      "e 重读写 /e/，非重读写 /ə/；词尾清化只属实际发音层。"
+    ]
+  },
+  "pronouns": {
+    "ya": {"gloss": "我", "person": "1sg"},
+    "yaph": {"gloss": "我们", "person": "1pl"},
+    "lot": {"gloss": "你", "person": "2sg"},
+    "loph": {"gloss": "你们", "person": "2pl"},
+    "mon": {"gloss": "他", "person": "3sg"},
+    "el": {"gloss": "她", "person": "3sg"},
+    "vay": {"gloss": "它", "person": "3sg"},
+    "monph": {"gloss": "他们／她们／它们", "person": "3pl"}
+  },
+  "noun": {
+    "plural_marker": "té",
+    "singular": {"nom": "ma", "acc": "gàlo", "dat": "on", "ins": "øt", "loc": "æt", "gen": "ló"},
+    "plural": {"nom": "mé", "acc": "gòle", "dat": "un", "ins": "ŭt", "loc": "åt", "gen": "nó"},
+    "full_plural_required_new_writing": true,
+    "full_examples": {
+      "nom": "tokintémé", "acc": "tokintégòle", "dat": "tokintéun",
+      "ins": "tokintéŭt", "loc": "tokintéåt", "gen": "tokinténó"
+    },
+    "legacy_short_plural_forms_are_input_hints_only": true
+  },
+  "adjective": {
+    "concord": {"nom": "t", "acc": "m", "dat": "ĉ", "ins": "c", "loc": "s", "gen": "f"},
+    "does_not_mark_plural": true,
+    "position": ["demonstrative", "cardinal", "possessor", "ordinal", "quality_adjective", "head_noun", "relative_clause"]
+  },
+  "verb": {
+    "slot_order": ["aspect", "emphasis", "tense", "voice", "polarity", "person", "mood", "modal"],
+    "aspect": {"mis": "起始体", "tut": "终止体", "pha": "持续体", "shŭ": "反复体"},
+    "compound_particles": {"dæs": "影响／客观", "dæ": "情感／主观"},
+    "compound_aspect": {
+      "dæs": {"tut": "完成体", "shŭ": "惯常体", "pha": "进行体", "mis": "即将体"},
+      "dæ": {"tut": "经历体", "shŭ": "存续体", "pha": "瞬时体", "mis": "尝试体"}
+    },
+    "tense": {"çe": "过去时", "ge": "现在时", "te": "将来时"},
+    "voice": {"ona": "主动语态（显式）", "rw": "被动语态", "de": "中动语态", "mŭ": "反身语态"},
+    "polarity": {"nai": "否定"},
+    "person_familiar": {"1sg": "om", "1pl": "oma", "2sg": "der", "2pl": "das", "3sg": "gel", "3pl": "gal"},
+    "person_honorific": {"1sg": "os", "1pl": "omo", "2sg": "dem", "2pl": "dap", "3sg": "tís", "3pl": "tæph"},
+    "mood": {"ia": "疑问语气", "ta": "祈使语气", "se": "条件语气", "re": "虚拟语气"},
+    "modal": {"lai": "能够", "vai": "应该", "sai": "想要"},
+    "emphasis": {"dai": "强调：确实、的确"},
+    "right_to_left_parse": true,
+    "aspect_semantics": "见 docs/05-aspect.md；意义由「体尾 × 无助词／dæs／dæ」决定，不能只凭情感标签猜测。"
+  },
+  "numerals": {
+    "cardinals": {"zána": 0, "éno": 1, "tvá": 2, "tré": 3, "fira": 4, "fém": 5, "séx": 6, "séva": 7, "áta": 8, "nía": 9, "tía": 10},
+    "ordinal_examples": {"éno": "énot", "tvá": "tvát", "tré": "trét", "fira": "firat", "fém": "fémet", "séx": "séxet", "séva": "sévat", "áta": "átat", "nía": "níat", "tía": "tíat"},
+    "ordinal_rule": "元音结尾直接加 -t；辅音结尾先插 e；变其他格时词干后接同一形容词格尾。",
+    "teen_rule": "11–19 用 tía 加个位。",
+    "large_rule": "大数序数只改最后一个实际读出的数词；万以上按四位组递归，空位略去，按位读时含 zána。",
+    "agreement": "数量决定可数名词的数，句法决定格。只有数量恰好等于1时用单数；0、2、3、10、21等其余数量均用完整复数。数词本身不变格；形容词只作格一致，不标数。",
+    "scope_examples": ["zána sovtémé", "éno belat sovma", "tré belat sovtémé", "tré belam sovtégòle", "tré belaĉ sovtéun", "tré belas sovtéåt", "tváti éno sovtémé"]
+  },
+  "quantity_system": {
+    "principle": "数量决定可数名词的数，句法决定格。",
+    "cardinal_agreement": {
+      "zero": {"countability": "plural", "example": "zána sovtémé"},
+      "one": {"countability": "singular", "example": "éno sovma"},
+      "all_other_quantities": {"countability": "plural", "examples": ["tvá sovtémé", "tré sovtémé", "tía sovtémé", "tváti éno sovtémé"]},
+      "whole_value_rule": "判断依据是整个数值，与末位数字无关；只有整个数量恰为1才用单数。",
+      "adjective": "只承担格一致，不承担数一致；tré belat sovma 在正式常规体判为数不一致。",
+      "case_examples": {"nom": "tré belat sovtémé", "acc": "tré belam sovtégòle", "dat": "tré belaĉ sovtéun", "loc": "tré belas sovtéåt"}
+    },
+    "zeros": [
+      "数量零用于统计、数学、库存，取复数并以数词 zána 表示，如 zána sovtémé。",
+      "数字零作为独立数词使用，无须复数。",
+      "存在否定用否定谓语如 Mlnk estnai.，不强制使用零数词；更适合日常交流与文学表达。"
+    ],
+    "quantifier_classes": [
+      {"class": "每一个、各个（逐一分配）", "number": "singular"},
+      {"class": "任意一个", "number": "singular"},
+      {"class": "某一个", "number": "singular"},
+      {"class": "两者、双方", "number": "plural"},
+      {"class": "一些、若干", "number": "plural_countable"},
+      {"class": "许多、大多数", "number": "plural_countable"},
+      {"class": "所有、全部", "number": "plural_countable_singular_uncountable"},
+      {"class": "没有一个", "number": "singular_with_negative_structure"},
+      {"class": "不止一个", "number": "plural"},
+      {"class": "一至三个", "number": "plural"},
+      {"class": "每三个人", "number": "counted_people_plural"}
+    ],
+    "quantifier_note": "‘每一个人’强调逐一分配，用单数；‘所有人’强调群体整体，可数用复数、不可数用单数。各类的维古登语词项对应须由词典人工审定，不能从本表臆造词形。",
+    "measure_and_collective": {
+      "rule": "复数标记落在直接受数词计量的中心名词上。",
+      "examples": [
+        {"expression": "一杯水", "measure_head": "杯：单数", "counted_object": "水：单数"},
+        {"expression": "三杯水", "measure_head": "杯：复数", "counted_object": "水：单数"},
+        {"expression": "三千克黄金", "measure_head": "千克：复数", "counted_object": "黄金：单数"},
+        {"expression": "两群人", "measure_head": "群：复数", "counted_object": "人：复数"},
+        {"expression": "一群人", "measure_head": "群：单数", "counted_object": "人：复数"},
+        {"expression": "三本书", "measure_head": "书：复数", "counted_object": "无须额外量词"},
+        {"expression": "三双鞋", "measure_head": "双：复数", "counted_object": "鞋：复数"}
+      ],
+      "mass_nouns": "物质名词仅在表示种类、份数、独立制品时才允许转为可数用法；‘三种水’与‘三杯水’的计量中心不同。"
+    },
+    "fractions_decimals": {
+      "decimal_1_0": "小数 1.0 按一个单位处理，用单数。",
+      "decimal_non_one": "1.5、0.5 按非一数量处理。",
+      "partitive": "表示半所房子、一座建筑的三分之一时，整体对象仍为单数，分数表达部分关系。",
+      "status": "作者第二轮建议正式纳入；具体维古登语分数词形待词典人工审定时给证据，不在此造词。"
+    },
+    "ordinals": "序数词不触发复数；‘第三所房子’仍单数；‘第三批房子’由集合结构决定。"
+  },
+  "clause_rules": {
+    "relative_clause": {"marker": "ve", "position": "紧随先行短语之后，以逗号收束", "default_holes": 1},
+    "complement_clause": {"marker": "ve", "subject_position": "句首", "object_position": "主句谓语之后"},
+    "adverbial_clauses": {"time": "daia", "reason": "sær", "concessive_and_contrast": "abo", "purpose": "enta", "conditional": "动词加 -se，或前置独立连词 se 并保留 -se"},
+    "yes_no_question": "动词加 -ia；口语升调只记入转录层",
+    "wh_in_situ": true,
+    "pro_drop": "完整陈述句省主语必须保留人称词缀；显式主语可省一致，若写一致词缀必须匹配；第二人称祈使可省略两者；对话残句须单独标记。"
+  },
+  "example_lexicon": {
+    "tokin": "人", "daph": "读", "vid": "看（静态）", "dormir": "睡觉", "lim": "吃",
+    "sov": "房子（三层及以下）", "kæn": "家", "mlnk": "书", "poema": "诗",
+    "dæs": "影响／客观动作助词", "dæ": "情感／主观动作助词", "ve": "关系／名词性从句引导词"
+  },
+  "valency_known": {"vid": "2", "dormir": "1"}
+}

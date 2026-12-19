@@ -1,0 +1,426 @@
+{
+  "baseline_commit": "ddebe3ef9f69b83164ef2402228e8105b26b2420",
+  "tracked_files": 105,
+  "files": [
+    {
+      "path": ".github/workflows/validate.yml",
+      "git_blob": "db0d720c6f79d80c6c592367643201b2c4dd2053"
+    },
+    {
+      "path": ".gitignore",
+      "git_blob": "3224242d97a6c7ca1d90bb847be11b5a5ba2824b"
+    },
+    {
+      "path": ".nojekyll",
+      "git_blob": "773e7a9aa3afa411b95600daf4890e886bd95de5"
+    },
+    {
+      "path": "CHANGELOG.md",
+      "git_blob": "907405c28da7bff4465eabcdbf0a12bb5a418d9b"
+    },
+    {
+      "path": "CITATION.cff",
+      "git_blob": "c02110de1ae1d7ff301118d4f5bed6c56cd45b41"
+    },
+    {
+      "path": "CODE_OF_CONDUCT.md",
+      "git_blob": "1e2145ef7178fc5f553a9001037d1fd714976e84"
+    },
+    {
+      "path": "CONTRIBUTING.md",
+      "git_blob": "de311874f3f1e0946fde6cf2eaed5dc1415d3624"
+    },
+    {
+      "path": "LICENSE",
+      "git_blob": "7b18be416397beed022ea2ea2e66995e320dfa76"
+    },
+    {
+      "path": "LICENSE-MIT",
+      "git_blob": "3cfcf8951eb6c17da5e59d971cf5dfd8ec15552a"
+    },
+    {
+      "path": "README.md",
+      "git_blob": "8234b602d7ed9bd79b72bfe3951473fd2b8e072d"
+    },
+    {
+      "path": "archive/docx/《国际歌》- 维古登语（诗歌体）应用实例.docx",
+      "git_blob": "6b2ae8d572606356c3a8958ac55a4d86c3b3a192"
+    },
+    {
+      "path": "archive/docx/《在信里写给你》- 维古登语（常规体）应用实例.docx",
+      "git_blob": "677c866c383424a5dcd58747dd2c278018aa724f"
+    },
+    {
+      "path": "archive/docx/《致爱的信》- 维古登语（常规体）应用实例.docx",
+      "git_blob": "aeb277aed090137bcbabdbab012ff7a9bb21ed70"
+    },
+    {
+      "path": "archive/docx/《阈界·永夜之狂澜》第二卷 - 维古登语双语对照（文章式）.docx",
+      "git_blob": "391f0db769751ef32f8b27802a5f0a7d5656d774"
+    },
+    {
+      "path": "archive/docx/中文转译方案.docx",
+      "git_blob": "fb727dedd57f1639ef103bc014c11e6d936b3af4"
+    },
+    {
+      "path": "archive/docx/从句问题.docx",
+      "git_blob": "72e5965eee42ddaac6bf45b85ea9271989b7187f"
+    },
+    {
+      "path": "archive/docx/体态表.docx",
+      "git_blob": "216ee17375b5d7850d1515f154556576ed1ef057"
+    },
+    {
+      "path": "archive/docx/句法规范.docx",
+      "git_blob": "a23ac65a07c5c2b5a567e7220041de5005862cd9"
+    },
+    {
+      "path": "archive/docx/核心音素与字母系统.docx",
+      "git_blob": "c21c3028bf06346fd05d40a6bac8bb903d12a9ec"
+    },
+    {
+      "path": "archive/docx/框架.docx",
+      "git_blob": "7a2f93bfc4eddc2fa7a84a73821ee3838aecb90f"
+    },
+    {
+      "path": "archive/docx/正字法规范.docx",
+      "git_blob": "56de40de549f8e4f67f3a78b09eef44fb33a5d99"
+    },
+    {
+      "path": "archive/docx/维古登语自学教程.docx",
+      "git_blob": "5a2517a89300c263b3fb793add5a7644e8c4adc1"
+    },
+    {
+      "path": "archive/docx/维古登语规范总纲.docx",
+      "git_blob": "b973c0092ca182e1b262d949f806e8017c11a85f"
+    },
+    {
+      "path": "archive/docx/维古登语高级语法.docx",
+      "git_blob": "0210f27a5c28caa7da766fe046dbf17df2fd644d"
+    },
+    {
+      "path": "archive/docx/致亲爱的你 - 维古登语（常规体）译文.docx",
+      "git_blob": "a6763edf57ec118bea1ba1b8871a7820689e9e04"
+    },
+    {
+      "path": "archive/docx/致亲爱的你 - 词表（词根形）.docx",
+      "git_blob": "d06b7878c38eec0cfbead1ab10e0664872dc0928"
+    },
+    {
+      "path": "archive/docx/词典.docx",
+      "git_blob": "c1717e0aa8f6c9b6e5052c1bdde7402aa20b451a"
+    },
+    {
+      "path": "archive/docx/词典第七版.docx",
+      "git_blob": "92e2abccacfdcbf37825ec6d8920869f6d0dd9f9"
+    },
+    {
+      "path": "archive/docx/词典第三版.docx",
+      "git_blob": "0f055775fbdbcebbfb13f44bfdcc2895fcd6cbfc"
+    },
+    {
+      "path": "archive/docx/词典第二版.docx",
+      "git_blob": "7aa870b0bf06631a54440f417c37ce9c92a394ee"
+    },
+    {
+      "path": "archive/docx/词典第五版 - 修订版.docx",
+      "git_blob": "b77d7c217bb2e37cf2390a13a91447f5a1a8ee56"
+    },
+    {
+      "path": "archive/docx/词典第六版.docx",
+      "git_blob": "c06ecda2e2a0c2ac41ae701565bea95fc0d4a06b"
+    },
+    {
+      "path": "archive/docx/词典第四版 - 修订版.docx",
+      "git_blob": "f8c39c23e546dd15940878e985ff8a83a53cd4b6"
+    },
+    {
+      "path": "archive/docx/词法规范.docx",
+      "git_blob": "c2397cf5f90f6e932f3f2cc39d50af2fe8abd552"
+    },
+    {
+      "path": "archive/docx/诗歌体.docx",
+      "git_blob": "2e13534e04826326865ccbc0ed146de8558d4380"
+    },
+    {
+      "path": "archive/docx/诗歌体（古Ueguden）变格变位表.docx",
+      "git_blob": "8b24eca8005d8f02d40c1dc5946fc975e7531065"
+    },
+    {
+      "path": "archive/docx/酒神颂 - 诗歌体应用实例.docx",
+      "git_blob": "ad488f4ec23319465acb48851875eb23626a3200"
+    },
+    {
+      "path": "archive/docx/音节结构与重音规则.docx",
+      "git_blob": "db06a25d257c6d865f155e71adb8e118750802e4"
+    },
+    {
+      "path": "archive/github-init/LICENSE-CC0-1.0.txt",
+      "git_blob": "0e259d42c996742e9e3cba14c677129b2c1b6311"
+    },
+    {
+      "path": "archive/github-init/README.guide-template.md",
+      "git_blob": "14fc2e7605ccd80ba92d0f3a789db8f66e2da994"
+    },
+    {
+      "path": "archive/github-init/README.md",
+      "git_blob": "49c03ed349bec90e78a37e20ac9324acc5ae673d"
+    },
+    {
+      "path": "archive/notes/_rewrite_c1.txt",
+      "git_blob": "2e4fff3044c58daa92ba2d2f7d7d46b70c98818d"
+    },
+    {
+      "path": "archive/notes/_rewrite_c2.txt",
+      "git_blob": "a09b73c5bebeca2cf8024a55f731859156166cb3"
+    },
+    {
+      "path": "archive/notes/_share_og.txt",
+      "git_blob": "37a3c6b7465f097d1342a607d3484faa407fce90"
+    },
+    {
+      "path": "archive/notes/_zh_review.txt",
+      "git_blob": "e9eba58fb4aef9f69bb5c8bb9d2901847806e6d9"
+    },
+    {
+      "path": "corpus/README.md",
+      "git_blob": "5fd118c015c89cd31648f35344128c77cfc8185e"
+    },
+    {
+      "path": "corpus/letters/letter-to-the-beloved.md",
+      "git_blob": "4e8616a16957b374fdb719d798044034abdb9ab6"
+    },
+    {
+      "path": "corpus/letters/to-dear-you.md",
+      "git_blob": "4cc2a62cbde75cb9d98288d3195b6b0fa645aa92"
+    },
+    {
+      "path": "corpus/letters/written-in-a-letter.md",
+      "git_blob": "7d810fb7789c2ed8849d84a71c0bbbad5cf22f6f"
+    },
+    {
+      "path": "corpus/novel/threshold-endless-night-vol2.md",
+      "git_blob": "6285cdd2ce8b779953146d897216e80c94dd1923"
+    },
+    {
+      "path": "corpus/poems/dithyramb.md",
+      "git_blob": "4b3bf7752a39470baab7ea46c2188104f3ddef7a"
+    },
+    {
+      "path": "corpus/poems/the-internationale.md",
+      "git_blob": "68a850ea79e2421cba6d89a70ea87abc16e60ecf"
+    },
+    {
+      "path": "dictionary/README.md",
+      "git_blob": "6cdaf9e5375362808f3e1742e04c15b4fb59404d"
+    },
+    {
+      "path": "dictionary/archive/dict-v1.md",
+      "git_blob": "0aef04da17a16a171403a834ebf4385ea8f6a374"
+    },
+    {
+      "path": "dictionary/archive/dict-v2.md",
+      "git_blob": "2b5b8dd0ae3c4638cdb23f5878d66591caecd9c9"
+    },
+    {
+      "path": "dictionary/archive/dict-v3.md",
+      "git_blob": "006e0aaf6b5ccac65a803f00455904f85ccf2d6c"
+    },
+    {
+      "path": "dictionary/archive/dict-v4-revised.md",
+      "git_blob": "c1fe1620111b4b13c4957fad2366a2b7c0a6e734"
+    },
+    {
+      "path": "dictionary/archive/dict-v5-revised.md",
+      "git_blob": "64f1d2061358ad7a04844a903050d3ed4cfb50a1"
+    },
+    {
+      "path": "dictionary/archive/dict-v6.md",
+      "git_blob": "34a6d52497e083c80bc622ec32c5c16b9cf96de7"
+    },
+    {
+      "path": "dictionary/ueguden_dict.csv",
+      "git_blob": "032eeb10fe45d7355d639b8853f1a5574fe2922a"
+    },
+    {
+      "path": "dictionary/ueguden_dict.json",
+      "git_blob": "1177c778fb48ede7d5a04d6d99a9d862e95474b2"
+    },
+    {
+      "path": "dictionary/ueguden_dict.md",
+      "git_blob": "d0452c0e7601d73fdcb3a9c8ea69574a4f65435c"
+    },
+    {
+      "path": "docs/00-framework.md",
+      "git_blob": "45e27ecf2eae20fb350c1cff0e180fc49e9bfbc4"
+    },
+    {
+      "path": "docs/01-phonology.md",
+      "git_blob": "70393cad27bbc0c7c5f9cf7f13a04c8cc9ad4d03"
+    },
+    {
+      "path": "docs/02-orthography.md",
+      "git_blob": "c7cc200049031147f7970dba19fd67e92eb64ea2"
+    },
+    {
+      "path": "docs/03-syllable-stress.md",
+      "git_blob": "5d1dc25aeb6fca6258f37a704ceadf2cc09907ca"
+    },
+    {
+      "path": "docs/04-morphology.md",
+      "git_blob": "143815b2738b1b973b43f7856c1e5bb24ab666a0"
+    },
+    {
+      "path": "docs/05-aspect.md",
+      "git_blob": "9909d527ec7195578bba3ee36e7692e8d8306f60"
+    },
+    {
+      "path": "docs/06-syntax.md",
+      "git_blob": "4a849064eb63043effb97a6e1230c53494484890"
+    },
+    {
+      "path": "docs/07-clauses.md",
+      "git_blob": "1c01a38b11893a06cb6e8b96d36f17c34087e5f0"
+    },
+    {
+      "path": "docs/08-advanced-grammar.md",
+      "git_blob": "afb4d9337c248daa9f97c93cb231173051248dc1"
+    },
+    {
+      "path": "docs/09-poetic-register.md",
+      "git_blob": "699bddbdc05bef117a6f67a52b4c62c00395fad7"
+    },
+    {
+      "path": "docs/10-poetic-tables.md",
+      "git_blob": "c23a2121f74a4d4087694ef1a9df9b97d76becb9"
+    },
+    {
+      "path": "docs/11-translation-scheme.md",
+      "git_blob": "9c1b9fa34bbfa7864a889b8ac1654b0f65f171a2"
+    },
+    {
+      "path": "docs/12-tutorial.md",
+      "git_blob": "2cbd5f545b4ece53c7de671fd61d6fecaea5e043"
+    },
+    {
+      "path": "docs/13-full-spec.md",
+      "git_blob": "b728c5610cbc1d7cfb65d0fa6241824d65f627b9"
+    },
+    {
+      "path": "docs/14-errata.md",
+      "git_blob": "a8b7c1c5c777bb166d25af2dbce5fcd51fa2a60f"
+    },
+    {
+      "path": "docs/15-rewrite-spec-v2.md",
+      "git_blob": "3e0a17bf5afde4ea8fe6e7cd70c1932b48858e24"
+    },
+    {
+      "path": "docs/README.md",
+      "git_blob": "30f457c7d0d5f4f42ae7a5c1d6841fa6ae2b4462"
+    },
+    {
+      "path": "index.html",
+      "git_blob": "561c290a6c339595d5561c88784f69130da45691"
+    },
+    {
+      "path": "study/README.md",
+      "git_blob": "add901de7beac6d997f37aa134dcfa0f8321ae67"
+    },
+    {
+      "path": "study/维古登语默写卷（第七版）.docx",
+      "git_blob": "f775a5a54bebba53cd29122bb10445a6d7b0be63"
+    },
+    {
+      "path": "textbook/README.md",
+      "git_blob": "62a455b46a007967f2ac4ae7e1ac4e3f7a2d6e47"
+    },
+    {
+      "path": "textbook/build_textbook.py",
+      "git_blob": "a12862a1bf3f33c60ee039e18b45de0a60aa19aa"
+    },
+    {
+      "path": "textbook/pilot_data.py",
+      "git_blob": "9e997f70309afd86ff2056b277a5ee0144891334"
+    },
+    {
+      "path": "textbook/texts.json",
+      "git_blob": "fa1b33477eef6ad5dc065528db18c7928e60ad6b"
+    },
+    {
+      "path": "textbook/极昼之终焉_源稿.txt",
+      "git_blob": "17e058e7861b24ceff967ed98269df9f131db469"
+    },
+    {
+      "path": "textbook/极昼之终焉_风格试译.docx",
+      "git_blob": "12351fcaf93e1e6be7f6053dd4c115b64d4a66b6"
+    },
+    {
+      "path": "textbook/极昼之终焉_风格试译.pdf",
+      "git_blob": "bd8dabcd5bffe28b645c8bb7c3b5882c66217380"
+    },
+    {
+      "path": "textbook/维古登语教程（重编版）.docx",
+      "git_blob": "591b2affb342708c45b3d5618549a9763f8a3a45"
+    },
+    {
+      "path": "textbook/维古登语教程（重编版）.pdf",
+      "git_blob": "c80c5836f79254a59b1ff7fbe2118007da39e306"
+    },
+    {
+      "path": "tools/README.md",
+      "git_blob": "425ec2acb77450392c1aeceae53f998b6bf23b91"
+    },
+    {
+      "path": "tools/assemble.py",
+      "git_blob": "1f737e39f666902e6e7b34a8b6c2b7f7741800e4"
+    },
+    {
+      "path": "tools/build_dict.py",
+      "git_blob": "a55a5867f0c1279ec626791b9fd02782dba1929f"
+    },
+    {
+      "path": "tools/build_dictation.py",
+      "git_blob": "bb7ae332376f192fad8614c1e5ea4922bf751ecb"
+    },
+    {
+      "path": "tools/build_novel_docx.js",
+      "git_blob": "d4f189ad8a11e5f5768f400850bc7c73759b616e"
+    },
+    {
+      "path": "tools/dictation.html",
+      "git_blob": "4d75414e35d74a21bd8577998f33304ef7ba29f5"
+    },
+    {
+      "path": "tools/dictionary.html",
+      "git_blob": "5410003c553e2e59fb2aa81e331f3b239645823e"
+    },
+    {
+      "path": "tools/docx2md.py",
+      "git_blob": "f71b808ce945749f14c3be56a56a061b8b96424c"
+    },
+    {
+      "path": "tools/fix_novel_r3.js",
+      "git_blob": "fc09ca0cacf93b49bf5b89fe3d015934ddce1ee0"
+    },
+    {
+      "path": "tools/gen_ipa.js",
+      "git_blob": "e3a542c04a142b4861c3f485d43620e81c7adfe6"
+    },
+    {
+      "path": "tools/manifest.json",
+      "git_blob": "e787399a2c91a04429b2fc9e3285c3b2d4b33006"
+    },
+    {
+      "path": "tools/novel_ueguden_data.js",
+      "git_blob": "3c9f290d6294f8608bed16438e862236b73918bd"
+    },
+    {
+      "path": "tools/requirements.txt",
+      "git_blob": "eec0fc38d4499581283177029aa12a009b0ff41f"
+    },
+    {
+      "path": "tools/validate.py",
+      "git_blob": "1110c1cae04a9e5831af0cb16c61da93a7fee608"
+    }
+  ]
+}
