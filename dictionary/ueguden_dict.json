@@ -140188,6 +140188,28 @@
           "example": "待审定",
           "source": "第七版 U7-4162；AI 编辑推定，例句为教学拟例",
           "review_status": "部分审定"
+        },
+        {
+          "sense_id": "U7-4162-S2",
+          "sense_no": 2,
+          "pos": "动词",
+          "gloss": "来。",
+          "countability": "不适用",
+          "valency": [
+            "1+opt"
+          ],
+          "case_government": "主格＋可选与格＋动词",
+          "collocation_restrictions": "移动主体，可附目标",
+          "morphological_analysis": "待审定",
+          "syllabification": "待审定",
+          "stress_position": "待审定",
+          "etymology": "\"venir\" 词根。",
+          "etym_evidence_grade": "U",
+          "register": "待审定",
+          "example": "Lot sovon vençeder.",
+          "source": "第七版 U7-4162；AI 编辑推定，例句为教学拟例",
+          "review_status": "部分审定",
+          "frame_source": "作者明示"
         }
       ],
       "form_refs": [
@@ -140290,14 +140312,14 @@
             "一价"
           ],
           "case_government": "主格＋可选目标与格＋动词",
-          "collocation_restrictions": "移动主体，可附目标",
+          "collocation_restrictions": "待审定",
           "morphological_analysis": "待审定",
           "syllabification": "待审定",
           "stress_position": "原 IPA 主重音自 niɹ 起",
           "etymology": "法语 \"venir\"。",
           "etym_evidence_grade": "U",
           "register": "待审定",
-          "example": "Lot sovon vençeder.",
+          "example": "待审定",
           "source": "第七版 U7-4165；AI 编辑推定，例句为教学拟例",
           "review_status": "部分审定",
           "frame_source": "编辑推定"

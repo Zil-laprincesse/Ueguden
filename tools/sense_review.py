@@ -55,7 +55,7 @@ EXAMPLES = {
     (745, 1): "Tokinma dormirgegel.",
     (4199, 1): "Ya lotgàlo vidgeom.",
     (3343, 1): "Ya scigeom ve lot vençeder.",
-    (4165, 1): "Lot sovon vençeder.",
+    (4162, 2): "Lot sovon vençeder.",
     (3861, 1): "Tré tokintémé vençegal.",
     (3607, 1): "Tré belat sovtémé estgegal.",
     (2406, 1): "Ya mlnkgàlo daphgeom.",
@@ -102,6 +102,8 @@ def review(entry, base, refs):
     word = entry['word']
     ipa = entry['ipa'].strip('/')
     pos = entry['pos'].split('/')
+    if word == "ven" and pos == ["词根"]:
+        pos.append("动词")
     glosses = SPLITS.get(n, entry['gloss']).split('|')
     etym = entry['etym']
     matches = refs.get(word.casefold(), [])
@@ -125,7 +127,7 @@ def review(entry, base, refs):
                 745: "睡眠主体，无直接宾语",
                 4199: "视觉对象作宾语",
                 3343: "可接知识对象或 ve 命题",
-                4165: "移动主体，可附目标",
+                4162: "移动主体，可附目标",
                 923: "表语说明身份或性质" if i == 1 else "存在物可附位置",
             }.get(n, "接收者与转移物分开标格" if n in TRANSFER else
                   "可引出命题内容" if n in CLAUSE else

@@ -108,6 +108,10 @@ def check_dict(spec: dict) -> dict:
     if data.get("lexicon_schema") != "ueguden-sense-v1":
         err("词典 lexicon_schema 不是 ueguden-sense-v1")
     valency_words = {"daph", "vid", "dormir", "ven", "sci", "est"}
+    for word in valency_words:
+        if not any(s["pos"] == "动词" and "作者明示" in s.get("frame_source", "")
+                   for s in by[word]["senses"]):
+            err(f"{word} 缺作者明示的动词义项")
     if any("valency" not in by[w] for w in valency_words):
         err("作者第二轮明示的 6 个动词配价未写全")
     # CSV 与 JSON 同数据
