@@ -218,11 +218,17 @@ class SpecIntegrityTests(unittest.TestCase):
                     "case_government", "collocation_restrictions", "morphological_analysis",
                     "syllabification", "stress_position", "etymology", "etym_evidence_grade",
                     "register", "example", "source", "review_status"}
-        self.assertEqual(len(data["entries"]), 4344)
+        entries = data["entries"]
+        self.assertEqual(len(entries), 5575)
+        verbs = {e["word"] for e in entries if any(s["pos"] == "动词" for s in e["senses"])}
+        self.assertEqual(len(verbs), 2000)
+        self.assertEqual(len({e["gloss"] for e in entries[4344:]}), 1231)
+        self.assertTrue(all(e["pos"] == "动词" for e in entries[4344:]))
         for e in data["entries"]:
             self.assertTrue(e["senses"], e["word"])
             self.assertTrue(required <= set(e["senses"][0]), e["word"])
-            self.assertIn(e["senses"][0]["review_status"], ("待审定", "配价已由作者第二轮明示，其余字段待审定"))
+            status = "待审定" if e["n"] > 4344 else ("有争议" if 1605 <= e["n"] <= 1614 else "部分审定")
+            self.assertEqual(e["senses"][0]["review_status"], status)
         by = {e["word"]: e for e in data["entries"]}
         self.assertEqual(by["daph"]["valency"]["frames"], ["2"])
         self.assertEqual(by["ven"]["valency"]["frames"], ["1+opt"])

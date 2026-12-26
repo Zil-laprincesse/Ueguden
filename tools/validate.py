@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 """Ueguden 规范统一版（复核稿）仓库验证器。
 
-检查：统一版元数据、4344 条词典 JSON/CSV/Markdown/HTML 一致性、稳定 ID、
+检查：统一版元数据、5575 条词典 JSON/CSV/Markdown/HTML 一致性、稳定 ID、
 必读规范存在、历史归档隔离、词典逐条审核覆盖、文档旧形告警。
 默认只做无外部依赖的结构检查；`--corpus` 额外做迁移候选扫描（提示级）。
 退出码：0 无错误（可含提示）；1 有错误；--strict 时提示也失败。
@@ -54,22 +54,25 @@ def check_dict(spec: dict) -> dict:
     es = data["entries"]
     if data.get("count") != len(es):
         err(f"JSON count {data.get('count')} != {len(es)}")
-    if len(es) != 4344:
-        err(f"统一版复核稿应保留 4344 条，实得 {len(es)}")
+    if len(es) != 5575:
+        err(f"统一版复核稿应保留 5575 条，实得 {len(es)}")
     if data.get("standard_version") != spec["version"]:
         err("词典 standard_version 与 spec 不同步")
     if data.get("standard") != spec["id"]:
         err("词典 standard 与 spec 不同步")
     if data.get("dict_rev") != 7:
-        err("词典版次 dict_rev 应保持 7（本轮未增删词条）")
+        err("词典版次 dict_rev 应保持 7（沿用第七版基线）")
     if [e["n"] for e in es] != list(range(1, len(es) + 1)):
-        err("n 不是 1..4344 连续")
+        err("n 不是 1..5575 连续")
     for field in ("uid", "word", "ipa", "pos", "gloss", "etym"):
         if any(not str(e.get(field, "")).strip() for e in es):
             err(f"存在空字段 {field}")
     uid = [e.get("uid") for e in es]
     if len(set(uid)) != len(uid) or any(not re.fullmatch(r"U7-\d{4}", u or "") for u in uid):
         err("uid 缺失、重复或格式不符 U7-0001..")
+    verbs = {e["word"] for e in es if any(s["pos"] == "动词" for s in e.get("senses", []))}
+    if len(verbs) != 2000:
+        err(f"含动词义的独立词头应有 2000 个，实得 {len(verbs)}")
     words = [e["word"] for e in es]
     if len(set(words)) != len(words):
         err("词形重复：" + "、".join(w for w, c in Counter(words).items() if c > 1)[:120])
@@ -126,7 +129,7 @@ def check_dict(spec: dict) -> dict:
     if f"entries: {len(es)}" not in md or "dict_rev: 7" not in md:
         err("ueguden_dict.md 元数据落后")
     # 派生网页：缓存号必须一致，行数完整
-    for name, rev in (("dictionary.html", 40), ("dictation.html", 40)):
+    for name, rev in (("dictionary.html", 41), ("dictation.html", 41)):
         # Both offline views embed the same sense inventory.
         t = (ROOT / "tools" / name).read_text(encoding="utf-8")
         if f"DICT_REV = {rev}" not in t and f"DICT_REV={rev}" not in t:
@@ -172,7 +175,7 @@ def check_docs(spec: dict) -> None:
     if not (old / "14-errata.md").exists() or not (old / "15-rewrite-spec-v2.md").exists():
         err("旧版 docs 未完整冻结到 archive/docs-v7-pre-unification")
     readme = (ROOT / "README.md").read_text(encoding="utf-8")
-    for needle in ("Ueguden 规范统一版", "1.0.0-review.2", "4344"):
+    for needle in ("Ueguden 规范统一版", "1.0.0-review.2", "5575"):
         if needle not in readme:
             err(f"根 README 缺统一版声明：{needle}")
 

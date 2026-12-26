@@ -13,7 +13,7 @@ status: 作者第二轮复核稿；已推送 GitHub main
 > 基线提交：`ddebe3ef9f69b83164ef2402228e8105b26b2420`。
 
 [![License: CC BY-SA 4.0](https://img.shields.io/badge/License-CC%20BY--SA%204.0-lightgrey.svg)](LICENSE)
-[![Dictionary](https://img.shields.io/badge/dictionary-4344%20entries-blue.svg)](#现行标准)
+[![Dictionary](https://img.shields.io/badge/dictionary-5575%20entries-blue.svg)](#现行标准)
 [![Standard](https://img.shields.io/badge/standard-unified%20v1%20review-orange.svg)](#这是规范统一版)
 
 ## 这是规范统一版
@@ -29,7 +29,7 @@ status: 作者第二轮复核稿；已推送 GitHub main
 | [`spec/decisions.csv`](spec/decisions.csv) | 31 条冲突／提案裁定台账（D01–D31；D24–D31 为作者第二轮裁定） |
 | [`docs/00-unified-grammar.md`](docs/00-unified-grammar.md) | **唯一权威语法正文** |
 | [`spec/ueguden-v1.json`](spec/ueguden-v1.json) | 机器可读单一规则数据源 |
-| [`spec/dictionary-review.csv`](spec/dictionary-review.csv) | 全部 4,344 条的逐条复核清单 |
+| [`spec/dictionary-review.csv`](spec/dictionary-review.csv) | 全部 5,575 条的逐条复核清单 |
 | [`migration/README.md`](migration/README.md) | 语料迁移记录与逐句状态 |
 | [`tests/`](tests/) | 自动语言回归测试 |
 
@@ -104,7 +104,7 @@ python tools/build_poetry_samples.py   # 77 个古体样例
 | 体态 | 简单四体 `-mis/-tut/-pha/-shŭ`；`dæs` 四复合体＋`dæ` 四复合体，共十二有标体 |
 | 否定 | 动词 `-nai`；`næra` 只指没有人；同句 `næra+-nai` 只算一次否定；`næ/sen/sen-` 分开；数量零复数、数字零独立、存在否定用否定谓语 |
 | 从句 | `ve` 关系后置且默认一个共指空位；名词性 `ve` 宾语从句在谓语后、主语从句在首；`daia/sær/abo/enta` |
-| 词汇 | 4,344 条，基于第七版，未增删；`dict_rev=7`；统一版状态见 JSON 元数据 |
+| 词汇 | 5575 条，含第七版 4344 条及新增拟词 1231 条，见 [2000 个动词](dictionary/verbs.csv)；`dict_rev=7`；统一版状态见 JSON 元数据 |
 | 古体 | 42 名词位＋21 动词位＋形副各 7 位；独立试验，不与常规体混用 |
 
 ## 复核状态

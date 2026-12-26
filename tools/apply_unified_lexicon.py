@@ -78,6 +78,8 @@ def main() -> None:
 
     # 作者第二轮《词典人工证据不足的问题》：每条每个义项具备统一字段；无证据一律写“待审定”，不造内容。
     for e in entries:
+        if e.get("topic") and e["n"] > 4344:
+            continue  # 新拟词自带义项，不套用第七版复核规则
         known = e["n"] in valency
         sense = {
             "sense_id": f"{e['uid']}-S1", "sense_no": 1, "pos": e["pos"], "gloss": e["gloss"],
@@ -99,16 +101,16 @@ def main() -> None:
 
     data["standard"] = "ueguden-unified-v1"
     data["standard_version"] = "1.0.0-review.2"
-    data["dictionary_revision"] = "unified-v1-review"
-    data["generated"] = "2026-12-19"
+    data.setdefault("dictionary_revision", "unified-v1-review")
+    data["count"] = len(entries)
     data["lexicon_schema"] = "ueguden-sense-v1"
-    data["review_note"] = (
+    data.setdefault("review_note",
         "基于词典第七版 4344 条的规范统一复核稿；未增删词条；"
         "词源/义项保留原文；未逐条核定的配价、读音等字段未伪造。"
     )
     JSON_PATH.write_text(json.dumps(data, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
 
-    # 全量逐条审计清单：4344 行全部有明确状态，不把“结构已检”写成“语义已审”。
+    # 全量逐条审计清单：全部有明确状态，不把“结构已检”写成“语义已审”。
     rows = []
     for e in entries:
         n = e["n"]
