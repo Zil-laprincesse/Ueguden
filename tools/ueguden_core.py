@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""Ueguden 规范统一版（复核稿）的纯规则内核。
+"""Ueguden 规范统一版 1.0.0 的纯规则内核。
 
 只读取 spec/ueguden-v1.json。所有生成、解析和测试共享这一份数据源，
 不引入 spec 以外的语言规则。
@@ -174,9 +174,11 @@ def parse_verb(word: str, roots: tuple[str, ...] | list[str]) -> list[dict[str, 
 
 
 def is_valid_standalone_declarative(features: dict[str, Any]) -> bool:
-    """独立完整陈述句：省主语必须有人称；二称祈使是特例，另判。"""
+    """独立谓语完整性：陈述须标人称；祈使与祈愿按各自规则处理省略。"""
     if features.get("mood") == "ta":
         return features.get("person") in (None, PERSON_FAM["2sg"], PERSON_FAM["2pl"])
+    if features.get("mood") == "bé":
+        return True  # 零人称祈愿按第三人称单数解释
     return features.get("person") is not None
 
 
@@ -243,9 +245,9 @@ def _under_10000(n: int) -> list[str]:
     hu, rem = divmod(rem, 100)
     te, un = divmod(rem, 10)
     if th:
-        out.append(("" if th == 1 else _SMALL[th]) + "sén")
+        out.append(_SMALL[th] + "sén")
     if hu:
-        out.append(("" if hu == 1 else _SMALL[hu]) + "rad")
+        out.append(_SMALL[hu] + "rad")
     if te == 1:
         out.append("tía")  # 10；11–19 由 tía + 个位
         if un:
@@ -265,7 +267,7 @@ def cardinal(n: int) -> str:
     不在本函数范围，避免把未规定的编号读法写成标准。
     """
     if not 0 <= n < 1_000_000_000:
-        raise ValueError("超出本复核稿已规定的数词范围")
+        raise ValueError("超出 Ueguden 1.0.0 已规定的数词范围")
     if n == 0:
         return "zána"
     if n < 10000:

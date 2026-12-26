@@ -6,6 +6,7 @@
 """
 from __future__ import annotations
 
+import csv
 import json
 import sys
 import unittest
@@ -125,6 +126,21 @@ class VerbChainTests(unittest.TestCase):
         self.assertTrue(U.is_valid_standalone_declarative({"mood": "ta", "person": None}))
         self.assertFalse(U.is_valid_standalone_declarative({"mood": "ta", "person": "gel"}))
 
+    def test_prayer_mood_and_author_example(self):
+        self.assertEqual(U.make_verb("est", {"mood": "bé"}), "estbé")
+        parsed = [U.normalize_features(p) for p in U.parse_verb("estbé", ["est"])]
+        self.assertIn(U.normalize_features({"mood": "bé"}), parsed)
+        self.assertTrue(U.is_valid_standalone_declarative({"mood": "bé", "person": None}))
+        self.assertTrue(U.is_valid_standalone_declarative({"mood": "bé", "person": "oma"}))
+        self.assertNotIn(U.normalize_features({"mood": "ia"}), parsed)
+        self.assertEqual(U.make_verb("est", {"person": "gel", "mood": "bé"}), "estgelbé")
+        self.assertNotIn(U.normalize_features({"mood": "bé"}),
+                         [U.normalize_features(p) for p in U.parse_verb("estbéia", ["est"])])
+        self.assertEqual(U.spec()["verb"]["mood"]["bé"], "祈愿语气")
+        self.assertEqual(U.spec()["verb"]["prayer_example"], "Åmíma yaphåt apud estbé.")
+        self.assertTrue(U.spec()["verb"]["lexicalized_farewell"].casefold().startswith("åmíbé："))
+        self.assertIn("再见", U.spec()["verb"]["lexicalized_farewell"])
+
     def test_make_verb_rejects_wrong_compound_pair(self):
         with self.assertRaises(ValueError):
             U.make_verb("daph", {"particle": "dæs"})  # 有助词必须恰有体尾
@@ -135,6 +151,7 @@ class VerbChainTests(unittest.TestCase):
 class NumeralTests(unittest.TestCase):
     def test_base_and_large_cardinals(self):
         cases = {0: "zána", 1: "éno", 10: "tía", 11: "tía éno", 20: "tváti",
+                 100: "énorad", 101: "énorad éno", 1000: "énosén", 10001: "énotús éno",
                  256: "tvárad fémti séx", 2048: "tvásén firati áta",
                  10000: "énotús", 10001: "énotús éno", 87896: "átatús sévasén átarad níati séx",
                  100000: "tíatús", 100000000: "énoión"}
@@ -198,8 +215,8 @@ class SpecIntegrityTests(unittest.TestCase):
     def test_spec_identity(self):
         s = U.spec()
         self.assertEqual(s["id"], "ueguden-unified-v1")
-        self.assertEqual(s["version"], "1.0.0-review.2")
-        self.assertEqual(s["status"], "作者第二轮复核稿；已推送 GitHub main")
+        self.assertEqual(s["version"], "1.0.0")
+        self.assertEqual(s["status"], "正式版；2026-12-26 发布")
         self.assertEqual(s["baseline_commit"], "ddebe3ef9f69b83164ef2402228e8105b26b2420")
 
     def test_no_old_affixes_in_current_tables(self):
@@ -219,21 +236,34 @@ class SpecIntegrityTests(unittest.TestCase):
                     "syllabification", "stress_position", "etymology", "etym_evidence_grade",
                     "register", "example", "source", "review_status"}
         entries = data["entries"]
-        self.assertEqual(len(entries), 5575)
+        self.assertEqual(len(entries), 5578)
+        self.assertEqual(sum(len(e["senses"]) for e in entries), 5610)
         verbs = {e["word"] for e in entries if any(s["pos"] == "动词" for s in e["senses"])}
         self.assertEqual(len(verbs), 2000)
-        self.assertEqual(len({e["gloss"] for e in entries[4344:]}), 1231)
-        self.assertTrue(all(e["pos"] == "动词" for e in entries[4344:]))
+        new_verbs = [e for e in entries if e.get("topic")]
+        self.assertEqual(len(new_verbs), 1231)
+        self.assertTrue(all(any(s["pos"] == "动词" for s in e["senses"]) for e in new_verbs))
+        by = {e["word"]: e for e in entries}
+        self.assertEqual(by["åmíbé"]["senses"][0]["review_status"], "作者裁定")
+        self.assertEqual(by["-bé"]["pos"], "后缀")
+        self.assertEqual(by["-bé"]["senses"][0]["review_status"], "作者裁定")
+        self.assertEqual(by["inter-"]["pos"], "前缀")
+        self.assertEqual(by["inter-"]["ipa"], "/ˈintʰəɹ/")
+        self.assertEqual(sum(s["etym_evidence_grade"] == "N" for e in entries for s in e["senses"]), 1231)
         for e in data["entries"]:
             self.assertTrue(e["senses"], e["word"])
             self.assertTrue(required <= set(e["senses"][0]), e["word"])
-            self.assertTrue(all(s["review_status"].startswith("编辑") for s in e["senses"]), e["word"])
+            self.assertTrue(all(s["review_status"] in ("编辑审定", "作者裁定") for s in e["senses"]), e["word"])
             self.assertTrue(all(s["countability"] != "待审定" for s in e["senses"]), e["word"])
             self.assertTrue(all(s["case_government"] != "待审定" for s in e["senses"]), e["word"])
             self.assertTrue(all(s["collocation_restrictions"] != "待审定" for s in e["senses"]), e["word"])
             self.assertTrue(all(s["morphological_analysis"] != "待审定" for s in e["senses"]), e["word"])
             self.assertTrue(all(s["register"] != "待审定" for s in e["senses"]), e["word"])
             self.assertTrue(all(s["example"] != "待审定" for s in e["senses"]), e["word"])
+            self.assertTrue(all("待核" not in s["syllabification"] and "待核" not in s["stress_position"]
+                                for s in e["senses"]), e["word"])
+            self.assertTrue(all(s["source"].strip() and s["review_status"] in ("编辑审定", "作者裁定")
+                                for s in e["senses"]), e["word"])
         by = {e["word"]: e for e in data["entries"]}
         self.assertEqual(by["daph"]["valency"]["frames"], ["2"])
         self.assertEqual(by["ven"]["valency"]["frames"], ["1+opt"])
@@ -244,6 +274,17 @@ class SpecIntegrityTests(unittest.TestCase):
         for w in ("làng", "lànga", "làngen", "làngif", "làngji", "làngli"):
             self.assertNotIn("pronunciation_exception", by[w], w)
             self.assertNotIn("æ", by[w]["ipa"], w)
+
+    def test_verb_export_reports_final_review_status(self):
+        with (U.ROOT / "dictionary" / "verbs.csv").open(encoding="utf-8-sig", newline="") as fh:
+            rows = list(csv.DictReader(fh))
+        self.assertEqual(len(rows), 2000)
+        self.assertIn("审定状态", rows[0])
+        self.assertIn("配价依据", rows[0])
+        self.assertTrue(all(r["审定状态"] in ("编辑审定", "作者裁定") for r in rows))
+        self.assertTrue(all("待审定" not in " ".join(r.values()) for r in rows))
+        page = (U.ROOT / "tools" / "dictionary.html").read_text(encoding="utf-8")
+        self.assertIn("审定：'+s.review_status", page)
 
 
 if __name__ == "__main__":
