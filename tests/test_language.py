@@ -227,8 +227,13 @@ class SpecIntegrityTests(unittest.TestCase):
         for e in data["entries"]:
             self.assertTrue(e["senses"], e["word"])
             self.assertTrue(required <= set(e["senses"][0]), e["word"])
-            status = "待审定" if e["n"] > 4344 else ("有争议" if 1605 <= e["n"] <= 1614 else "部分审定")
-            self.assertEqual(e["senses"][0]["review_status"], status)
+            self.assertTrue(all(s["review_status"].startswith("编辑") for s in e["senses"]), e["word"])
+            self.assertTrue(all(s["countability"] != "待审定" for s in e["senses"]), e["word"])
+            self.assertTrue(all(s["case_government"] != "待审定" for s in e["senses"]), e["word"])
+            self.assertTrue(all(s["collocation_restrictions"] != "待审定" for s in e["senses"]), e["word"])
+            self.assertTrue(all(s["morphological_analysis"] != "待审定" for s in e["senses"]), e["word"])
+            self.assertTrue(all(s["register"] != "待审定" for s in e["senses"]), e["word"])
+            self.assertTrue(all(s["example"] != "待审定" for s in e["senses"]), e["word"])
         by = {e["word"]: e for e in data["entries"]}
         self.assertEqual(by["daph"]["valency"]["frames"], ["2"])
         self.assertEqual(by["ven"]["valency"]["frames"], ["1+opt"])

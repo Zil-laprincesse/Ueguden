@@ -20,6 +20,33 @@ REVIEW_CSV = ROOT / "spec" / "dictionary-review.csv"
 def main() -> None:
     data = json.loads(JSON_PATH.read_text(encoding="utf-8"))
     entries = data["entries"]
+    # An adjudicated lexicon is authoritative. The initial review migration below
+    # must never replace the full sense records with baseline placeholders.
+    if data.get("dictionary_revision") == "unified-v1-editor-adjudicated":
+        with REVIEW_CSV.open("w", encoding="utf-8-sig", newline="") as fh:
+            fields = ["uid", "n", "word", "pos", "ipa", "valency", "status",
+                      "flags", "editorial_frames", "form_refs", "unresolved"]
+            writer = csv.DictWriter(fh, fieldnames=fields)
+            writer.writeheader()
+            for e in entries:
+                senses = e.get("senses", [])
+                explicit = [s for s in senses if s.get("frame_source") in ("作者明示", "据作者明示拆分")]
+                proposals = [s.get("case_government", "") for s in senses if s.get("pos") == "动词"]
+                flags = []
+                if e.get("topic"):
+                    flags.append("编辑拟词")
+                if e.get("previous_ipa"):
+                    flags.append("IPA 已编辑调整；旧值保留")
+                writer.writerow({
+                    "uid": e["uid"], "n": e["n"], "word": e["word"],
+                    "pos": e["pos"], "ipa": e["ipa"],
+                    "valency": " / ".join(s.get("case_government", "") for s in explicit),
+                    "status": "编辑审定", "flags": "；".join(flags),
+                    "editorial_frames": " / ".join(dict.fromkeys(proposals)),
+                    "form_refs": " ".join(e.get("form_refs", [])), "unresolved": "",
+                })
+        print(f"已保留编辑审定版 {len(entries)} 条；更新逐词头审核摘要")
+        return
     # 稳定引用 ID：以统一版基线第七版 n 为初始顺序一次发放；以后 n 可重排，uid 不变。
     refs = concordance()
     for e in entries:

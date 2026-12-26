@@ -9,7 +9,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 JSON_PATH = ROOT / "dictionary" / "ueguden_dict.json"
-DICT_REV = 41
+DICT_REV = 42
 
 
 def esc(s: object) -> str:

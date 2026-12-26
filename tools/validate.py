@@ -129,7 +129,7 @@ def check_dict(spec: dict) -> dict:
     if f"entries: {len(es)}" not in md or "dict_rev: 7" not in md:
         err("ueguden_dict.md 元数据落后")
     # 派生网页：缓存号必须一致，行数完整
-    for name, rev in (("dictionary.html", 41), ("dictation.html", 41)):
+    for name, rev in (("dictionary.html", 42), ("dictation.html", 42)):
         # Both offline views embed the same sense inventory.
         t = (ROOT / "tools" / name).read_text(encoding="utf-8")
         if f"DICT_REV = {rev}" not in t and f"DICT_REV={rev}" not in t:
@@ -151,6 +151,11 @@ def check_audit_and_decisions(data: dict) -> None:
         err("dictionary-review.csv 应记 6 条作者第二轮明示配价")
     if any(not r["status"] for r in rows):
         err("dictionary-review.csv 有未标状态的行")
+    verb_heads = sum(any(s["pos"] == "动词" for s in e.get("senses", [])) for e in data["entries"])
+    if verb_heads != 2000:
+        err(f"动词词头应为 2000，实得 {verb_heads}")
+    if any(s.get("review_status") in ("待审定", "部分审定", "有争议") for e in data["entries"] for s in e.get("senses", [])):
+        err("存在未完成编辑审定的义项")
     dp = ROOT / "spec" / "decisions.csv"
     with dp.open(encoding="utf-8-sig", newline="") as fh:
         ds = list(csv.DictReader(fh))
