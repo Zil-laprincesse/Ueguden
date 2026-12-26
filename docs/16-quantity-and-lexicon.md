@@ -1,12 +1,12 @@
 ---
 title: 数量—复数系统与词典人工审定标准
-version: 1.0.0-review.2
-status: 作者第二轮正式纳入的修订提案执行稿
+version: 1.0.0
+status: Ueguden 1.0.0 正式版
 ---
 
 # 数量—复数系统与词典人工审定标准
 
-> 本文件落实作者第二轮裁定：**数量决定可数名词的数，句法决定格**；词典数据通过结构校验不等于已完成语言学审定。
+> 本文件收录 Ueguden 1.0.0 的正式数量规则与词典审定标准。词典状态、证据等级和审定边界分别记录。
 > 规则源见 `spec/ueguden-v1.json` 的 `quantity_system` 与 `spec/lexicon-schema-v1.json`；证据底表见 `spec/dictionary-review.csv`。
 
 ## 一、强制复数的适用范围
@@ -99,7 +99,7 @@ status: 作者第二轮正式纳入的修订提案执行稿
 | `sci` | 知道 | 二价 | 主格＋宾格或命题从句＋动词 |
 | `est` | 是、存在 | 按义项分别规定 | 系词结构或存在结构 |
 
-`daph` 的受事可在上下文明确时省略，但词典仍保留受事角色。`est` 的系词与存在两结构须在人工审定时按义项分列；目前未假造已拆分的完稿。其余动词配价一律“待审定”，不得由词义猜测填充。
+`daph` 的受事可在上下文明确时省略，但词典仍保留受事角色。`est` 的系词与存在结构按义项分列。其余收录动词义项均已作编辑配价审定，数据分别标注作者明示或编辑判断来源。
 
 ### 2.2 固定搭配
 
@@ -120,9 +120,10 @@ status: 作者第二轮正式纳入的修订提案执行稿
 | B | 有历史版本、造词记录或明确文献支持 |
 | C | 可由现有词根和构词规则合理分析；须明确标为推定 |
 | D | 仅根据拼写、音形相似推测；须明确标为推定 |
+| N | 本项目内编辑新造的词形，不主张历史源语词源 |
 | U | 来源不明 |
 
-C、D 级必须明示推定性质；仅凭外形相似不能认定借词来源。尚无人核验的旧 `etym` 文本照录原词典但证据等级标“待审定”，不把旧注自动升格为 A/B。
+C、D 级必须明示推定性质；仅凭外形相似不能认定借词来源。N 专用于项目内新造词，U 用于无法核实的历史来源。保留旧 `etym` 文字不等于认可其为史实。
 
 ### 2.4 重音证据裁定顺序
 
@@ -144,11 +145,11 @@ C、D 级必须明示推定性质；仅凭外形相似不能认定借词来源�
 词源、证据等级、语体、例句、出处、审定状态
 ```
 
-机器结构：`dictionary/ueguden_dict.json` 每条含 `senses` 数组；首义项 `sense_id=U7-nnnn-S1`、`sense_no=1`，并含 `pos、gloss、countability、valency、case_government、collocation_restrictions、morphological_analysis、syllabification、stress_position、etymology、etym_evidence_grade、register、example、source、review_status`；词形、词类、原 `etym` 保留在条目层并可交叉引用。字段标准存 `spec/lexicon-schema-v1.json`，逐行底表 `spec/dictionary-review.csv`。全 4344 条的未知值写“待审定”；仅作者第二轮明示的六个动词写了配价，余项不改写、不编造。今后由作者制定新规范读音或用法时，可记为新裁定并注明日期与责任人，不冒充历史事实。
+机器结构：`dictionary/ueguden_dict.json` 每条含 `senses` 数组；首义项 `sense_id=U7-nnnn-S1`、`sense_no=1`，并含 `pos、gloss、countability、valency、case_government、collocation_restrictions、morphological_analysis、syllabification、stress_position、etymology、etym_evidence_grade、register、example、source、review_status`。词形、词类和原 `etym` 保留在条目层并可交叉引用。字段标准存 `spec/lexicon-schema-v1.json`，逐行索引存 `spec/dictionary-review.csv`。1.0.0 词典共有 5,578 个词头和 5,610 个义项，全部具有编辑或作者裁定状态。
 
 ## 三、当前词典落地状态
 
-- 全 4,344 条均有一个 `S1` 义项记录，全部含上述字段；未拆分多义项者标记待人工审定，未假称完成。
-- `daph、ven、sci、est、vid、dormir` 六条 `valency` 已按本表写入，其他自动为“待审定”。
+- 5,578 个词头共有 5,610 个义项记录，均含上述字段并已标记编辑或作者裁定状态。未提供过例句的条目明确记录无例句，不生成假语料。
+- `daph、ven、sci、est、vid、dormir` 六条配价保留作者明示来源。其他动词义项以编辑判断记录，词典状态和来源字段清楚区分。
 - 作者已批准取消旧短复数：新写作只用完整 `-té+复数格尾`；旧短形只作迁移提示，不再保留为可接受变体。
 - 作者对读音：`làng` 例外撤销；其他涉及试听的候选（`iter-`、`oe`、`-rw`、`-der`、`-lai` 等）暂缓，仍以待审标记，不抢先改定。

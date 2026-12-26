@@ -1,14 +1,14 @@
 ---
 title: 古 Ueguden 诗歌体变格变位表
-version: 1.0.0-review.2
-status: 作者复核稿
+version: 1.0.0
+status: 正式版
 baseline: ddebe3ef9f69b83164ef2402228e8105b26b2420
-date: 2026-12-19
+date: 2026-12-26
 ---
 
 # 10 · 古 Ueguden 诗歌体变格变位表
 
-> **版本 1.0.0-review.2（作者复核稿）**。本文件是古 Ueguden 诗歌体的**词形字符来源**；
+> **版本 1.0.0（正式版）**。本文件是古 Ueguden 诗歌体的**词形字符来源**；
 > 使用规则见 [`09-poetic-register.md`](09-poetic-register.md)，上位规则见
 > [`00-unified-grammar.md`](00-unified-grammar.md) 与
 > [`spec/ueguden-v1.json`](../spec/ueguden-v1.json)。
