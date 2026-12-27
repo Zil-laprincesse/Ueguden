@@ -230,6 +230,10 @@ def check_audit_and_decisions(data: dict) -> None:
         err("decisions.csv 的 D01..Dxx 编号不连续")
     if any(not r["record"].strip() for r in ds):
         err("decisions.csv 有空记录")
+    index = (ROOT / "index.html").read_text(encoding="utf-8")
+    declared = re.search(r">(\d+) 条规范裁定 →<", index)
+    if not declared or int(declared.group(1)) != len(ds):
+        err(f"主页规范裁定数量应与 decisions.csv 的 {len(ds)} 条记录一致")
 
 
 REQUIRED = ["README.md", "00-unified-grammar.md", "01-phonology.md", "02-orthography.md",
@@ -252,9 +256,14 @@ def check_docs(spec: dict) -> None:
     versioning = (ROOT / "VERSIONING.md").read_text(encoding="utf-8")
     if "MAJOR.MINOR.PATCH" not in versioning or "vMAJOR.MINOR.PATCH" not in versioning:
         err("VERSIONING.md 缺语义化版本及标签格式")
+    changelog = (ROOT / "CHANGELOG.md").read_text(encoding="utf-8")
+    release = re.search(r"^## \[.*?· (\d+\.\d+\.\d+)\]", changelog, re.M)
     citation = (ROOT / "CITATION.cff").read_text(encoding="utf-8")
-    if 'version: "1.0.0"' not in citation or 'date-released: "2026-12-26"' not in citation:
-        err("CITATION.cff 发布版本或日期与 1.0.0 不同步")
+    citation_version = re.search(r'^version: "(\d+\.\d+\.\d+)"$', citation, re.M)
+    if not release or not citation_version or citation_version.group(1) != release.group(1):
+        err("CITATION.cff 版本应与 CHANGELOG.md 首个正式发布记录一致")
+    if 'date-released: "2026-12-26"' not in citation:
+        err("CITATION.cff 发布日期未同步")
 
 
 # 现行文档里不允许以“例词”等形式出现的旧规范词（只在明确历史/禁止语境才可保留）。

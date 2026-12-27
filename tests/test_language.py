@@ -212,6 +212,12 @@ class QuantityAgreementTests(unittest.TestCase):
 
 
 class SpecIntegrityTests(unittest.TestCase):
+    def test_landing_page_decision_count_matches_audit_ledger(self):
+        page = (U.ROOT / "index.html").read_text(encoding="utf-8")
+        with (U.ROOT / "spec" / "decisions.csv").open(encoding="utf-8-sig", newline="") as fh:
+            decisions = list(csv.DictReader(fh))
+        self.assertIn(f">{len(decisions)} 条规范裁定 →<", page)
+
     def test_spec_identity(self):
         s = U.spec()
         self.assertEqual(s["id"], "ueguden-unified-v1")
