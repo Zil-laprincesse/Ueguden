@@ -66,7 +66,7 @@ date: 2026-12-26
 | `spec/` | 单一规则源、词典 schema、35 条裁定台账、词典审定索引、读音候选与发布审定说明 |
 | `docs/` | 现行统一版规范（Markdown 直接维护，不再由旧 docx 自动覆盖） |
 | `dictionary/` | 现行 JSON / CSV / Markdown 与 2,000 个含动词义的词头；`archive/` 只存历代快照 |
-| `corpus/` | 现行语料迁移基线（状态以 `migration/corpus-review.csv` 为准） |
+| [语料库](corpus/README.md) | [《阈界》剧本中维对照与语用实例](corpus/scripts/ufufa.md) · 旧版语料迁移状态见 `migration/corpus-review.csv` |
 | `poetry/` | 古 Ueguden 77 个逐格样例与两诗复核工作表 |
 | `migration/` | 原句、拟改、理由、回译核对与待复核清单 |
 | `tests/` | `unittest` 语言测试与 Node 读音测试 |
